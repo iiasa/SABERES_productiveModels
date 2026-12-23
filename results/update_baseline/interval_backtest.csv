@@ -1,0 +1,11 @@
+crop,horizon,forecasts,coverage95,coverage80,persistence_mae
+Cafe cereza,1,216,0.9583,0.8565,0.1058
+Cafe cereza,2,216,0.8935,0.75,0.2093
+Calabacita,1,32,0.9688,0.625,2.231
+Calabacita,2,32,0.9375,0.7812,2.574
+Frijol,1,464,0.9849,0.9073,0.06719
+Frijol,2,464,0.9828,0.9073,0.08107
+Maiz grano,1,536,0.9757,0.8862,0.2074
+Maiz grano,2,536,0.9664,0.8787,0.2728
+Trigo grano,1,96,0.9792,0.9375,0.2153
+Trigo grano,2,95,0.9895,0.9579,0.2611

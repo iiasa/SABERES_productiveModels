@@ -1,0 +1,33 @@
+{
+  "data_dir": "data/municipalities_joinWeather",
+  "output_dir": "outputs/fix_original",
+  "states": [
+    "Campeche",
+    "Chiapas",
+    "Hidalgo",
+    "Jalisco",
+    "Michoacán",
+    "Oaxaca",
+    "Puebla",
+    "Tabasco",
+    "Tlaxcala"
+  ],
+  "crops": null,
+  "epochs": 2000,
+  "lr": 0.01,
+  "seed": 42,
+  "protocol": "original",
+  "seq_len": 5,
+  "val_years": 3,
+  "target": "level",
+  "workers": 8,
+  "threads": 1,
+  "test_years": 3,
+  "started": "2026-12-23T12:10:17",
+  "python": "3.12.4",
+  "torch": "2.3.1+cpu",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.5.1",
+  "device": "cpu"
+}

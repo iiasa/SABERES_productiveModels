@@ -1,0 +1,7 @@
+data/
+outputs/
+dataset/dist/
+*.zip
+*.pth
+__pycache__/
+.venv/

@@ -1,0 +1,169 @@
+﻿State,Crop,Municipality,Observed 2024,Forecast 2025,Forecast 2026,LSTM only 2025,LSTM only 2026,Test MAE LSTM t+1,Test MAE LSTM t+2,Test MAE persistence t+1,Test MAE persistence t+2
+Campeche,Beans,Calakmul,0.72,0.718,0.717,0.704,0.687,0.175,0.151,0.037,0.04
+Campeche,Beans,Campeche,0.8,0.804,0.801,0.837,0.808,0.1,0.074,0.078,0.095
+Campeche,Beans,Carmen,0.65,0.647,0.646,0.62,0.612,0.134,0.142,0.14,0.205
+Chiapas,Beans,Angel Albino Corzo,0.75,0.755,0.758,0.801,0.828,0.045,0.086,0.06,0.08
+Chiapas,Beans,Catazajá,0.47,0.469,0.47,0.456,0.47,0.02,0.018,0.005,0.014
+Chiapas,Beans,Chilón,0.438,0.437,0.436,0.427,0.422,0.016,0.034,0.018,0.021
+Chiapas,Beans,La Concordia,0.806,0.812,0.812,0.866,0.87,0.015,0.041,0.019,0.053
+Chiapas,Beans,La Libertad,0.48,0.48,0.479,0.482,0.47,0.027,0.042,0.01,0.019
+Chiapas,Beans,Maravilla Tenejapa,0.912,0.914,0.911,0.931,0.905,0.166,0.134,0.019,0.033
+Chiapas,Beans,Marqués de Comillas,0.747,0.745,0.745,0.729,0.727,0.031,0.012,0.059,0.04
+Chiapas,Beans,Mitontic,0.45,0.445,0.445,0.402,0.402,0.077,0.074,0.01,0.01
+Chiapas,Beans,Ocosingo,0.64,0.633,0.633,0.576,0.575,0.04,0.07,0.038,0.035
+Chiapas,Beans,Ocozocoautla de Espinosa,0.403,0.408,0.407,0.45,0.445,0.007,0.045,0.081,0.115
+Chiapas,Beans,Palenque,0.465,0.464,0.465,0.455,0.461,0.071,0.05,0.019,0.013
+Chiapas,Beans,Salto de Agua,0.47,0.47,0.47,0.464,0.469,0.042,0.024,0.01,0.028
+Chiapas,Beans,Tenejapa,0.46,0.462,0.461,0.48,0.47,0.059,0.035,0.04,0.035
+Chiapas,Beans,Villa Corzo,0.757,0.752,0.754,0.71,0.729,0.025,0.071,0.05,0.058
+Chiapas,Beans,Villaflores,0.624,0.621,0.62,0.597,0.587,0.027,0.032,0.048,0.013
+Hidalgo,Beans,Cardonal,0.963,0.948,0.96,0.81,0.936,0.471,0.27,0.921,0.307
+Jalisco,Beans,Cabo Corrientes,1.945,1.872,1.888,1.215,1.372,0.05,0.388,0.018,0.382
+Jalisco,Beans,Tomatlán,1.56,1.535,1.537,1.314,1.335,0.079,0.198,0.023,0.174
+Michoacán,Beans,Huetamo,1.51,1.474,1.474,1.153,1.147,0.354,0.364,0.255,0.26
+Michoacán,Beans,Tuzantla,1.307,1.333,1.333,1.571,1.571,0.132,0.222,0.448,0.536
+Oaxaca,Beans,Asunción Cacalotepec,0.55,0.548,0.55,0.533,0.555,0.153,0.208,0.125,0.16
+Oaxaca,Beans,Asunción Nochixtlán,0.78,0.778,0.777,0.765,0.753,0.075,0.048,0.025,0.03
+Oaxaca,Beans,Guevea de Humboldt,0.568,0.566,0.566,0.557,0.551,0.085,0.046,0.034,0.038
+Oaxaca,Beans,San Bartolo Soyaltepec,0.62,0.617,0.615,0.593,0.57,0.073,0.027,0.045,0.1
+Oaxaca,Beans,San Carlos Yautepec,0.636,0.641,0.638,0.689,0.656,0.02,0.024,0.029,0.038
+Oaxaca,Beans,San Felipe Usila,0.93,0.932,0.928,0.952,0.911,0.246,0.158,0.025,0.04
+Oaxaca,Beans,San Francisco Ozolotepec,0.73,0.72,0.721,0.628,0.645,0.023,0.051,0.045,0.085
+Oaxaca,Beans,San Mateo Etlatongo,1.118,1.096,1.098,0.891,0.914,0.051,0.083,0.057,0.134
+Oaxaca,Beans,San Miguel del Puerto,0.886,0.885,0.885,0.877,0.878,0.049,0.053,0.049,0.014
+Oaxaca,Beans,San Pedro Coxcaltepec Cántaros,0.86,0.85,0.851,0.758,0.77,0.166,0.216,0.04,0.095
+Oaxaca,Beans,Santa María Alotepec,0.577,0.576,0.578,0.571,0.588,0.078,0.174,0.081,0.124
+Oaxaca,Beans,Santa María Ozolotepec,0.74,0.731,0.732,0.647,0.661,0.07,0.068,0.04,0.069
+Oaxaca,Beans,Santa María Tlahuitoltepec,0.5,0.5,0.498,0.503,0.48,0.068,0.083,0.05,0.07
+Oaxaca,Beans,Santiago Xanica,0.81,0.796,0.796,0.663,0.666,0.019,0.088,0.035,0.105
+Oaxaca,Beans,Santo Domingo Tonaltepec,0.58,0.569,0.567,0.475,0.453,0.061,0.035,0.02,0.09
+Puebla,Beans,Atexcal,0.57,0.575,0.579,0.622,0.661,0.149,0.04,0.245,0.1
+Puebla,Beans,Caltepec,0.627,0.629,0.631,0.641,0.664,0.386,0.441,0.114,0.173
+Puebla,Beans,Tehuacán,0.844,0.841,0.842,0.812,0.825,0.226,0.222,0.022,0.034
+Puebla,Beans,Zacatlán,0.686,0.697,0.698,0.796,0.805,0.207,0.175,0.11,0.061
+Puebla,Beans,Zapotitlán,0.715,0.672,0.672,0.284,0.286,0.299,0.411,0.022,0.135
+Tabasco,Beans,Balancán,0.587,0.585,0.584,0.573,0.562,0.109,0.088,0.011,0.009
+Tabasco,Beans,Centro,0.76,0.763,0.76,0.789,0.758,0.158,0.116,0.025,0.01
+Tabasco,Beans,Comalcalco,0.54,0.54,0.54,0.539,0.537,0.039,0.021,0.02,0.035
+Tabasco,Beans,Cunduacán,0.54,0.541,0.541,0.554,0.547,0.009,0.026,0.02,0.03
+Tabasco,Beans,Cárdenas,0.52,0.517,0.521,0.495,0.527,0.059,0.058,0.01,0.02
+Tabasco,Beans,Emiliano Zapata,0.76,0.756,0.758,0.718,0.744,0.243,0.103,0.015,0.01
+Tabasco,Beans,Huimanguillo,0.61,0.611,0.61,0.62,0.614,0.12,0.148,0.024,0.021
+Tabasco,Beans,Jalpa de Méndez,0.53,0.534,0.534,0.567,0.569,0.024,0.01,0.01,0.025
+Tabasco,Beans,Macuspana,0.74,0.737,0.736,0.707,0.699,0.067,0.064,0.014,0.02
+Tabasco,Beans,Nacajuca,0.53,0.534,0.532,0.565,0.542,0.088,0.044,0.025,0.025
+Tabasco,Beans,Paraíso,0.58,0.582,0.581,0.596,0.591,0.013,0.012,0.01,0.02
+Tabasco,Beans,Tacotalpa,0.72,0.721,0.721,0.728,0.731,0.105,0.031,0.015,0.02
+Tabasco,Beans,Tenosique,0.56,0.562,0.561,0.58,0.572,0.041,0.039,0.021,0.021
+Tlaxcala,Beans,Españita,0.88,0.9,0.891,1.079,0.994,0.608,0.343,0.055,0.055
+Tlaxcala,Beans,Sanctórum de Lázaro Cárdenas,0.89,0.867,0.872,0.657,0.708,0.026,0.181,0.05,0.055
+Chiapas,Coffee (cherry),Angel Albino Corzo,0.9,0.895,0.876,0.853,0.658,0.023,0.087,0.04,0.065
+Chiapas,Coffee (cherry),Chilón,1.2,1.197,1.198,1.17,1.183,0.962,0.599,0.01,0.021
+Chiapas,Coffee (cherry),La Concordia,1.02,0.956,0.981,0.385,0.63,0.251,0.101,0.065,0.055
+Chiapas,Coffee (cherry),Maravilla Tenejapa,1.42,1.419,1.42,1.406,1.42,0.206,0.233,0.11,0.195
+Chiapas,Coffee (cherry),Mitontic,2.54,2.531,2.531,2.453,2.447,0.023,0.045,0.02,0.04
+Chiapas,Coffee (cherry),Ocosingo,1.406,1.405,1.407,1.399,1.419,0.131,0.08,0.012,0.017
+Chiapas,Coffee (cherry),Ocozocoautla de Espinosa,1.199,1.184,1.187,1.053,1.08,0.085,0.159,0.024,0.02
+Chiapas,Coffee (cherry),Palenque,1.46,1.456,1.456,1.418,1.416,0.469,0.374,0.022,0.031
+Chiapas,Coffee (cherry),Salto de Agua,1.41,1.408,1.409,1.391,1.401,0.784,0.852,0.01,0.022
+Chiapas,Coffee (cherry),San Fernando,1.198,1.192,1.197,1.139,1.188,0.32,0.4,0.07,0.054
+Chiapas,Coffee (cherry),Tenejapa,2.85,2.853,2.851,2.883,2.864,0.137,0.077,0.03,0.045
+Chiapas,Coffee (cherry),Villa Corzo,0.96,0.959,0.96,0.954,0.964,0.083,0.034,0.045,0.015
+Chiapas,Coffee (cherry),Villaflores,0.69,0.695,0.693,0.739,0.72,0.33,0.232,0.009,0.027
+Jalisco,Coffee (cherry),Cabo Corrientes,1.91,1.929,1.924,2.097,2.047,0.119,0.027,0.02,0.027
+Oaxaca,Coffee (cherry),Asunción Cacalotepec,0.93,0.95,0.941,1.131,1.036,0.184,0.183,0.025,0.03
+Oaxaca,Coffee (cherry),Guevea de Humboldt,0.5,0.506,0.503,0.561,0.532,0.37,0.318,0.005,0.015
+Oaxaca,Coffee (cherry),San Carlos Yautepec,0.6,0.649,0.638,1.086,0.975,0.454,0.335,0.01,0.015
+Oaxaca,Coffee (cherry),San Felipe Usila,1.05,1.051,1.06,1.06,1.155,0.42,0.303,0.035,0.13
+Oaxaca,Coffee (cherry),San Francisco Ozolotepec,1.31,1.301,1.3,1.22,1.215,0.062,0.09,0.055,0.08
+Oaxaca,Coffee (cherry),San Juan Ozolotepec,1.251,1.249,1.252,1.228,1.255,0.175,0.176,0.021,0.034
+Oaxaca,Coffee (cherry),San Miguel del Puerto,0.47,0.467,0.468,0.441,0.449,0.065,0.077,0.02,0.045
+Oaxaca,Coffee (cherry),Santa María Alotepec,0.93,0.927,0.931,0.904,0.94,0.106,0.093,0.04,0.05
+Oaxaca,Coffee (cherry),Santa María Ozolotepec,1.23,1.226,1.225,1.188,1.182,0.009,0.009,0.015,0.03
+Oaxaca,Coffee (cherry),Santiago Xanica,1.228,1.232,1.232,1.274,1.271,0.037,0.057,0.063,0.087
+Puebla,Coffee (cherry),Zacatlán,3.88,3.79,3.704,2.983,2.122,1.426,1.054,0.415,0.931
+Tabasco,Coffee (cherry),Huimanguillo,1.93,1.933,1.935,1.956,1.984,0.073,0.036,0.01,0.02
+Tabasco,Coffee (cherry),Tacotalpa,0.66,0.662,0.66,0.675,0.659,0.012,0.251,0.015,0.02
+Campeche,Maize (grain),Calakmul,1.418,1.433,1.43,1.559,1.529,0.621,0.515,0.161,0.24
+Campeche,Maize (grain),Campeche,4.947,4.901,4.922,4.487,4.692,0.837,0.899,1.324,1.174
+Campeche,Maize (grain),Carmen,1.88,1.81,1.809,1.188,1.176,0.948,1.05,0.469,0.56
+Campeche,Maize (grain),Hopelchén,4.17,4.074,4.075,3.203,3.219,0.908,0.329,1.229,1.041
+Chiapas,Maize (grain),Angel Albino Corzo,2.62,2.628,2.631,2.702,2.734,0.212,0.247,0.07,0.035
+Chiapas,Maize (grain),Catazajá,1.388,1.373,1.374,1.234,1.249,0.362,0.159,0.444,0.203
+Chiapas,Maize (grain),Chilón,1.382,1.384,1.383,1.398,1.391,0.11,0.039,0.141,0.066
+Chiapas,Maize (grain),La Concordia,4.442,4.416,4.433,4.188,4.354,0.487,0.707,0.397,0.46
+Chiapas,Maize (grain),La Libertad,1.38,1.377,1.378,1.349,1.354,0.203,0.044,0.313,0.166
+Chiapas,Maize (grain),Maravilla Tenejapa,1.95,1.948,1.949,1.929,1.946,0.48,0.602,0.016,0.036
+Chiapas,Maize (grain),Marqués de Comillas,1.481,1.439,1.427,1.063,0.941,0.054,0.296,0.009,0.19
+Chiapas,Maize (grain),Mitontic,1.269,1.266,1.266,1.232,1.231,0.16,0.079,0.163,0.091
+Chiapas,Maize (grain),Ocosingo,1.291,1.279,1.279,1.17,1.172,0.116,0.121,0.045,0.013
+Chiapas,Maize (grain),Ocozocoautla de Espinosa,3.102,3.085,3.084,2.932,2.924,1.825,1.374,0.03,0.189
+Chiapas,Maize (grain),Palenque,1.505,1.494,1.502,1.394,1.474,0.245,0.194,0.249,0.046
+Chiapas,Maize (grain),Salto de Agua,1.28,1.282,1.282,1.304,1.297,0.247,0.046,0.423,0.208
+Chiapas,Maize (grain),San Fernando,2.08,2.073,2.074,2.012,2.023,0.068,0.053,0.02,0.055
+Chiapas,Maize (grain),Tenejapa,1.287,1.285,1.284,1.273,1.257,0.054,0.032,0.11,0.064
+Chiapas,Maize (grain),Tuxtla Gutiérrez,1.916,1.889,1.888,1.644,1.633,1.155,0.857,0.066,0.183
+Chiapas,Maize (grain),Villa Corzo,3.872,3.887,3.895,4.021,4.109,0.528,0.483,0.366,0.229
+Chiapas,Maize (grain),Villaflores,4.664,4.547,4.546,3.492,3.481,0.44,0.782,0.374,0.395
+Hidalgo,Maize (grain),Cardonal,1.639,1.741,1.747,2.653,2.718,3.179,1.122,6.471,3.234
+Jalisco,Maize (grain),Cabo Corrientes,7.918,7.712,7.715,5.858,5.888,0.274,1.013,0.17,0.969
+Jalisco,Maize (grain),Tomatlán,6.331,6.185,6.191,4.867,4.932,0.273,0.949,0.041,0.82
+Michoacán,Maize (grain),Angangueo,4.8,4.706,4.744,3.864,4.24,1.445,2.347,0.975,1.875
+Michoacán,Maize (grain),Aporo,3.85,3.78,3.831,3.152,3.657,0.253,0.417,0.45,0.475
+Michoacán,Maize (grain),Huetamo,3.536,3.424,3.423,2.407,2.403,1.338,1.372,0.85,0.88
+Michoacán,Maize (grain),Ocampo,3.835,3.717,3.725,2.653,2.732,0.46,0.786,0.435,0.573
+Michoacán,Maize (grain),San Lucas,3.028,2.989,2.986,2.641,2.61,0.467,0.493,0.567,0.577
+Michoacán,Maize (grain),Tuzantla,3.428,3.364,3.332,2.781,2.462,1.035,1.218,0.638,0.65
+Michoacán,Maize (grain),Zitácuaro,3.24,3.248,3.253,3.32,3.371,0.711,0.655,0.463,0.379
+Oaxaca,Maize (grain),Asunción Cacalotepec,1.219,1.215,1.215,1.183,1.185,0.049,0.052,0.04,0.011
+Oaxaca,Maize (grain),Asunción Nochixtlán,1.318,1.299,1.299,1.124,1.124,0.117,0.153,0.049,0.088
+Oaxaca,Maize (grain),Guevea de Humboldt,1.842,1.812,1.815,1.542,1.566,0.296,0.482,0.025,0.186
+Oaxaca,Maize (grain),San Bartolo Soyaltepec,0.66,0.66,0.657,0.663,0.633,0.087,0.08,0.02,0.09
+Oaxaca,Maize (grain),San Carlos Yautepec,0.939,0.94,0.94,0.95,0.95,0.09,0.108,0.014,0.017
+Oaxaca,Maize (grain),San Felipe Usila,1.384,1.376,1.375,1.298,1.292,0.045,0.094,0.069,0.096
+Oaxaca,Maize (grain),San Francisco Ozolotepec,1.19,1.146,1.172,0.752,1.006,0.042,0.085,0.095,0.2
+Oaxaca,Maize (grain),San Juan Ozolotepec,1.2,1.191,1.195,1.115,1.153,0.132,0.112,0.055,0.03
+Oaxaca,Maize (grain),San Mateo Etlatongo,1.798,1.758,1.809,1.403,1.909,0.251,0.203,0.076,0.279
+Oaxaca,Maize (grain),San Miguel del Puerto,1.282,1.281,1.283,1.268,1.286,0.284,0.351,0.052,0.064
+Oaxaca,Maize (grain),San Pedro Coxcaltepec Cántaros,1.24,1.223,1.219,1.066,1.031,0.186,0.102,0.045,0.1
+Oaxaca,Maize (grain),Santa María Alotepec,1.28,1.301,1.3,1.497,1.481,0.378,0.27,0.234,0.362
+Oaxaca,Maize (grain),Santa María Ozolotepec,1.18,1.16,1.164,0.983,1.023,0.041,0.111,0.085,0.175
+Oaxaca,Maize (grain),Santa María Tlahuitoltepec,1.3,1.286,1.289,1.16,1.188,0.04,0.07,0.035,0.125
+Oaxaca,Maize (grain),Santiago Xanica,1.2,1.188,1.185,1.079,1.052,0.026,0.04,0.05,0.1
+Oaxaca,Maize (grain),Santo Domingo Tonaltepec,0.7,0.707,0.707,0.77,0.775,0.376,0.231,0.045,0.13
+Puebla,Maize (grain),Atexcal,0.83,0.83,0.827,0.828,0.802,0.015,0.013,0.039,0.025
+Puebla,Maize (grain),Caltepec,1.6,1.499,1.496,0.588,0.559,0.213,0.702,0.083,0.527
+Puebla,Maize (grain),Tehuacán,2.223,2.178,2.166,1.775,1.656,0.803,0.528,0.118,0.242
+Puebla,Maize (grain),Zacatlán,1.372,1.359,1.358,1.233,1.223,0.083,0.172,0.169,0.128
+Puebla,Maize (grain),Zapotitlán,1.33,1.262,1.259,0.658,0.623,0.269,0.591,0.112,0.396
+Tabasco,Maize (grain),Balancán,2.441,2.439,2.442,2.423,2.453,0.228,0.187,0.068,0.116
+Tabasco,Maize (grain),Centro,2.042,2.041,2.042,2.032,2.046,0.069,0.067,0.014,0.018
+Tabasco,Maize (grain),Comalcalco,1.658,1.649,1.65,1.574,1.576,0.134,0.138,0.012,0.023
+Tabasco,Maize (grain),Cunduacán,1.689,1.689,1.69,1.692,1.695,0.044,0.109,0.011,0.012
+Tabasco,Maize (grain),Cárdenas,1.666,1.667,1.667,1.675,1.67,0.166,0.174,0.007,0.009
+Tabasco,Maize (grain),Emiliano Zapata,2.369,2.367,2.36,2.349,2.281,0.215,0.048,0.092,0.121
+Tabasco,Maize (grain),Huimanguillo,1.962,1.961,1.963,1.957,1.97,0.349,0.372,0.015,0.015
+Tabasco,Maize (grain),Jalpa de Méndez,1.219,1.222,1.221,1.248,1.246,0.089,0.079,0.017,0.028
+Tabasco,Maize (grain),Macuspana,1.866,1.868,1.872,1.892,1.934,0.312,0.151,0.016,0.017
+Tabasco,Maize (grain),Nacajuca,1.043,1.044,1.041,1.06,1.03,0.045,0.003,0.024,0.018
+Tabasco,Maize (grain),Paraíso,1.206,1.204,1.202,1.19,1.167,0.269,0.265,0.031,0.056
+Tabasco,Maize (grain),Tacotalpa,1.937,1.942,1.94,1.989,1.973,0.082,0.061,0.037,0.054
+Tabasco,Maize (grain),Tenosique,1.927,1.929,1.927,1.95,1.926,0.324,0.338,0.049,0.078
+Tlaxcala,Maize (grain),Españita,2.543,2.544,2.544,2.551,2.552,0.089,0.116,0.155,0.077
+Tlaxcala,Maize (grain),Sanctórum de Lázaro Cárdenas,2.599,2.62,2.612,2.803,2.727,0.019,0.021,0.082,0.096
+Oaxaca,Wheat (grain),Asunción Nochixtlán,1.263,1.248,1.247,1.106,1.104,0.077,0.098,0.098,0.078
+Oaxaca,Wheat (grain),San Bartolo Soyaltepec,1.272,1.244,1.238,0.989,0.934,0.284,0.27,0.026,0.318
+Oaxaca,Wheat (grain),San Mateo Etlatongo,2.187,2.17,2.142,2.014,1.736,0.455,0.784,0.074,0.147
+Oaxaca,Wheat (grain),San Pedro Coxcaltepec Cántaros,1.65,1.551,1.554,0.655,0.687,0.152,0.295,0.15,0.4
+Oaxaca,Wheat (grain),Santo Domingo Tonaltepec,1.73,1.635,1.68,0.781,1.228,0.068,0.41,0.045,0.54
+Puebla,Wheat (grain),Atexcal,1.82,1.787,1.78,1.486,1.422,0.271,0.171,0.206,0.149
+Puebla,Wheat (grain),Caltepec,1.037,0.996,0.996,0.627,0.63,0.787,0.693,0.07,0.161
+Puebla,Wheat (grain),Tehuacán,2.042,2.093,2.093,2.556,2.553,0.53,0.581,0.167,0.227
+Puebla,Wheat (grain),Zacatlán,2.25,2.299,2.25,2.74,2.25,0.829,0.675,0.485,0.05
+Puebla,Wheat (grain),Zapotitlán,1.2,1.156,1.157,0.756,0.771,0.285,0.539,0.055,0.28
+Tlaxcala,Wheat (grain),Españita,2.42,2.428,2.43,2.496,2.523,0.161,0.22,0.325,0.165
+Tlaxcala,Wheat (grain),Sanctórum de Lázaro Cárdenas,2.68,2.68,2.676,2.677,2.639,0.25,0.385,0.065,0.105
+Campeche,Zucchini,Campeche,9.978,9.927,9.98,9.469,9.999,1.835,0.812,0.54,0.718
+Michoacán,Zucchini,Zitácuaro,16.72,16.726,16.746,16.783,16.981,0.842,0.604,0.883,1.031
+Puebla,Zucchini,Atexcal,14.57,14.615,14.631,15.023,15.186,2.387,0.571,4.691,2.333
+Puebla,Zucchini,Tehuacán,15.405,15.261,15.268,13.971,14.04,3.11,2.091,2.433,1.277

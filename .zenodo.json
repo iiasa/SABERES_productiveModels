@@ -1,0 +1,16 @@
+{
+  "title": "SABERES Productive Models: forecasting municipal agricultural productivity",
+  "upload_type": "software",
+  "description": "Code to train probabilistic encoder-decoder LSTM models (one per municipality and crop) for nine Mexican states, using SIACON crop statistics and TerraClimate monthly climate data (2000–2024), and to produce yield forecasts one and two years ahead.",
+  "creators": [
+    {"name": "TODO, TODO", "affiliation": "TODO", "orcid": "0000-0000-0000-0000"}
+  ],
+  "license": "MIT",
+  "keywords": ["agricultural productivity", "crop yield prediction", "LSTM", "sequence-to-sequence", "probabilistic forecasting", "TerraClimate", "SIACON", "Mexico"],
+  "related_identifiers": [
+    {"relation": "requires", "identifier": "10.5281/zenodo.TODO", "resource_type": "dataset", "scheme": "doi"},
+    {"relation": "isSupplementTo", "identifier": "TODO-paper-DOI", "resource_type": "publication-article", "scheme": "doi"}
+  ],
+  "grants": [],
+  "notes": "TODO: SABERES project funding statement."
+}

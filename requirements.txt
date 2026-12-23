@@ -1,0 +1,9 @@
+torch==2.3.1
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.1
+scipy==1.14.0
+matplotlib==3.9.0
+xgboost==3.5.0  # optional: model xgb in src/model_tabular.py
+# optional, only for scripts/build_municipal_climate.py:
+# geopandas==1.1.1 shapely==2.1.1 rasterio==1.4.3 xarray==2024.11.0 netCDF4==1.7.6 requests==2.32.3

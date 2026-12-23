@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the associated dataset."
+title: "SABERES Productive Models: forecasting municipal agricultural productivity"
+version: 1.0.0
+date-released: 2026-12-22   # TODO: release date
+license: MIT
+repository-code: "https://github.com/iiasa/SABERES_productiveModels"
+authors:                    # TODO: complete authors and ORCID
+  - family-names: "TODO"
+    given-names: "TODO"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "TODO"
+keywords:
+  - agricultural productivity
+  - crop yield prediction
+  - LSTM
+  - sequence-to-sequence
+  - probabilistic forecasting
+  - TerraClimate
+  - SIACON
+  - Mexico
+references:
+  - type: dataset
+    title: "SABERES municipal crop yield and climate dataset (Mexico, 2000–2024)"
+    doi: "10.5281/zenodo.TODO"
+    authors:
+      - family-names: "TODO"
+        given-names: "TODO"

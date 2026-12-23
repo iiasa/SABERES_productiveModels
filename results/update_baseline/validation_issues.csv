@@ -1,0 +1,22 @@
+﻿state,file,year,level,issue
+Campeche,Calabacita_Campeche.csv,2004,warning,yield 0.45 t/ha far from the series median 7.15: check
+Campeche,Calabacita_Campeche.csv,2005,warning,yield 0.45 t/ha far from the series median 7.15: check
+Campeche,Calabacita_Campeche.csv,2006,warning,yield 0.81 t/ha far from the series median 7.15: check
+Campeche,Calabacita_Campeche.csv,2007,warning,yield 0.81 t/ha far from the series median 7.15: check
+Chiapas,Cafe cereza_Angel_Albino_Corzo.csv,2017,warning,yield 0.33 t/ha far from the series median 1.62: check
+Chiapas,Cafe cereza_Angel_Albino_Corzo.csv,2018,warning,yield 0.40 t/ha far from the series median 1.62: check
+Chiapas,Cafe cereza_La_Concordia.csv,2017,warning,yield 0.31 t/ha far from the series median 1.64: check
+Chiapas,Cafe cereza_La_Concordia.csv,2018,warning,yield 0.36 t/ha far from the series median 1.64: check
+Chiapas,Cafe cereza_Villaflores.csv,2017,warning,yield 0.25 t/ha far from the series median 2.37: check
+Chiapas,Cafe cereza_Villaflores.csv,2018,warning,yield 0.37 t/ha far from the series median 2.37: check
+Hidalgo,Maiz grano_Cardonal.csv,2011,warning,yield 7.80 t/ha far from the series median 1.53: check
+Hidalgo,Maiz grano_Cardonal.csv,2013,warning,yield 7.00 t/ha far from the series median 1.53: check
+Hidalgo,Maiz grano_Cardonal.csv,2022,warning,yield 7.90 t/ha far from the series median 1.53: check
+Puebla,Maiz grano_Caltepec.csv,2009,warning,yield 1.65 t/ha far from the series median 0.39: check
+Puebla,Maiz grano_Caltepec.csv,2024,warning,yield 1.60 t/ha far from the series median 0.39: check
+Puebla,Trigo grano_Caltepec.csv,2004,warning,yield 0.11 t/ha far from the series median 0.47: check
+Puebla,Trigo grano_Caltepec.csv,2005,warning,yield 0.11 t/ha far from the series median 0.47: check
+Puebla,Trigo grano_Zapotitlán.csv,2005,warning,yield 0.11 t/ha far from the series median 0.45: check
+Tlaxcala,Maiz grano_Sanctórum_de_Lázaro_Cárdenas.csv,2011,warning,yield 0.59 t/ha far from the series median 2.66: check
+Tlaxcala,Trigo grano_Españita.csv,2011,warning,yield 0.50 t/ha far from the series median 2.50: check
+Tlaxcala,Trigo grano_Sanctórum_de_Lázaro_Cárdenas.csv,2011,warning,yield 0.40 t/ha far from the series median 2.50: check

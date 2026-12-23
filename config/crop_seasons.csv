@@ -1,0 +1,24 @@
+crop,window,first_month,last_month,status,notes
+Maiz grano,season,5,10,paper,Spring-summer rainfed cycle (sowing May-June; harvest October-November)
+Frijol,season,6,10,paper,Spring-summer rainfed cycle
+Trigo grano,season,6,10,paper,Spring-summer rainfed cycle in the highland states of the dataset
+Calabacita,season,5,9,paper,Spring-summer cycle
+Cafe cereza,flowering,2,4,paper,Perennial: flowering in the dry season
+Cafe cereza,season,5,9,paper,Perennial: fruit growth in the rainy season
+Sorgo grano,season,6,10,default - review,Spring-summer rainfed cycle; autumn-winter irrigated sorghum needs its own row
+Cebada grano,season,6,10,default - review,Spring-summer rainfed cycle in the highlands (Hidalgo; Tlaxcala; Puebla)
+Avena forrajera,season,6,10,default - review,Spring-summer rainfed cycle in the highlands
+Haba grano,season,6,10,default - review,Spring-summer rainfed cycle in the highlands
+Arroz palay,season,6,11,default - review,Rainfed rice of the Gulf and southeast (sowing June-July; harvest November-December)
+Soya,season,6,10,default - review,Spring-summer rainfed cycle (Campeche; Chiapas)
+Cacahuate,season,6,10,default - review,Spring-summer rainfed cycle
+Chile verde,season,5,10,default - review,Spring-summer cycle; much chile is irrigated or grown in autumn-winter
+Jitomate,season,5,10,default - review,Spring-summer cycle; much tomato is irrigated or protected (weak link to outdoor climate)
+Cacao,season,1,12,default - review,Perennial: whole year until flowering and harvest windows are defined
+Caña de azúcar,season,1,12,default - review,Perennial (12-18 month cycle): whole year
+Naranja,season,1,12,default - review,Perennial: whole year until a flowering window is defined
+Limón,season,1,12,default - review,Perennial: whole year
+Mango,season,1,12,default - review,Perennial: whole year until a flowering window is defined
+Aguacate,season,1,12,default - review,Perennial: whole year until a flowering window is defined
+Plátano,season,1,12,default - review,Perennial: whole year
+Agave,season,1,12,default - review,Perennial (multi-year): whole year

@@ -1,0 +1,6 @@
+crop,series,improving,stable,declining,not_recovered,median_trend_pct_per_year,median_recent_yield,median_gap,median_gap_pct,area_weighted_gap_pct,climate_normals_loo_r2
+Cafe cereza,27,1,10,16,20,-2.4,1.18,0.2388,23.66,35.31,0.1329
+Calabacita,4,4,0,0,0,4.381,15.28,1.948,12.8,29.71,
+Frijol,58,24,32,2,11,0.6653,0.6295,0.1987,33.72,40.54,-0.1632
+Maiz grano,67,34,28,5,10,0.711,1.58,0.7214,44.09,50.31,0.1565
+Trigo grano,12,4,8,0,2,0.5893,1.574,0.5517,39.61,46.19,0.1012

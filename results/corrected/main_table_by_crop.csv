@@ -1,0 +1,201 @@
+crop,run,series,mae_t1,mae_t2,persistence_t1,persistence_t2,beats_persistence_t1_pct,beats_persistence_t2_pct
+Calabacita,persistence,4,2.137,1.34,2.137,1.34,0,0
+Frijol,persistence,58,0.068,0.07998,0.068,0.07998,0,0
+Maiz grano,persistence,67,0.2928,0.3013,0.2928,0.3013,0,0
+Cafe cereza,persistence,27,0.04509,0.0785,0.04509,0.0785,0,0
+Trigo grano,persistence,12,0.1472,0.2182,0.1472,0.2182,0,0
+Calabacita,seq2seq_per_municipality_strict,4,2.043,1.02,2.137,1.34,50,50
+Frijol,seq2seq_per_municipality_strict,58,0.11,0.1123,0.068,0.07998,31.03,34.48
+Maiz grano,seq2seq_per_municipality_strict,67,0.3843,0.3875,0.2928,0.3013,29.85,35.82
+Cafe cereza,seq2seq_per_municipality_strict,27,0.2709,0.2327,0.04509,0.0785,14.81,11.11
+Trigo grano,seq2seq_per_municipality_strict,12,0.3457,0.4268,0.1472,0.2182,16.67,25
+Calabacita,seq2seq_per_municipality_strict_level_lr0.001,4,3.324,2.42,2.137,1.34,25,50
+Frijol,seq2seq_per_municipality_strict_level_lr0.001,58,0.1062,0.116,0.068,0.07998,32.76,34.48
+Maiz grano,seq2seq_per_municipality_strict_level_lr0.001,67,0.3575,0.365,0.2928,0.3013,29.85,31.34
+Cafe cereza,seq2seq_per_municipality_strict_level_lr0.001,27,0.2502,0.1884,0.04509,0.0785,11.11,25.93
+Trigo grano,seq2seq_per_municipality_strict_level_lr0.001,12,0.3205,0.4284,0.1472,0.2182,33.33,25
+Calabacita,seq2seq_per_municipality_strict_delta_lr0.01,4,2.12,1.399,2.137,1.34,50,25
+Frijol,seq2seq_per_municipality_strict_delta_lr0.01,58,0.09215,0.09654,0.068,0.07998,34.48,48.28
+Maiz grano,seq2seq_per_municipality_strict_delta_lr0.01,67,0.3393,0.3442,0.2928,0.3013,38.81,47.76
+Cafe cereza,seq2seq_per_municipality_strict_delta_lr0.01,27,0.2116,0.2088,0.04509,0.0785,11.11,18.52
+Trigo grano,seq2seq_per_municipality_strict_delta_lr0.01,12,0.2603,0.3655,0.1472,0.2182,25,41.67
+Calabacita,seq2seq_per_municipality_strict_delta_lr0.001,4,2.086,1.379,2.137,1.34,50,50
+Frijol,seq2seq_per_municipality_strict_delta_lr0.001,58,0.07277,0.08289,0.068,0.07998,37.93,48.28
+Maiz grano,seq2seq_per_municipality_strict_delta_lr0.001,67,0.3334,0.3132,0.2928,0.3013,46.27,43.28
+Cafe cereza,seq2seq_per_municipality_strict_delta_lr0.001,27,0.1175,0.1611,0.04509,0.0785,14.81,25.93
+Trigo grano,seq2seq_per_municipality_strict_delta_lr0.001,12,0.2012,0.3027,0.1472,0.2182,33.33,50
+Calabacita,seq2seq_pooled_crop_state,4,1.737,0.9743,2.137,1.34,75,75
+Frijol,seq2seq_pooled_crop_state,58,0.1007,0.1209,0.068,0.07998,29.31,31.03
+Maiz grano,seq2seq_pooled_crop_state,67,0.3442,0.3674,0.2928,0.3013,31.34,32.84
+Cafe cereza,seq2seq_pooled_crop_state,27,0.3191,0.3034,0.04509,0.0785,3.704,11.11
+Trigo grano,seq2seq_pooled_crop_state,12,0.3191,0.4076,0.1472,0.2182,41.67,16.67
+Calabacita,seq2seq_pooled_crop_state_level_lr0.001,4,3.214,2.38,2.137,1.34,25,50
+Frijol,seq2seq_pooled_crop_state_level_lr0.001,58,0.1029,0.1206,0.068,0.07998,34.48,27.59
+Maiz grano,seq2seq_pooled_crop_state_level_lr0.001,67,0.3707,0.393,0.2928,0.3013,26.87,26.87
+Cafe cereza,seq2seq_pooled_crop_state_level_lr0.001,27,0.3875,0.364,0.04509,0.0785,7.407,7.407
+Trigo grano,seq2seq_pooled_crop_state_level_lr0.001,12,0.2898,0.3488,0.1472,0.2182,33.33,16.67
+Calabacita,seq2seq_pooled_crop_state_delta_lr0.01,4,2.088,1.275,2.137,1.34,75,75
+Frijol,seq2seq_pooled_crop_state_delta_lr0.01,58,0.07854,0.106,0.068,0.07998,44.83,41.38
+Maiz grano,seq2seq_pooled_crop_state_delta_lr0.01,67,0.3092,0.3691,0.2928,0.3013,61.19,46.27
+Cafe cereza,seq2seq_pooled_crop_state_delta_lr0.01,27,0.1637,0.1905,0.04509,0.0785,14.81,11.11
+Trigo grano,seq2seq_pooled_crop_state_delta_lr0.01,12,0.1671,0.2133,0.1472,0.2182,25,58.33
+Calabacita,seq2seq_pooled_crop_state_delta_lr0.001,4,2.012,1.404,2.137,1.34,75,50
+Frijol,seq2seq_pooled_crop_state_delta_lr0.001,58,0.06996,0.1013,0.068,0.07998,48.28,37.93
+Maiz grano,seq2seq_pooled_crop_state_delta_lr0.001,67,0.2901,0.2948,0.2928,0.3013,67.16,61.19
+Cafe cereza,seq2seq_pooled_crop_state_delta_lr0.001,27,0.1332,0.1778,0.04509,0.0785,22.22,29.63
+Trigo grano,seq2seq_pooled_crop_state_delta_lr0.001,12,0.1713,0.2226,0.1472,0.2182,0,66.67
+Calabacita,seq2seq_pooled_crop,4,1.929,1.196,2.137,1.34,50,75
+Frijol,seq2seq_pooled_crop,58,0.1112,0.1269,0.068,0.07998,29.31,27.59
+Maiz grano,seq2seq_pooled_crop,67,0.4075,0.444,0.2928,0.3013,31.34,28.36
+Cafe cereza,seq2seq_pooled_crop,27,0.3532,0.2907,0.04509,0.0785,11.11,25.93
+Trigo grano,seq2seq_pooled_crop,12,0.3355,0.3953,0.1472,0.2182,25,8.333
+Calabacita,seq2seq_pooled_crop_level_lr0.001,4,2.67,1.758,2.137,1.34,50,50
+Frijol,seq2seq_pooled_crop_level_lr0.001,58,0.1108,0.1282,0.068,0.07998,32.76,31.03
+Maiz grano,seq2seq_pooled_crop_level_lr0.001,67,0.4017,0.4356,0.2928,0.3013,31.34,29.85
+Cafe cereza,seq2seq_pooled_crop_level_lr0.001,27,0.3932,0.3258,0.04509,0.0785,14.81,11.11
+Trigo grano,seq2seq_pooled_crop_level_lr0.001,12,0.2881,0.3818,0.1472,0.2182,33.33,8.333
+Calabacita,seq2seq_pooled_crop_delta_lr0.01,4,2.275,1.255,2.137,1.34,25,75
+Frijol,seq2seq_pooled_crop_delta_lr0.01,58,0.07054,0.0839,0.068,0.07998,53.45,46.55
+Maiz grano,seq2seq_pooled_crop_delta_lr0.01,67,0.3092,0.3069,0.2928,0.3013,47.76,50.75
+Cafe cereza,seq2seq_pooled_crop_delta_lr0.01,27,0.09178,0.1736,0.04509,0.0785,22.22,18.52
+Trigo grano,seq2seq_pooled_crop_delta_lr0.01,12,0.199,0.2856,0.1472,0.2182,50,8.333
+Calabacita,seq2seq_pooled_crop_delta_lr0.001,4,2.152,1.285,2.137,1.34,50,75
+Frijol,seq2seq_pooled_crop_delta_lr0.001,58,0.06931,0.09068,0.068,0.07998,62.07,34.48
+Maiz grano,seq2seq_pooled_crop_delta_lr0.001,67,0.3121,0.3164,0.2928,0.3013,47.76,41.79
+Cafe cereza,seq2seq_pooled_crop_delta_lr0.001,27,0.0878,0.1581,0.04509,0.0785,25.93,11.11
+Trigo grano,seq2seq_pooled_crop_delta_lr0.001,12,0.1398,0.2887,0.1472,0.2182,58.33,33.33
+Calabacita,seq2seq_per_municipality_original_leaked,4,0.0687,,,,0,0
+Frijol,seq2seq_per_municipality_original_leaked,58,0.005866,,,,0,0
+Maiz grano,seq2seq_per_municipality_original_leaked,67,0.02023,,,,0,0
+Cafe cereza,seq2seq_per_municipality_original_leaked,27,0.0232,,,,0,0
+Trigo grano,seq2seq_per_municipality_original_leaked,12,0.03192,,,,0,0
+Calabacita,hist_clim_ridge,4,2.214,1.768,2.137,1.34,50,25
+Frijol,hist_clim_ridge,58,0.08227,0.09267,0.068,0.07998,48.28,44.83
+Maiz grano,hist_clim_ridge,67,0.3278,0.331,0.2928,0.3013,49.25,58.21
+Cafe cereza,hist_clim_ridge,27,0.1169,0.1821,0.04509,0.0785,18.52,3.704
+Trigo grano,hist_clim_ridge,12,0.1455,0.2433,0.1472,0.2182,41.67,66.67
+Calabacita,hist_clim_rf,4,2.318,1.859,2.137,1.34,50,25
+Frijol,hist_clim_rf,58,0.07716,0.09941,0.068,0.07998,34.48,29.31
+Maiz grano,hist_clim_rf,67,0.3239,0.3298,0.2928,0.3013,35.82,41.79
+Cafe cereza,hist_clim_rf,27,0.08112,0.1441,0.04509,0.0785,14.81,29.63
+Trigo grano,hist_clim_rf,12,0.1626,0.2833,0.1472,0.2182,25,33.33
+Calabacita,hist_clim_gbm,4,3.501,2.442,2.137,1.34,0,25
+Frijol,hist_clim_gbm,58,0.08782,0.1086,0.068,0.07998,36.21,27.59
+Maiz grano,hist_clim_gbm,67,0.3307,0.3449,0.2928,0.3013,26.87,37.31
+Cafe cereza,hist_clim_gbm,27,0.1331,0.1376,0.04509,0.0785,11.11,14.81
+Trigo grano,hist_clim_gbm,12,0.2876,0.3734,0.1472,0.2182,16.67,8.333
+Calabacita,hist_clim_xgb,4,3.383,2.24,2.137,1.34,0,50
+Frijol,hist_clim_xgb,58,0.07936,0.1042,0.068,0.07998,39.66,29.31
+Maiz grano,hist_clim_xgb,67,0.2677,0.3265,0.2928,0.3013,37.31,40.3
+Cafe cereza,hist_clim_xgb,27,0.131,0.1286,0.04509,0.0785,14.81,11.11
+Trigo grano,hist_clim_xgb,12,0.2224,0.4325,0.1472,0.2182,8.333,8.333
+Calabacita,hist_clim_cbr,4,3.188,2.793,2.137,1.34,25,25
+Frijol,hist_clim_cbr,58,0.07664,0.09863,0.068,0.07998,41.38,36.21
+Maiz grano,hist_clim_cbr,67,0.3035,0.3078,0.2928,0.3013,47.76,55.22
+Cafe cereza,hist_clim_cbr,27,0.07397,0.1295,0.04509,0.0785,25.93,25.93
+Trigo grano,hist_clim_cbr,12,0.3201,0.2433,0.1472,0.2182,16.67,33.33
+Calabacita,hist_clim_cbrw,4,3.508,3.344,2.137,1.34,0,25
+Frijol,hist_clim_cbrw,58,0.09195,0.09025,0.068,0.07998,32.76,46.55
+Maiz grano,hist_clim_cbrw,67,0.2839,0.2947,0.2928,0.3013,49.25,49.25
+Cafe cereza,hist_clim_cbrw,27,0.08327,0.1619,0.04509,0.0785,29.63,14.81
+Trigo grano,hist_clim_cbrw,12,0.1972,0.268,0.1472,0.2182,25,41.67
+Calabacita,hist_only_ridge,4,2.121,2.203,2.137,1.34,75,50
+Frijol,hist_only_ridge,58,0.07162,0.08878,0.068,0.07998,63.79,53.45
+Maiz grano,hist_only_ridge,67,0.2729,0.3222,0.2928,0.3013,55.22,55.22
+Cafe cereza,hist_only_ridge,27,0.06392,0.114,0.04509,0.0785,33.33,22.22
+Trigo grano,hist_only_ridge,12,0.2092,0.2638,0.1472,0.2182,50,33.33
+Calabacita,hist_only_rf,4,2.482,2.594,2.137,1.34,50,25
+Frijol,hist_only_rf,58,0.07521,0.09999,0.068,0.07998,44.83,37.93
+Maiz grano,hist_only_rf,67,0.2649,0.3336,0.2928,0.3013,38.81,40.3
+Cafe cereza,hist_only_rf,27,0.1047,0.1814,0.04509,0.0785,7.407,14.81
+Trigo grano,hist_only_rf,12,0.1519,0.2657,0.1472,0.2182,50,8.333
+Calabacita,hist_only_gbm,4,3.761,3.043,2.137,1.34,50,25
+Frijol,hist_only_gbm,58,0.08069,0.1051,0.068,0.07998,39.66,44.83
+Maiz grano,hist_only_gbm,67,0.2978,0.3552,0.2928,0.3013,32.84,34.33
+Cafe cereza,hist_only_gbm,27,0.1228,0.1687,0.04509,0.0785,14.81,18.52
+Trigo grano,hist_only_gbm,12,0.2489,0.3164,0.1472,0.2182,25,33.33
+Calabacita,hist_only_xgb,4,2.662,2.072,2.137,1.34,50,50
+Frijol,hist_only_xgb,58,0.07964,0.1048,0.068,0.07998,41.38,39.66
+Maiz grano,hist_only_xgb,67,0.2936,0.3483,0.2928,0.3013,35.82,32.84
+Cafe cereza,hist_only_xgb,27,0.1013,0.1425,0.04509,0.0785,18.52,22.22
+Trigo grano,hist_only_xgb,12,0.181,0.3375,0.1472,0.2182,33.33,16.67
+Calabacita,hist_only_cbr,4,2.396,1.709,2.137,1.34,25,25
+Frijol,hist_only_cbr,58,0.07222,0.1025,0.068,0.07998,46.55,32.76
+Maiz grano,hist_only_cbr,67,0.2716,0.3054,0.2928,0.3013,38.81,47.76
+Cafe cereza,hist_only_cbr,27,0.1042,0.1989,0.04509,0.0785,18.52,14.81
+Trigo grano,hist_only_cbr,12,0.1684,0.2776,0.1472,0.2182,58.33,33.33
+Calabacita,hist_only_cbrw,4,3.068,3.47,2.137,1.34,0,25
+Frijol,hist_only_cbrw,58,0.08019,0.1001,0.068,0.07998,34.48,37.93
+Maiz grano,hist_only_cbrw,67,0.3056,0.3572,0.2928,0.3013,43.28,32.84
+Cafe cereza,hist_only_cbrw,27,0.09672,0.1871,0.04509,0.0785,11.11,14.81
+Trigo grano,hist_only_cbrw,12,0.1893,0.3333,0.1472,0.2182,33.33,25
+Calabacita,trend,4,2.549,2.993,2.137,1.34,50,25
+Frijol,trend,58,0.1076,0.1207,0.068,0.07998,29.31,34.48
+Maiz grano,trend,67,0.3593,0.3531,0.2928,0.3013,25.37,32.84
+Cafe cereza,trend,27,0.3663,0.4622,0.04509,0.0785,3.704,7.407
+Trigo grano,trend,12,0.2516,0.3411,0.1472,0.2182,41.67,33.33
+Calabacita,clim_only_zero,4,3.781,3.014,2.137,1.34,25,50
+Frijol,clim_only_zero,58,0.1075,0.1254,0.068,0.07998,34.48,31.03
+Maiz grano,clim_only_zero,67,0.4013,0.4295,0.2928,0.3013,28.36,28.36
+Cafe cereza,clim_only_zero,27,0.4112,0.4304,0.04509,0.0785,14.81,18.52
+Trigo grano,clim_only_zero,12,0.2472,0.3729,0.1472,0.2182,58.33,16.67
+Calabacita,clim_only_ridge,4,3.691,2.182,2.137,1.34,50,75
+Frijol,clim_only_ridge,58,0.1105,0.1379,0.068,0.07998,34.48,27.59
+Maiz grano,clim_only_ridge,67,0.4423,0.4199,0.2928,0.3013,25.37,28.36
+Cafe cereza,clim_only_ridge,27,0.2793,0.2513,0.04509,0.0785,14.81,18.52
+Trigo grano,clim_only_ridge,12,0.2907,0.3656,0.1472,0.2182,33.33,25
+Calabacita,clim_only_rf,4,2.784,1.558,2.137,1.34,50,50
+Frijol,clim_only_rf,58,0.111,0.123,0.068,0.07998,32.76,29.31
+Maiz grano,clim_only_rf,67,0.3839,0.4141,0.2928,0.3013,28.36,26.87
+Cafe cereza,clim_only_rf,27,0.2684,0.239,0.04509,0.0785,7.407,18.52
+Trigo grano,clim_only_rf,12,0.25,0.3572,0.1472,0.2182,33.33,16.67
+Calabacita,clim_only_gbm,4,2.73,1.823,2.137,1.34,50,50
+Frijol,clim_only_gbm,58,0.1195,0.127,0.068,0.07998,24.14,27.59
+Maiz grano,clim_only_gbm,67,0.4074,0.4495,0.2928,0.3013,26.87,23.88
+Cafe cereza,clim_only_gbm,27,0.2673,0.2705,0.04509,0.0785,0,18.52
+Trigo grano,clim_only_gbm,12,0.3197,0.3584,0.1472,0.2182,16.67,8.333
+Calabacita,clim_only_xgb,4,3.5,1.665,2.137,1.34,50,50
+Frijol,clim_only_xgb,58,0.1289,0.1261,0.068,0.07998,24.14,32.76
+Maiz grano,clim_only_xgb,67,0.4198,0.4066,0.2928,0.3013,26.87,20.9
+Cafe cereza,clim_only_xgb,27,0.2743,0.2631,0.04509,0.0785,3.704,7.407
+Trigo grano,clim_only_xgb,12,0.3883,0.4539,0.1472,0.2182,16.67,16.67
+Calabacita,clim_only_cbr,4,4.081,3.248,2.137,1.34,50,25
+Frijol,clim_only_cbr,58,0.1142,0.1403,0.068,0.07998,20.69,27.59
+Maiz grano,clim_only_cbr,67,0.4109,0.4042,0.2928,0.3013,26.87,29.85
+Cafe cereza,clim_only_cbr,27,0.3335,0.2372,0.04509,0.0785,7.407,14.81
+Trigo grano,clim_only_cbr,12,0.2742,0.3883,0.1472,0.2182,33.33,8.333
+Calabacita,clim_only_cbrw,4,3.06,2.137,2.137,1.34,25,50
+Frijol,clim_only_cbrw,58,0.1195,0.1358,0.068,0.07998,31.03,27.59
+Maiz grano,clim_only_cbrw,67,0.4131,0.4202,0.2928,0.3013,29.85,31.34
+Cafe cereza,clim_only_cbrw,27,0.3704,0.2763,0.04509,0.0785,7.407,14.81
+Trigo grano,clim_only_cbrw,12,0.3345,0.3543,0.1472,0.2182,33.33,25
+Calabacita,trend_clim_ridge,4,2.544,2.927,2.137,1.34,50,25
+Frijol,trend_clim_ridge,58,0.1106,0.1216,0.068,0.07998,24.14,31.03
+Maiz grano,trend_clim_ridge,67,0.3601,0.3515,0.2928,0.3013,23.88,32.84
+Cafe cereza,trend_clim_ridge,27,0.3517,0.4566,0.04509,0.0785,3.704,7.407
+Trigo grano,trend_clim_ridge,12,0.2522,0.3447,0.1472,0.2182,25,41.67
+Calabacita,trend_clim_rf,4,2.599,3.193,2.137,1.34,50,25
+Frijol,trend_clim_rf,58,0.1128,0.1203,0.068,0.07998,22.41,32.76
+Maiz grano,trend_clim_rf,67,0.3604,0.3628,0.2928,0.3013,22.39,31.34
+Cafe cereza,trend_clim_rf,27,0.3778,0.5379,0.04509,0.0785,3.704,7.407
+Trigo grano,trend_clim_rf,12,0.3634,0.3649,0.1472,0.2182,16.67,25
+Calabacita,trend_clim_gbm,4,2.374,3.493,2.137,1.34,50,25
+Frijol,trend_clim_gbm,58,0.1082,0.1236,0.068,0.07998,27.59,31.03
+Maiz grano,trend_clim_gbm,67,0.3532,0.3543,0.2928,0.3013,23.88,31.34
+Cafe cereza,trend_clim_gbm,27,0.3708,0.5221,0.04509,0.0785,3.704,7.407
+Trigo grano,trend_clim_gbm,12,0.4459,0.38,0.1472,0.2182,16.67,33.33
+Calabacita,trend_clim_xgb,4,2.308,3.678,2.137,1.34,50,25
+Frijol,trend_clim_xgb,58,0.108,0.1223,0.068,0.07998,25.86,31.03
+Maiz grano,trend_clim_xgb,67,0.3567,0.3633,0.2928,0.3013,20.9,31.34
+Cafe cereza,trend_clim_xgb,27,0.3718,0.5871,0.04509,0.0785,7.407,7.407
+Trigo grano,trend_clim_xgb,12,0.4424,0.372,0.1472,0.2182,16.67,41.67
+Calabacita,trend_clim_cbr,4,2.418,2.828,2.137,1.34,50,25
+Frijol,trend_clim_cbr,58,0.1154,0.1241,0.068,0.07998,20.69,34.48
+Maiz grano,trend_clim_cbr,67,0.352,0.365,0.2928,0.3013,23.88,32.84
+Cafe cereza,trend_clim_cbr,27,0.3845,0.4699,0.04509,0.0785,7.407,3.704
+Trigo grano,trend_clim_cbr,12,0.2627,0.3404,0.1472,0.2182,33.33,33.33
+Calabacita,trend_clim_cbrw,4,2.388,2.855,2.137,1.34,50,25
+Frijol,trend_clim_cbrw,58,0.1108,0.1418,0.068,0.07998,22.41,27.59
+Maiz grano,trend_clim_cbrw,67,0.3584,0.3702,0.2928,0.3013,26.87,32.84
+Cafe cereza,trend_clim_cbrw,27,0.3786,0.5345,0.04509,0.0785,7.407,0
+Trigo grano,trend_clim_cbrw,12,0.2825,0.3462,0.1472,0.2182,16.67,41.67

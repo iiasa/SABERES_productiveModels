@@ -1,0 +1,31 @@
+model,crop,series,mae_t1,mae_t2,ratio_t1,ratio_t2,beats_persistence_t1_pct
+persistence,all,168,0.2089,0.2079,1,1,0
+persistence,Cafe cereza,27,0.04509,0.0785,1,1,0
+persistence,Calabacita,4,2.137,1.34,1,1,0
+persistence,Frijol,58,0.068,0.07998,1,1,0
+persistence,Maiz grano,67,0.2928,0.3013,1,1,0
+persistence,Trigo grano,12,0.1472,0.2182,1,1,0
+trend,all,168,0.318,0.3524,1.522,1.695,25
+trend,Cafe cereza,27,0.3663,0.4622,8.125,5.888,3.704
+trend,Calabacita,4,2.549,2.993,1.193,2.234,50
+trend,Frijol,58,0.1076,0.1207,1.583,1.51,29.31
+trend,Maiz grano,67,0.3593,0.3531,1.227,1.172,25.37
+trend,Trigo grano,12,0.2516,0.3411,1.71,1.563,41.67
+ridge,all,168,0.2093,0.2488,1.002,1.197,54.76
+ridge,Cafe cereza,27,0.06392,0.114,1.418,1.453,33.33
+ridge,Calabacita,4,2.121,2.203,0.9929,1.644,75
+ridge,Frijol,58,0.07162,0.08878,1.053,1.11,63.79
+ridge,Maiz grano,67,0.2729,0.3222,0.9319,1.07,55.22
+ridge,Trigo grano,12,0.2092,0.2638,1.421,1.209,50
+rf,all,168,0.2184,0.2774,1.045,1.335,36.9
+rf,Cafe cereza,27,0.1047,0.1814,2.323,2.31,7.407
+rf,Calabacita,4,2.482,2.594,1.162,1.936,50
+rf,Frijol,58,0.07521,0.09999,1.106,1.25,44.83
+rf,Maiz grano,67,0.2649,0.3336,0.9047,1.107,38.81
+rf,Trigo grano,12,0.1519,0.2657,1.032,1.218,50
+cbr,all,168,0.2191,0.2496,1.049,1.201,39.29
+cbr,Cafe cereza,27,0.1042,0.1989,2.312,2.533,18.52
+cbr,Calabacita,4,2.396,1.709,1.122,1.276,25
+cbr,Frijol,58,0.07222,0.1025,1.062,1.281,46.55
+cbr,Maiz grano,67,0.2716,0.3054,0.9277,1.014,38.81
+cbr,Trigo grano,12,0.1684,0.2776,1.144,1.272,58.33

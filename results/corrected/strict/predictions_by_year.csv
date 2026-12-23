@@ -1,0 +1,1009 @@
+﻿State,Municipality,Crop,Year,Horizon,Forecast origin,Type,Observed yield,LSTM prediction,LSTM sd,Persistence,Published forecast
+Campeche,Calakmul,Beans,2022,t+1,2021,test,0.712,0.565,0.108,0.705,
+Campeche,Calakmul,Beans,2023,t+1,2022,test,0.778,0.575,0.108,0.712,
+Campeche,Calakmul,Beans,2023,t+2,2021,test,0.778,0.595,0.07,0.705,
+Campeche,Calakmul,Beans,2024,t+2,2022,test,0.72,0.602,0.069,0.712,
+Campeche,Calakmul,Beans,2025,t+1,2024,forecast,,0.704,0.05,0.72,0.718
+Campeche,Calakmul,Beans,2026,t+2,2024,forecast,,0.687,0.049,0.72,0.717
+Campeche,Calakmul,Maize (grain),2022,t+1,2021,test,1.577,1.021,0.329,1.42,
+Campeche,Calakmul,Maize (grain),2023,t+1,2022,test,1.742,1.057,0.297,1.577,
+Campeche,Calakmul,Maize (grain),2023,t+2,2021,test,1.742,1.054,0.303,1.42,
+Campeche,Calakmul,Maize (grain),2024,t+2,2022,test,1.418,1.077,0.282,1.577,
+Campeche,Calakmul,Maize (grain),2025,t+1,2024,forecast,,1.559,0.272,1.418,1.433
+Campeche,Calakmul,Maize (grain),2026,t+2,2024,forecast,,1.529,0.257,1.418,1.43
+Campeche,Campeche,Beans,2022,t+1,2021,test,0.767,0.718,0.034,0.65,
+Campeche,Campeche,Beans,2023,t+1,2022,test,0.807,0.655,0.023,0.767,
+Campeche,Campeche,Beans,2023,t+2,2021,test,0.807,0.787,0.068,0.65,
+Campeche,Campeche,Beans,2024,t+2,2022,test,0.8,0.673,0.03,0.767,
+Campeche,Campeche,Beans,2025,t+1,2024,forecast,,0.837,0.014,0.8,0.804
+Campeche,Campeche,Beans,2026,t+2,2024,forecast,,0.808,0.008,0.8,0.801
+Campeche,Campeche,Maize (grain),2022,t+1,2021,test,3.054,3.998,0.108,4.15,
+Campeche,Campeche,Maize (grain),2023,t+1,2022,test,4.604,3.874,0.173,3.054,
+Campeche,Campeche,Maize (grain),2023,t+2,2021,test,4.604,4.058,0.09,4.15,
+Campeche,Campeche,Maize (grain),2024,t+2,2022,test,4.947,3.695,0.228,3.054,
+Campeche,Campeche,Maize (grain),2025,t+1,2024,forecast,,4.487,0.332,4.947,4.901
+Campeche,Campeche,Maize (grain),2026,t+2,2024,forecast,,4.692,0.206,4.947,4.922
+Campeche,Campeche,Zucchini,2022,t+1,2021,test,10.334,7.996,1.532,10.416,
+Campeche,Campeche,Zucchini,2023,t+1,2022,test,9.335,8.003,1.529,10.334,
+Campeche,Campeche,Zucchini,2023,t+2,2021,test,9.335,8.838,1.508,10.416,
+Campeche,Campeche,Zucchini,2024,t+2,2022,test,9.978,8.851,1.505,10.334,
+Campeche,Campeche,Zucchini,2025,t+1,2024,forecast,,9.469,0.137,9.978,9.927
+Campeche,Campeche,Zucchini,2026,t+2,2024,forecast,,9.999,0.125,9.978,9.98
+Campeche,Carmen,Beans,2022,t+1,2021,test,0.5,0.56,0.061,0.51,
+Campeche,Carmen,Beans,2023,t+1,2022,test,0.77,0.561,0.062,0.5,
+Campeche,Carmen,Beans,2023,t+2,2021,test,0.77,0.568,0.055,0.51,
+Campeche,Carmen,Beans,2024,t+2,2022,test,0.65,0.569,0.055,0.5,
+Campeche,Carmen,Beans,2025,t+1,2024,forecast,,0.62,0.153,0.65,0.647
+Campeche,Carmen,Beans,2026,t+2,2024,forecast,,0.612,0.122,0.65,0.646
+Campeche,Carmen,Maize (grain),2022,t+1,2021,test,1.696,0.84,0.099,0.95,
+Campeche,Carmen,Maize (grain),2023,t+1,2022,test,1.888,0.847,0.096,1.696,
+Campeche,Carmen,Maize (grain),2023,t+2,2021,test,1.888,0.836,0.099,0.95,
+Campeche,Carmen,Maize (grain),2024,t+2,2022,test,1.88,0.831,0.09,1.696,
+Campeche,Carmen,Maize (grain),2025,t+1,2024,forecast,,1.188,0.816,1.88,1.81
+Campeche,Carmen,Maize (grain),2026,t+2,2024,forecast,,1.176,0.781,1.88,1.809
+Campeche,Hopelchén,Maize (grain),2022,t+1,2021,test,2.294,3.744,0.185,3.627,
+Campeche,Hopelchén,Maize (grain),2023,t+1,2022,test,3.42,3.786,0.176,2.294,
+Campeche,Hopelchén,Maize (grain),2023,t+2,2021,test,3.42,3.7,0.188,3.627,
+Campeche,Hopelchén,Maize (grain),2024,t+2,2022,test,4.17,3.792,0.142,2.294,
+Campeche,Hopelchén,Maize (grain),2025,t+1,2024,forecast,,3.203,0.695,4.17,4.074
+Campeche,Hopelchén,Maize (grain),2026,t+2,2024,forecast,,3.219,0.612,4.17,4.075
+Chiapas,Angel Albino Corzo,Beans,2022,t+1,2021,test,0.85,0.817,0.121,0.82,
+Chiapas,Angel Albino Corzo,Beans,2023,t+1,2022,test,0.76,0.818,0.11,0.85,
+Chiapas,Angel Albino Corzo,Beans,2023,t+2,2021,test,0.76,0.841,0.08,0.82,
+Chiapas,Angel Albino Corzo,Beans,2024,t+2,2022,test,0.75,0.842,0.076,0.85,
+Chiapas,Angel Albino Corzo,Beans,2025,t+1,2024,forecast,,0.801,0.11,0.75,0.755
+Chiapas,Angel Albino Corzo,Beans,2026,t+2,2024,forecast,,0.828,0.076,0.75,0.758
+Chiapas,Angel Albino Corzo,Coffee (cherry),2022,t+1,2021,test,0.95,0.927,0.589,1.0,
+Chiapas,Angel Albino Corzo,Coffee (cherry),2023,t+1,2022,test,0.92,0.943,0.567,0.95,
+Chiapas,Angel Albino Corzo,Coffee (cherry),2023,t+2,2021,test,0.92,0.815,0.42,1.0,
+Chiapas,Angel Albino Corzo,Coffee (cherry),2024,t+2,2022,test,0.9,0.831,0.409,0.95,
+Chiapas,Angel Albino Corzo,Coffee (cherry),2025,t+1,2024,forecast,,0.853,0.29,0.9,0.895
+Chiapas,Angel Albino Corzo,Coffee (cherry),2026,t+2,2024,forecast,,0.658,0.227,0.9,0.876
+Chiapas,Angel Albino Corzo,Maize (grain),2022,t+1,2021,test,2.67,2.854,0.175,2.59,
+Chiapas,Angel Albino Corzo,Maize (grain),2023,t+1,2022,test,2.61,2.85,0.144,2.67,
+Chiapas,Angel Albino Corzo,Maize (grain),2023,t+2,2021,test,2.61,2.868,0.213,2.59,
+Chiapas,Angel Albino Corzo,Maize (grain),2024,t+2,2022,test,2.62,2.856,0.183,2.67,
+Chiapas,Angel Albino Corzo,Maize (grain),2025,t+1,2024,forecast,,2.702,0.102,2.62,2.628
+Chiapas,Angel Albino Corzo,Maize (grain),2026,t+2,2024,forecast,,2.734,0.11,2.62,2.631
+Chiapas,Catazajá,Beans,2022,t+1,2021,test,0.451,0.435,0.011,0.45,
+Chiapas,Catazajá,Beans,2023,t+1,2022,test,0.46,0.436,0.011,0.451,
+Chiapas,Catazajá,Beans,2023,t+2,2021,test,0.46,0.447,0.009,0.45,
+Chiapas,Catazajá,Beans,2024,t+2,2022,test,0.47,0.448,0.009,0.451,
+Chiapas,Catazajá,Beans,2025,t+1,2024,forecast,,0.456,0.007,0.47,0.469
+Chiapas,Catazajá,Beans,2026,t+2,2024,forecast,,0.47,0.008,0.47,0.47
+Chiapas,Catazajá,Maize (grain),2022,t+1,2021,test,1.774,1.192,0.163,1.32,
+Chiapas,Catazajá,Maize (grain),2023,t+1,2022,test,1.34,1.199,0.17,1.774,
+Chiapas,Catazajá,Maize (grain),2023,t+2,2021,test,1.34,1.2,0.167,1.32,
+Chiapas,Catazajá,Maize (grain),2024,t+2,2022,test,1.388,1.209,0.17,1.774,
+Chiapas,Catazajá,Maize (grain),2025,t+1,2024,forecast,,1.234,0.093,1.388,1.373
+Chiapas,Catazajá,Maize (grain),2026,t+2,2024,forecast,,1.249,0.096,1.388,1.374
+Chiapas,Chilón,Beans,2022,t+1,2021,test,0.405,0.4,0.015,0.419,
+Chiapas,Chilón,Beans,2023,t+1,2022,test,0.428,0.401,0.015,0.405,
+Chiapas,Chilón,Beans,2023,t+2,2021,test,0.428,0.399,0.013,0.419,
+Chiapas,Chilón,Beans,2024,t+2,2022,test,0.438,0.399,0.013,0.405,
+Chiapas,Chilón,Beans,2025,t+1,2024,forecast,,0.427,0.012,0.438,0.437
+Chiapas,Chilón,Beans,2026,t+2,2024,forecast,,0.422,0.011,0.438,0.436
+Chiapas,Chilón,Coffee (cherry),2022,t+1,2021,test,1.178,2.233,0.066,1.17,
+Chiapas,Chilón,Coffee (cherry),2023,t+1,2022,test,1.19,2.06,0.071,1.178,
+Chiapas,Chilón,Coffee (cherry),2023,t+2,2021,test,1.19,1.898,0.098,1.17,
+Chiapas,Chilón,Coffee (cherry),2024,t+2,2022,test,1.2,1.689,0.097,1.178,
+Chiapas,Chilón,Coffee (cherry),2025,t+1,2024,forecast,,1.17,0.006,1.2,1.197
+Chiapas,Chilón,Coffee (cherry),2026,t+2,2024,forecast,,1.183,0.008,1.2,1.198
+Chiapas,Chilón,Maize (grain),2022,t+1,2021,test,1.492,1.315,0.022,1.34,
+Chiapas,Chilón,Maize (grain),2023,t+1,2022,test,1.362,1.32,0.021,1.492,
+Chiapas,Chilón,Maize (grain),2023,t+2,2021,test,1.362,1.327,0.022,1.34,
+Chiapas,Chilón,Maize (grain),2024,t+2,2022,test,1.382,1.339,0.019,1.492,
+Chiapas,Chilón,Maize (grain),2025,t+1,2024,forecast,,1.398,0.066,1.382,1.384
+Chiapas,Chilón,Maize (grain),2026,t+2,2024,forecast,,1.391,0.063,1.382,1.383
+Chiapas,La Concordia,Beans,2022,t+1,2021,test,0.886,0.867,0.052,0.88,
+Chiapas,La Concordia,Beans,2023,t+1,2022,test,0.854,0.866,0.052,0.886,
+Chiapas,La Concordia,Beans,2023,t+2,2021,test,0.854,0.871,0.05,0.88,
+Chiapas,La Concordia,Beans,2024,t+2,2022,test,0.806,0.87,0.05,0.886,
+Chiapas,La Concordia,Beans,2025,t+1,2024,forecast,,0.866,0.039,0.806,0.812
+Chiapas,La Concordia,Beans,2026,t+2,2024,forecast,,0.87,0.037,0.806,0.812
+Chiapas,La Concordia,Coffee (cherry),2022,t+1,2021,test,0.96,1.361,0.545,1.0,
+Chiapas,La Concordia,Coffee (cherry),2023,t+1,2022,test,1.05,1.15,0.774,0.96,
+Chiapas,La Concordia,Coffee (cherry),2023,t+2,2021,test,1.05,0.973,0.289,1.0,
+Chiapas,La Concordia,Coffee (cherry),2024,t+2,2022,test,1.02,0.895,0.392,0.96,
+Chiapas,La Concordia,Coffee (cherry),2025,t+1,2024,forecast,,0.385,0.022,1.02,0.956
+Chiapas,La Concordia,Coffee (cherry),2026,t+2,2024,forecast,,0.63,0.022,1.02,0.981
+Chiapas,La Concordia,Maize (grain),2022,t+1,2021,test,3.961,3.494,0.302,3.345,
+Chiapas,La Concordia,Maize (grain),2023,t+1,2022,test,3.783,3.275,0.245,3.961,
+Chiapas,La Concordia,Maize (grain),2023,t+2,2021,test,3.783,3.513,0.299,3.345,
+Chiapas,La Concordia,Maize (grain),2024,t+2,2022,test,4.442,3.297,0.268,3.961,
+Chiapas,La Concordia,Maize (grain),2025,t+1,2024,forecast,,4.188,0.209,4.442,4.416
+Chiapas,La Concordia,Maize (grain),2026,t+2,2024,forecast,,4.354,0.278,4.442,4.433
+Chiapas,La Libertad,Beans,2022,t+1,2021,test,0.461,0.441,0.041,0.45,
+Chiapas,La Libertad,Beans,2023,t+1,2022,test,0.47,0.436,0.037,0.461,
+Chiapas,La Libertad,Beans,2023,t+2,2021,test,0.47,0.434,0.029,0.45,
+Chiapas,La Libertad,Beans,2024,t+2,2022,test,0.48,0.432,0.027,0.461,
+Chiapas,La Libertad,Beans,2025,t+1,2024,forecast,,0.482,0.028,0.48,0.48
+Chiapas,La Libertad,Beans,2026,t+2,2024,forecast,,0.47,0.024,0.48,0.479
+Chiapas,La Libertad,Maize (grain),2022,t+1,2021,test,1.686,1.411,0.023,1.36,
+Chiapas,La Libertad,Maize (grain),2023,t+1,2022,test,1.386,1.516,0.115,1.686,
+Chiapas,La Libertad,Maize (grain),2023,t+2,2021,test,1.386,1.456,0.015,1.36,
+Chiapas,La Libertad,Maize (grain),2024,t+2,2022,test,1.38,1.398,0.068,1.686,
+Chiapas,La Libertad,Maize (grain),2025,t+1,2024,forecast,,1.349,0.007,1.38,1.377
+Chiapas,La Libertad,Maize (grain),2026,t+2,2024,forecast,,1.354,0.007,1.38,1.378
+Chiapas,Maravilla Tenejapa,Beans,2022,t+1,2021,test,0.942,0.841,0.023,0.911,
+Chiapas,Maravilla Tenejapa,Beans,2023,t+1,2022,test,0.948,0.716,0.051,0.942,
+Chiapas,Maravilla Tenejapa,Beans,2023,t+2,2021,test,0.948,0.892,0.019,0.911,
+Chiapas,Maravilla Tenejapa,Beans,2024,t+2,2022,test,0.912,0.701,0.033,0.942,
+Chiapas,Maravilla Tenejapa,Beans,2025,t+1,2024,forecast,,0.931,0.004,0.912,0.914
+Chiapas,Maravilla Tenejapa,Beans,2026,t+2,2024,forecast,,0.905,0.006,0.912,0.911
+Chiapas,Maravilla Tenejapa,Coffee (cherry),2022,t+1,2021,test,1.25,1.12,0.041,1.18,
+Chiapas,Maravilla Tenejapa,Coffee (cherry),2023,t+1,2022,test,1.4,1.117,0.04,1.25,
+Chiapas,Maravilla Tenejapa,Coffee (cherry),2023,t+2,2021,test,1.4,1.18,0.032,1.18,
+Chiapas,Maravilla Tenejapa,Coffee (cherry),2024,t+2,2022,test,1.42,1.175,0.032,1.25,
+Chiapas,Maravilla Tenejapa,Coffee (cherry),2025,t+1,2024,forecast,,1.406,0.024,1.42,1.419
+Chiapas,Maravilla Tenejapa,Coffee (cherry),2026,t+2,2024,forecast,,1.42,0.023,1.42,1.42
+Chiapas,Maravilla Tenejapa,Maize (grain),2022,t+1,2021,test,1.997,1.493,0.061,1.97,
+Chiapas,Maravilla Tenejapa,Maize (grain),2023,t+1,2022,test,1.993,1.539,0.049,1.997,
+Chiapas,Maravilla Tenejapa,Maize (grain),2023,t+2,2021,test,1.993,1.364,0.032,1.97,
+Chiapas,Maravilla Tenejapa,Maize (grain),2024,t+2,2022,test,1.95,1.375,0.029,1.997,
+Chiapas,Maravilla Tenejapa,Maize (grain),2025,t+1,2024,forecast,,1.929,0.008,1.95,1.948
+Chiapas,Maravilla Tenejapa,Maize (grain),2026,t+2,2024,forecast,,1.946,0.008,1.95,1.949
+Chiapas,Marqués de Comillas,Beans,2022,t+1,2021,test,0.673,0.727,0.009,0.729,
+Chiapas,Marqués de Comillas,Beans,2023,t+1,2022,test,0.734,0.726,0.009,0.673,
+Chiapas,Marqués de Comillas,Beans,2023,t+2,2021,test,0.734,0.728,0.01,0.729,
+Chiapas,Marqués de Comillas,Beans,2024,t+2,2022,test,0.747,0.728,0.01,0.673,
+Chiapas,Marqués de Comillas,Beans,2025,t+1,2024,forecast,,0.729,0.023,0.747,0.745
+Chiapas,Marqués de Comillas,Beans,2026,t+2,2024,forecast,,0.727,0.023,0.747,0.745
+Chiapas,Marqués de Comillas,Maize (grain),2022,t+1,2021,test,1.104,1.052,0.061,1.115,
+Chiapas,Marqués de Comillas,Maize (grain),2023,t+1,2022,test,1.112,1.055,0.06,1.104,
+Chiapas,Marqués de Comillas,Maize (grain),2023,t+2,2021,test,1.112,0.997,0.08,1.115,
+Chiapas,Marqués de Comillas,Maize (grain),2024,t+2,2022,test,1.481,1.004,0.083,1.104,
+Chiapas,Marqués de Comillas,Maize (grain),2025,t+1,2024,forecast,,1.063,0.011,1.481,1.439
+Chiapas,Marqués de Comillas,Maize (grain),2026,t+2,2024,forecast,,0.941,0.002,1.481,1.427
+Chiapas,Mitontic,Beans,2022,t+1,2021,test,0.45,0.373,0.023,0.43,
+Chiapas,Mitontic,Beans,2023,t+1,2022,test,0.45,0.374,0.023,0.45,
+Chiapas,Mitontic,Beans,2023,t+2,2021,test,0.45,0.376,0.021,0.43,
+Chiapas,Mitontic,Beans,2024,t+2,2022,test,0.45,0.376,0.02,0.45,
+Chiapas,Mitontic,Beans,2025,t+1,2024,forecast,,0.402,0.034,0.45,0.445
+Chiapas,Mitontic,Beans,2026,t+2,2024,forecast,,0.402,0.032,0.45,0.445
+Chiapas,Mitontic,Coffee (cherry),2022,t+1,2021,test,2.5,2.477,0.352,2.48,
+Chiapas,Mitontic,Coffee (cherry),2023,t+1,2022,test,2.52,2.497,0.275,2.5,
+Chiapas,Mitontic,Coffee (cherry),2023,t+2,2021,test,2.52,2.482,0.187,2.48,
+Chiapas,Mitontic,Coffee (cherry),2024,t+2,2022,test,2.54,2.488,0.163,2.5,
+Chiapas,Mitontic,Coffee (cherry),2025,t+1,2024,forecast,,2.453,0.118,2.54,2.531
+Chiapas,Mitontic,Coffee (cherry),2026,t+2,2024,forecast,,2.447,0.103,2.54,2.531
+Chiapas,Mitontic,Maize (grain),2022,t+1,2021,test,1.425,1.19,0.049,1.25,
+Chiapas,Mitontic,Maize (grain),2023,t+1,2022,test,1.276,1.19,0.048,1.425,
+Chiapas,Mitontic,Maize (grain),2023,t+2,2021,test,1.276,1.193,0.043,1.25,
+Chiapas,Mitontic,Maize (grain),2024,t+2,2022,test,1.269,1.194,0.042,1.425,
+Chiapas,Mitontic,Maize (grain),2025,t+1,2024,forecast,,1.232,0.069,1.269,1.266
+Chiapas,Mitontic,Maize (grain),2026,t+2,2024,forecast,,1.231,0.062,1.269,1.266
+Chiapas,Ocosingo,Beans,2022,t+1,2021,test,0.582,0.564,0.05,0.613,
+Chiapas,Ocosingo,Beans,2023,t+1,2022,test,0.626,0.563,0.051,0.582,
+Chiapas,Ocosingo,Beans,2023,t+2,2021,test,0.626,0.563,0.049,0.613,
+Chiapas,Ocosingo,Beans,2024,t+2,2022,test,0.64,0.563,0.049,0.582,
+Chiapas,Ocosingo,Beans,2025,t+1,2024,forecast,,0.576,0.049,0.64,0.633
+Chiapas,Ocosingo,Beans,2026,t+2,2024,forecast,,0.575,0.048,0.64,0.633
+Chiapas,Ocosingo,Coffee (cherry),2022,t+1,2021,test,1.389,1.52,0.03,1.41,
+Chiapas,Ocosingo,Coffee (cherry),2023,t+1,2022,test,1.393,1.524,0.029,1.389,
+Chiapas,Ocosingo,Coffee (cherry),2023,t+2,2021,test,1.393,1.472,0.038,1.41,
+Chiapas,Ocosingo,Coffee (cherry),2024,t+2,2022,test,1.406,1.487,0.038,1.389,
+Chiapas,Ocosingo,Coffee (cherry),2025,t+1,2024,forecast,,1.399,0.002,1.406,1.405
+Chiapas,Ocosingo,Coffee (cherry),2026,t+2,2024,forecast,,1.419,0.003,1.406,1.407
+Chiapas,Ocosingo,Maize (grain),2022,t+1,2021,test,1.28,1.146,0.084,1.227,
+Chiapas,Ocosingo,Maize (grain),2023,t+1,2022,test,1.243,1.145,0.085,1.28,
+Chiapas,Ocosingo,Maize (grain),2023,t+2,2021,test,1.243,1.146,0.079,1.227,
+Chiapas,Ocosingo,Maize (grain),2024,t+2,2022,test,1.291,1.145,0.079,1.28,
+Chiapas,Ocosingo,Maize (grain),2025,t+1,2024,forecast,,1.17,0.084,1.291,1.279
+Chiapas,Ocosingo,Maize (grain),2026,t+2,2024,forecast,,1.172,0.078,1.291,1.279
+Chiapas,Ocozocoautla de Espinosa,Beans,2022,t+1,2021,test,0.508,0.5,0.108,0.365,
+Chiapas,Ocozocoautla de Espinosa,Beans,2023,t+1,2022,test,0.49,0.495,0.11,0.508,
+Chiapas,Ocozocoautla de Espinosa,Beans,2023,t+2,2021,test,0.49,0.484,0.1,0.365,
+Chiapas,Ocozocoautla de Espinosa,Beans,2024,t+2,2022,test,0.403,0.488,0.104,0.508,
+Chiapas,Ocozocoautla de Espinosa,Beans,2025,t+1,2024,forecast,,0.45,0.045,0.403,0.408
+Chiapas,Ocozocoautla de Espinosa,Beans,2026,t+2,2024,forecast,,0.445,0.047,0.403,0.407
+Chiapas,Ocozocoautla de Espinosa,Coffee (cherry),2022,t+1,2021,test,1.189,1.08,0.243,1.15,
+Chiapas,Ocozocoautla de Espinosa,Coffee (cherry),2023,t+1,2022,test,1.179,1.118,0.226,1.189,
+Chiapas,Ocozocoautla de Espinosa,Coffee (cherry),2023,t+2,2021,test,1.179,1.006,0.21,1.15,
+Chiapas,Ocozocoautla de Espinosa,Coffee (cherry),2024,t+2,2022,test,1.199,1.053,0.192,1.189,
+Chiapas,Ocozocoautla de Espinosa,Coffee (cherry),2025,t+1,2024,forecast,,1.053,0.084,1.199,1.184
+Chiapas,Ocozocoautla de Espinosa,Coffee (cherry),2026,t+2,2024,forecast,,1.08,0.076,1.199,1.187
+Chiapas,Ocozocoautla de Espinosa,Maize (grain),2022,t+1,2021,test,2.784,4.724,0.331,2.753,
+Chiapas,Ocozocoautla de Espinosa,Maize (grain),2023,t+1,2022,test,2.813,4.522,0.279,2.784,
+Chiapas,Ocozocoautla de Espinosa,Maize (grain),2023,t+2,2021,test,2.813,4.693,0.194,2.753,
+Chiapas,Ocozocoautla de Espinosa,Maize (grain),2024,t+2,2022,test,3.102,3.97,0.248,2.784,
+Chiapas,Ocozocoautla de Espinosa,Maize (grain),2025,t+1,2024,forecast,,2.932,0.021,3.102,3.085
+Chiapas,Ocozocoautla de Espinosa,Maize (grain),2026,t+2,2024,forecast,,2.924,0.03,3.102,3.084
+Chiapas,Palenque,Beans,2022,t+1,2021,test,0.459,0.517,0.033,0.43,
+Chiapas,Palenque,Beans,2023,t+1,2022,test,0.45,0.535,0.049,0.459,
+Chiapas,Palenque,Beans,2023,t+2,2021,test,0.45,0.504,0.02,0.43,
+Chiapas,Palenque,Beans,2024,t+2,2022,test,0.465,0.512,0.026,0.459,
+Chiapas,Palenque,Beans,2025,t+1,2024,forecast,,0.455,0.034,0.465,0.464
+Chiapas,Palenque,Beans,2026,t+2,2024,forecast,,0.461,0.036,0.465,0.465
+Chiapas,Palenque,Coffee (cherry),2022,t+1,2021,test,1.418,1.352,0.21,1.43,
+Chiapas,Palenque,Coffee (cherry),2023,t+1,2022,test,1.45,2.322,0.244,1.418,
+Chiapas,Palenque,Coffee (cherry),2023,t+2,2021,test,1.45,1.434,0.149,1.43,
+Chiapas,Palenque,Coffee (cherry),2024,t+2,2022,test,1.46,2.192,0.23,1.418,
+Chiapas,Palenque,Coffee (cherry),2025,t+1,2024,forecast,,1.418,0.054,1.46,1.456
+Chiapas,Palenque,Coffee (cherry),2026,t+2,2024,forecast,,1.416,0.046,1.46,1.456
+Chiapas,Palenque,Maize (grain),2022,t+1,2021,test,1.58,1.224,0.03,1.324,
+Chiapas,Palenque,Maize (grain),2023,t+1,2022,test,1.34,1.207,0.026,1.58,
+Chiapas,Palenque,Maize (grain),2023,t+2,2021,test,1.34,1.253,0.029,1.324,
+Chiapas,Palenque,Maize (grain),2024,t+2,2022,test,1.505,1.203,0.023,1.58,
+Chiapas,Palenque,Maize (grain),2025,t+1,2024,forecast,,1.394,0.028,1.505,1.494
+Chiapas,Palenque,Maize (grain),2026,t+2,2024,forecast,,1.474,0.012,1.505,1.502
+Chiapas,Salto de Agua,Beans,2022,t+1,2021,test,0.435,0.473,0.019,0.431,
+Chiapas,Salto de Agua,Beans,2023,t+1,2022,test,0.451,0.497,0.011,0.435,
+Chiapas,Salto de Agua,Beans,2023,t+2,2021,test,0.451,0.472,0.012,0.431,
+Chiapas,Salto de Agua,Beans,2024,t+2,2022,test,0.47,0.496,0.008,0.435,
+Chiapas,Salto de Agua,Beans,2025,t+1,2024,forecast,,0.464,0.008,0.47,0.47
+Chiapas,Salto de Agua,Beans,2026,t+2,2024,forecast,,0.469,0.007,0.47,0.47
+Chiapas,Salto de Agua,Coffee (cherry),2022,t+1,2021,test,1.386,2.108,0.026,1.38,
+Chiapas,Salto de Agua,Coffee (cherry),2023,t+1,2022,test,1.4,2.246,0.021,1.386,
+Chiapas,Salto de Agua,Coffee (cherry),2023,t+2,2021,test,1.4,2.216,0.028,1.38,
+Chiapas,Salto de Agua,Coffee (cherry),2024,t+2,2022,test,1.41,2.299,0.025,1.386,
+Chiapas,Salto de Agua,Coffee (cherry),2025,t+1,2024,forecast,,1.391,0.014,1.41,1.408
+Chiapas,Salto de Agua,Coffee (cherry),2026,t+2,2024,forecast,,1.401,0.016,1.41,1.409
+Chiapas,Salto de Agua,Maize (grain),2022,t+1,2021,test,1.673,1.218,0.124,1.238,
+Chiapas,Salto de Agua,Maize (grain),2023,t+1,2022,test,1.262,1.223,0.102,1.673,
+Chiapas,Salto de Agua,Maize (grain),2023,t+2,2021,test,1.262,1.22,0.094,1.238,
+Chiapas,Salto de Agua,Maize (grain),2024,t+2,2022,test,1.28,1.229,0.063,1.673,
+Chiapas,Salto de Agua,Maize (grain),2025,t+1,2024,forecast,,1.304,0.27,1.28,1.282
+Chiapas,Salto de Agua,Maize (grain),2026,t+2,2024,forecast,,1.297,0.224,1.28,1.282
+Chiapas,San Fernando,Coffee (cherry),2022,t+1,2021,test,1.195,0.858,0.591,1.074,
+Chiapas,San Fernando,Coffee (cherry),2023,t+1,2022,test,1.178,0.875,0.537,1.195,
+Chiapas,San Fernando,Coffee (cherry),2023,t+2,2021,test,1.178,0.777,0.541,1.074,
+Chiapas,San Fernando,Coffee (cherry),2024,t+2,2022,test,1.198,0.8,0.501,1.195,
+Chiapas,San Fernando,Coffee (cherry),2025,t+1,2024,forecast,,1.139,0.078,1.198,1.192
+Chiapas,San Fernando,Coffee (cherry),2026,t+2,2024,forecast,,1.188,0.077,1.198,1.197
+Chiapas,San Fernando,Maize (grain),2022,t+1,2021,test,2.01,1.875,0.458,1.99,
+Chiapas,San Fernando,Maize (grain),2023,t+1,2022,test,2.03,2.031,0.331,2.01,
+Chiapas,San Fernando,Maize (grain),2023,t+2,2021,test,2.03,1.954,0.368,1.99,
+Chiapas,San Fernando,Maize (grain),2024,t+2,2022,test,2.08,2.05,0.295,2.01,
+Chiapas,San Fernando,Maize (grain),2025,t+1,2024,forecast,,2.012,0.192,2.08,2.073
+Chiapas,San Fernando,Maize (grain),2026,t+2,2024,forecast,,2.023,0.198,2.08,2.074
+Chiapas,Tenejapa,Beans,2022,t+1,2021,test,0.49,0.421,0.002,0.43,
+Chiapas,Tenejapa,Beans,2023,t+1,2022,test,0.47,0.422,0.002,0.49,
+Chiapas,Tenejapa,Beans,2023,t+2,2021,test,0.47,0.43,0.002,0.43,
+Chiapas,Tenejapa,Beans,2024,t+2,2022,test,0.46,0.43,0.002,0.49,
+Chiapas,Tenejapa,Beans,2025,t+1,2024,forecast,,0.48,0.011,0.46,0.462
+Chiapas,Tenejapa,Beans,2026,t+2,2024,forecast,,0.47,0.012,0.46,0.461
+Chiapas,Tenejapa,Coffee (cherry),2022,t+1,2021,test,2.82,3.018,0.081,2.78,
+Chiapas,Tenejapa,Coffee (cherry),2023,t+1,2022,test,2.84,2.917,0.151,2.82,
+Chiapas,Tenejapa,Coffee (cherry),2023,t+2,2021,test,2.84,2.953,0.096,2.78,
+Chiapas,Tenejapa,Coffee (cherry),2024,t+2,2022,test,2.85,2.891,0.161,2.82,
+Chiapas,Tenejapa,Coffee (cherry),2025,t+1,2024,forecast,,2.883,0.001,2.85,2.853
+Chiapas,Tenejapa,Coffee (cherry),2026,t+2,2024,forecast,,2.864,0.001,2.85,2.851
+Chiapas,Tenejapa,Maize (grain),2022,t+1,2021,test,1.391,1.293,0.026,1.269,
+Chiapas,Tenejapa,Maize (grain),2023,t+1,2022,test,1.293,1.302,0.021,1.391,
+Chiapas,Tenejapa,Maize (grain),2023,t+2,2021,test,1.293,1.251,0.034,1.269,
+Chiapas,Tenejapa,Maize (grain),2024,t+2,2022,test,1.287,1.308,0.014,1.391,
+Chiapas,Tenejapa,Maize (grain),2025,t+1,2024,forecast,,1.273,0.012,1.287,1.285
+Chiapas,Tenejapa,Maize (grain),2026,t+2,2024,forecast,,1.257,0.006,1.287,1.284
+Chiapas,Tuxtla Gutiérrez,Maize (grain),2022,t+1,2021,test,1.562,2.612,0.21,1.633,
+Chiapas,Tuxtla Gutiérrez,Maize (grain),2023,t+1,2022,test,1.622,2.883,0.139,1.562,
+Chiapas,Tuxtla Gutiérrez,Maize (grain),2023,t+2,2021,test,1.622,2.307,0.29,1.633,
+Chiapas,Tuxtla Gutiérrez,Maize (grain),2024,t+2,2022,test,1.916,2.945,0.155,1.562,
+Chiapas,Tuxtla Gutiérrez,Maize (grain),2025,t+1,2024,forecast,,1.644,0.143,1.916,1.889
+Chiapas,Tuxtla Gutiérrez,Maize (grain),2026,t+2,2024,forecast,,1.633,0.209,1.916,1.888
+Chiapas,Villa Corzo,Beans,2022,t+1,2021,test,0.842,0.842,0.022,0.808,
+Chiapas,Villa Corzo,Beans,2023,t+1,2022,test,0.777,0.827,0.022,0.842,
+Chiapas,Villa Corzo,Beans,2023,t+2,2021,test,0.777,0.837,0.024,0.808,
+Chiapas,Villa Corzo,Beans,2024,t+2,2022,test,0.757,0.838,0.025,0.842,
+Chiapas,Villa Corzo,Beans,2025,t+1,2024,forecast,,0.71,0.056,0.757,0.752
+Chiapas,Villa Corzo,Beans,2026,t+2,2024,forecast,,0.729,0.057,0.757,0.754
+Chiapas,Villa Corzo,Coffee (cherry),2022,t+1,2021,test,0.94,1.018,0.255,0.98,
+Chiapas,Villa Corzo,Coffee (cherry),2023,t+1,2022,test,0.99,0.902,0.232,0.94,
+Chiapas,Villa Corzo,Coffee (cherry),2023,t+2,2021,test,0.99,0.979,0.183,0.98,
+Chiapas,Villa Corzo,Coffee (cherry),2024,t+2,2022,test,0.96,0.904,0.174,0.94,
+Chiapas,Villa Corzo,Coffee (cherry),2025,t+1,2024,forecast,,0.954,0.061,0.96,0.959
+Chiapas,Villa Corzo,Coffee (cherry),2026,t+2,2024,forecast,,0.964,0.057,0.96,0.96
+Chiapas,Villa Corzo,Maize (grain),2022,t+1,2021,test,3.689,4.329,0.352,4.193,
+Chiapas,Villa Corzo,Maize (grain),2023,t+1,2022,test,3.917,4.334,0.314,3.689,
+Chiapas,Villa Corzo,Maize (grain),2023,t+2,2021,test,3.917,4.374,0.316,4.193,
+Chiapas,Villa Corzo,Maize (grain),2024,t+2,2022,test,3.872,4.38,0.293,3.689,
+Chiapas,Villa Corzo,Maize (grain),2025,t+1,2024,forecast,,4.021,0.387,3.872,3.887
+Chiapas,Villa Corzo,Maize (grain),2026,t+2,2024,forecast,,4.109,0.312,3.872,3.895
+Chiapas,Villaflores,Beans,2022,t+1,2021,test,0.621,0.582,0.165,0.561,
+Chiapas,Villaflores,Beans,2023,t+1,2022,test,0.584,0.569,0.171,0.621,
+Chiapas,Villaflores,Beans,2023,t+2,2021,test,0.584,0.576,0.159,0.561,
+Chiapas,Villaflores,Beans,2024,t+2,2022,test,0.624,0.568,0.163,0.621,
+Chiapas,Villaflores,Beans,2025,t+1,2024,forecast,,0.597,0.085,0.624,0.621
+Chiapas,Villaflores,Beans,2026,t+2,2024,forecast,,0.587,0.093,0.624,0.62
+Chiapas,Villaflores,Coffee (cherry),2022,t+1,2021,test,0.734,0.406,0.179,0.73,
+Chiapas,Villaflores,Coffee (cherry),2023,t+1,2022,test,0.72,0.388,0.174,0.734,
+Chiapas,Villaflores,Coffee (cherry),2023,t+2,2021,test,0.72,0.473,0.175,0.73,
+Chiapas,Villaflores,Coffee (cherry),2024,t+2,2022,test,0.69,0.473,0.174,0.734,
+Chiapas,Villaflores,Coffee (cherry),2025,t+1,2024,forecast,,0.739,0.022,0.69,0.695
+Chiapas,Villaflores,Coffee (cherry),2026,t+2,2024,forecast,,0.72,0.027,0.69,0.693
+Chiapas,Villaflores,Maize (grain),2022,t+1,2021,test,3.994,3.397,0.553,3.56,
+Chiapas,Villaflores,Maize (grain),2023,t+1,2022,test,3.679,3.395,0.552,3.994,
+Chiapas,Villaflores,Maize (grain),2023,t+2,2021,test,3.679,3.391,0.549,3.56,
+Chiapas,Villaflores,Maize (grain),2024,t+2,2022,test,4.664,3.389,0.549,3.994,
+Chiapas,Villaflores,Maize (grain),2025,t+1,2024,forecast,,3.492,0.576,4.664,4.547
+Chiapas,Villaflores,Maize (grain),2026,t+2,2024,forecast,,3.481,0.574,4.664,4.546
+Hidalgo,Cardonal,Beans,2022,t+1,2021,test,1.431,0.733,0.519,0.583,
+Hidalgo,Cardonal,Beans,2023,t+1,2022,test,0.437,0.681,0.621,1.431,
+Hidalgo,Cardonal,Beans,2023,t+2,2021,test,0.437,0.733,0.485,0.583,
+Hidalgo,Cardonal,Beans,2024,t+2,2022,test,0.963,0.719,0.409,1.431,
+Hidalgo,Cardonal,Beans,2025,t+1,2024,forecast,,0.81,0.49,0.963,0.948
+Hidalgo,Cardonal,Beans,2026,t+2,2024,forecast,,0.936,0.036,0.963,0.96
+Hidalgo,Cardonal,Maize (grain),2022,t+1,2021,test,7.9,2.667,2.485,1.326,
+Hidalgo,Cardonal,Maize (grain),2023,t+1,2022,test,1.532,2.658,2.488,7.9,
+Hidalgo,Cardonal,Maize (grain),2023,t+2,2021,test,1.532,2.713,2.429,1.326,
+Hidalgo,Cardonal,Maize (grain),2024,t+2,2022,test,1.639,2.703,2.436,7.9,
+Hidalgo,Cardonal,Maize (grain),2025,t+1,2024,forecast,,2.653,2.54,1.639,1.741
+Hidalgo,Cardonal,Maize (grain),2026,t+2,2024,forecast,,2.718,2.458,1.639,1.747
+Jalisco,Cabo Corrientes,Beans,2022,t+1,2021,test,1.216,1.161,0.017,1.18,
+Jalisco,Cabo Corrientes,Beans,2023,t+1,2022,test,1.216,1.169,0.016,1.216,
+Jalisco,Cabo Corrientes,Beans,2023,t+2,2021,test,1.216,1.185,0.019,1.18,
+Jalisco,Cabo Corrientes,Beans,2024,t+2,2022,test,1.945,1.199,0.018,1.216,
+Jalisco,Cabo Corrientes,Beans,2025,t+1,2024,forecast,,1.215,0.058,1.945,1.872
+Jalisco,Cabo Corrientes,Beans,2026,t+2,2024,forecast,,1.372,0.527,1.945,1.888
+Jalisco,Cabo Corrientes,Coffee (cherry),2022,t+1,2021,test,1.885,1.974,0.061,1.85,
+Jalisco,Cabo Corrientes,Coffee (cherry),2023,t+1,2022,test,1.88,2.029,0.081,1.885,
+Jalisco,Cabo Corrientes,Coffee (cherry),2023,t+2,2021,test,1.88,1.919,0.068,1.85,
+Jalisco,Cabo Corrientes,Coffee (cherry),2024,t+2,2022,test,1.91,1.925,0.092,1.885,
+Jalisco,Cabo Corrientes,Coffee (cherry),2025,t+1,2024,forecast,,2.097,0.062,1.91,1.929
+Jalisco,Cabo Corrientes,Coffee (cherry),2026,t+2,2024,forecast,,2.047,0.048,1.91,1.924
+Jalisco,Cabo Corrientes,Maize (grain),2022,t+1,2021,test,6.082,6.23,0.159,5.963,
+Jalisco,Cabo Corrientes,Maize (grain),2023,t+1,2022,test,5.861,6.262,0.155,6.082,
+Jalisco,Cabo Corrientes,Maize (grain),2023,t+2,2021,test,5.861,6.175,0.161,5.963,
+Jalisco,Cabo Corrientes,Maize (grain),2024,t+2,2022,test,7.918,6.205,0.155,6.082,
+Jalisco,Cabo Corrientes,Maize (grain),2025,t+1,2024,forecast,,5.858,0.956,7.918,7.712
+Jalisco,Cabo Corrientes,Maize (grain),2026,t+2,2024,forecast,,5.888,0.878,7.918,7.715
+Jalisco,Tomatlán,Beans,2022,t+1,2021,test,1.253,1.163,0.049,1.21,
+Jalisco,Tomatlán,Beans,2023,t+1,2022,test,1.25,1.182,0.047,1.253,
+Jalisco,Tomatlán,Beans,2023,t+2,2021,test,1.25,1.198,0.037,1.21,
+Jalisco,Tomatlán,Beans,2024,t+2,2022,test,1.56,1.217,0.034,1.253,
+Jalisco,Tomatlán,Beans,2025,t+1,2024,forecast,,1.314,0.069,1.56,1.535
+Jalisco,Tomatlán,Beans,2026,t+2,2024,forecast,,1.335,0.126,1.56,1.537
+Jalisco,Tomatlán,Maize (grain),2022,t+1,2021,test,4.74,4.52,0.24,4.675,
+Jalisco,Tomatlán,Maize (grain),2023,t+1,2022,test,4.724,4.399,0.242,4.74,
+Jalisco,Tomatlán,Maize (grain),2023,t+2,2021,test,4.724,4.616,0.199,4.675,
+Jalisco,Tomatlán,Maize (grain),2024,t+2,2022,test,6.331,4.542,0.2,4.74,
+Jalisco,Tomatlán,Maize (grain),2025,t+1,2024,forecast,,4.867,0.446,6.331,6.185
+Jalisco,Tomatlán,Maize (grain),2026,t+2,2024,forecast,,4.932,0.382,6.331,6.191
+Michoacán,Angangueo,Maize (grain),2022,t+1,2021,test,2.9,2.387,0.216,2.95,
+Michoacán,Angangueo,Maize (grain),2023,t+1,2022,test,4.8,2.424,0.192,2.9,
+Michoacán,Angangueo,Maize (grain),2023,t+2,2021,test,4.8,2.436,0.206,2.95,
+Michoacán,Angangueo,Maize (grain),2024,t+2,2022,test,4.8,2.47,0.19,2.9,
+Michoacán,Angangueo,Maize (grain),2025,t+1,2024,forecast,,3.864,1.423,4.8,4.706
+Michoacán,Angangueo,Maize (grain),2026,t+2,2024,forecast,,4.24,1.246,4.8,4.744
+Michoacán,Aporo,Maize (grain),2022,t+1,2021,test,3.8,3.443,0.138,2.95,
+Michoacán,Aporo,Maize (grain),2023,t+1,2022,test,3.85,3.7,0.095,3.8,
+Michoacán,Aporo,Maize (grain),2023,t+2,2021,test,3.85,3.54,0.134,2.95,
+Michoacán,Aporo,Maize (grain),2024,t+2,2022,test,3.85,3.326,0.491,3.8,
+Michoacán,Aporo,Maize (grain),2025,t+1,2024,forecast,,3.152,0.061,3.85,3.78
+Michoacán,Aporo,Maize (grain),2026,t+2,2024,forecast,,3.657,0.048,3.85,3.831
+Michoacán,Huetamo,Beans,2022,t+1,2021,test,1.5,1.153,0.271,1.0,
+Michoacán,Huetamo,Beans,2023,t+1,2022,test,1.51,1.149,0.274,1.5,
+Michoacán,Huetamo,Beans,2023,t+2,2021,test,1.51,1.148,0.259,1.0,
+Michoacán,Huetamo,Beans,2024,t+2,2022,test,1.51,1.146,0.261,1.5,
+Michoacán,Huetamo,Beans,2025,t+1,2024,forecast,,1.153,0.295,1.51,1.474
+Michoacán,Huetamo,Beans,2026,t+2,2024,forecast,,1.147,0.28,1.51,1.474
+Michoacán,Huetamo,Maize (grain),2022,t+1,2021,test,3.475,2.165,0.453,1.838,
+Michoacán,Huetamo,Maize (grain),2023,t+1,2022,test,3.538,2.172,0.451,3.475,
+Michoacán,Huetamo,Maize (grain),2023,t+2,2021,test,3.538,2.163,0.426,1.838,
+Michoacán,Huetamo,Maize (grain),2024,t+2,2022,test,3.536,2.166,0.421,3.475,
+Michoacán,Huetamo,Maize (grain),2025,t+1,2024,forecast,,2.407,0.722,3.536,3.424
+Michoacán,Huetamo,Maize (grain),2026,t+2,2024,forecast,,2.403,0.695,3.536,3.423
+Michoacán,Ocampo,Maize (grain),2022,t+1,2021,test,3.103,2.53,0.301,2.461,
+Michoacán,Ocampo,Maize (grain),2023,t+1,2022,test,2.876,2.528,0.277,3.103,
+Michoacán,Ocampo,Maize (grain),2023,t+2,2021,test,2.876,2.564,0.278,2.461,
+Michoacán,Ocampo,Maize (grain),2024,t+2,2022,test,3.835,2.575,0.263,3.103,
+Michoacán,Ocampo,Maize (grain),2025,t+1,2024,forecast,,2.653,0.407,3.835,3.717
+Michoacán,Ocampo,Maize (grain),2026,t+2,2024,forecast,,2.732,0.353,3.835,3.725
+Michoacán,San Lucas,Maize (grain),2022,t+1,2021,test,3.007,2.573,0.391,1.942,
+Michoacán,San Lucas,Maize (grain),2023,t+1,2022,test,3.076,2.577,0.396,3.007,
+Michoacán,San Lucas,Maize (grain),2023,t+2,2021,test,3.076,2.559,0.384,1.942,
+Michoacán,San Lucas,Maize (grain),2024,t+2,2022,test,3.028,2.558,0.386,3.007,
+Michoacán,San Lucas,Maize (grain),2025,t+1,2024,forecast,,2.641,0.416,3.028,2.989
+Michoacán,San Lucas,Maize (grain),2026,t+2,2024,forecast,,2.61,0.401,3.028,2.986
+Michoacán,Tuzantla,Beans,2022,t+1,2021,test,1.481,1.662,0.381,0.852,
+Michoacán,Tuzantla,Beans,2023,t+1,2022,test,1.748,1.665,0.38,1.481,
+Michoacán,Tuzantla,Beans,2023,t+2,2021,test,1.748,1.665,0.358,0.852,
+Michoacán,Tuzantla,Beans,2024,t+2,2022,test,1.307,1.667,0.357,1.481,
+Michoacán,Tuzantla,Beans,2025,t+1,2024,forecast,,1.571,0.37,1.307,1.333
+Michoacán,Tuzantla,Beans,2026,t+2,2024,forecast,,1.571,0.354,1.307,1.333
+Michoacán,Tuzantla,Maize (grain),2022,t+1,2021,test,3.404,2.628,0.39,2.15,
+Michoacán,Tuzantla,Maize (grain),2023,t+1,2022,test,3.427,2.133,0.051,3.404,
+Michoacán,Tuzantla,Maize (grain),2023,t+2,2021,test,3.427,2.202,0.116,2.15,
+Michoacán,Tuzantla,Maize (grain),2024,t+2,2022,test,3.428,2.217,0.073,3.404,
+Michoacán,Tuzantla,Maize (grain),2025,t+1,2024,forecast,,2.781,0.088,3.428,3.364
+Michoacán,Tuzantla,Maize (grain),2026,t+2,2024,forecast,,2.462,0.015,3.428,3.332
+Michoacán,Zitácuaro,Maize (grain),2022,t+1,2021,test,3.408,2.615,0.136,2.65,
+Michoacán,Zitácuaro,Maize (grain),2023,t+1,2022,test,3.24,2.611,0.134,3.408,
+Michoacán,Zitácuaro,Maize (grain),2023,t+2,2021,test,3.24,2.584,0.142,2.65,
+Michoacán,Zitácuaro,Maize (grain),2024,t+2,2022,test,3.24,2.585,0.139,3.408,
+Michoacán,Zitácuaro,Maize (grain),2025,t+1,2024,forecast,,3.32,0.225,3.24,3.248
+Michoacán,Zitácuaro,Maize (grain),2026,t+2,2024,forecast,,3.371,0.182,3.24,3.253
+Michoacán,Zitácuaro,Zucchini,2022,t+1,2021,test,17.017,17.56,1.987,16.518,
+Michoacán,Zitácuaro,Zucchini,2023,t+1,2022,test,18.283,17.142,1.73,17.017,
+Michoacán,Zitácuaro,Zucchini,2023,t+2,2021,test,18.283,17.78,1.868,16.518,
+Michoacán,Zitácuaro,Zucchini,2024,t+2,2022,test,16.72,17.425,1.709,17.017,
+Michoacán,Zitácuaro,Zucchini,2025,t+1,2024,forecast,,16.783,1.67,16.72,16.726
+Michoacán,Zitácuaro,Zucchini,2026,t+2,2024,forecast,,16.981,1.79,16.72,16.746
+Oaxaca,Asunción Cacalotepec,Beans,2022,t+1,2021,test,0.48,0.442,0.019,0.46,
+Oaxaca,Asunción Cacalotepec,Beans,2023,t+1,2022,test,0.71,0.441,0.019,0.48,
+Oaxaca,Asunción Cacalotepec,Beans,2023,t+2,2021,test,0.71,0.422,0.016,0.46,
+Oaxaca,Asunción Cacalotepec,Beans,2024,t+2,2022,test,0.55,0.421,0.016,0.48,
+Oaxaca,Asunción Cacalotepec,Beans,2025,t+1,2024,forecast,,0.533,0.025,0.55,0.548
+Oaxaca,Asunción Cacalotepec,Beans,2026,t+2,2024,forecast,,0.555,0.033,0.55,0.55
+Oaxaca,Asunción Cacalotepec,Coffee (cherry),2022,t+1,2021,test,0.88,0.713,0.199,0.9,
+Oaxaca,Asunción Cacalotepec,Coffee (cherry),2023,t+1,2022,test,0.91,0.709,0.199,0.88,
+Oaxaca,Asunción Cacalotepec,Coffee (cherry),2023,t+2,2021,test,0.91,0.738,0.197,0.9,
+Oaxaca,Asunción Cacalotepec,Coffee (cherry),2024,t+2,2022,test,0.93,0.736,0.196,0.88,
+Oaxaca,Asunción Cacalotepec,Coffee (cherry),2025,t+1,2024,forecast,,1.131,0.21,0.93,0.95
+Oaxaca,Asunción Cacalotepec,Coffee (cherry),2026,t+2,2024,forecast,,1.036,0.186,0.93,0.941
+Oaxaca,Asunción Cacalotepec,Maize (grain),2022,t+1,2021,test,1.22,1.14,0.032,1.191,
+Oaxaca,Asunción Cacalotepec,Maize (grain),2023,t+1,2022,test,1.171,1.153,0.032,1.22,
+Oaxaca,Asunción Cacalotepec,Maize (grain),2023,t+2,2021,test,1.171,1.138,0.032,1.191,
+Oaxaca,Asunción Cacalotepec,Maize (grain),2024,t+2,2022,test,1.219,1.147,0.033,1.22,
+Oaxaca,Asunción Cacalotepec,Maize (grain),2025,t+1,2024,forecast,,1.183,0.033,1.219,1.215
+Oaxaca,Asunción Cacalotepec,Maize (grain),2026,t+2,2024,forecast,,1.185,0.03,1.219,1.215
+Oaxaca,Asunción Nochixtlán,Beans,2022,t+1,2021,test,0.77,0.665,0.406,0.78,
+Oaxaca,Asunción Nochixtlán,Beans,2023,t+1,2022,test,0.73,0.684,0.359,0.77,
+Oaxaca,Asunción Nochixtlán,Beans,2023,t+2,2021,test,0.73,0.695,0.331,0.78,
+Oaxaca,Asunción Nochixtlán,Beans,2024,t+2,2022,test,0.78,0.72,0.291,0.77,
+Oaxaca,Asunción Nochixtlán,Beans,2025,t+1,2024,forecast,,0.765,0.021,0.78,0.778
+Oaxaca,Asunción Nochixtlán,Beans,2026,t+2,2024,forecast,,0.753,0.025,0.78,0.777
+Oaxaca,Asunción Nochixtlán,Maize (grain),2022,t+1,2021,test,1.24,1.088,0.16,1.268,
+Oaxaca,Asunción Nochixtlán,Maize (grain),2023,t+1,2022,test,1.171,1.089,0.157,1.24,
+Oaxaca,Asunción Nochixtlán,Maize (grain),2023,t+2,2021,test,1.171,1.091,0.151,1.268,
+Oaxaca,Asunción Nochixtlán,Maize (grain),2024,t+2,2022,test,1.318,1.092,0.149,1.24,
+Oaxaca,Asunción Nochixtlán,Maize (grain),2025,t+1,2024,forecast,,1.124,0.153,1.318,1.299
+Oaxaca,Asunción Nochixtlán,Maize (grain),2026,t+2,2024,forecast,,1.124,0.145,1.318,1.299
+Oaxaca,Asunción Nochixtlán,Wheat (grain),2022,t+1,2021,test,1.225,1.092,0.22,1.184,
+Oaxaca,Asunción Nochixtlán,Wheat (grain),2023,t+1,2022,test,1.068,1.09,0.221,1.225,
+Oaxaca,Asunción Nochixtlán,Wheat (grain),2023,t+2,2021,test,1.068,1.09,0.197,1.184,
+Oaxaca,Asunción Nochixtlán,Wheat (grain),2024,t+2,2022,test,1.263,1.089,0.197,1.225,
+Oaxaca,Asunción Nochixtlán,Wheat (grain),2025,t+1,2024,forecast,,1.106,0.18,1.263,1.248
+Oaxaca,Asunción Nochixtlán,Wheat (grain),2026,t+2,2024,forecast,,1.104,0.165,1.263,1.247
+Oaxaca,Guevea de Humboldt,Beans,2022,t+1,2021,test,0.622,0.53,0.029,0.577,
+Oaxaca,Guevea de Humboldt,Beans,2023,t+1,2022,test,0.599,0.52,0.035,0.622,
+Oaxaca,Guevea de Humboldt,Beans,2023,t+2,2021,test,0.599,0.539,0.024,0.577,
+Oaxaca,Guevea de Humboldt,Beans,2024,t+2,2022,test,0.568,0.536,0.026,0.622,
+Oaxaca,Guevea de Humboldt,Beans,2025,t+1,2024,forecast,,0.557,0.042,0.568,0.566
+Oaxaca,Guevea de Humboldt,Beans,2026,t+2,2024,forecast,,0.551,0.04,0.568,0.566
+Oaxaca,Guevea de Humboldt,Coffee (cherry),2022,t+1,2021,test,0.48,0.723,0.031,0.48,
+Oaxaca,Guevea de Humboldt,Coffee (cherry),2023,t+1,2022,test,0.49,0.988,0.045,0.48,
+Oaxaca,Guevea de Humboldt,Coffee (cherry),2023,t+2,2021,test,0.49,0.646,0.028,0.48,
+Oaxaca,Guevea de Humboldt,Coffee (cherry),2024,t+2,2022,test,0.5,0.98,0.042,0.48,
+Oaxaca,Guevea de Humboldt,Coffee (cherry),2025,t+1,2024,forecast,,0.561,0.019,0.5,0.506
+Oaxaca,Guevea de Humboldt,Coffee (cherry),2026,t+2,2024,forecast,,0.532,0.022,0.5,0.503
+Oaxaca,Guevea de Humboldt,Maize (grain),2022,t+1,2021,test,1.522,1.24,0.114,1.537,
+Oaxaca,Guevea de Humboldt,Maize (grain),2023,t+1,2022,test,1.486,1.176,0.127,1.522,
+Oaxaca,Guevea de Humboldt,Maize (grain),2023,t+2,2021,test,1.486,1.208,0.104,1.537,
+Oaxaca,Guevea de Humboldt,Maize (grain),2024,t+2,2022,test,1.842,1.156,0.109,1.522,
+Oaxaca,Guevea de Humboldt,Maize (grain),2025,t+1,2024,forecast,,1.542,0.14,1.842,1.812
+Oaxaca,Guevea de Humboldt,Maize (grain),2026,t+2,2024,forecast,,1.566,0.14,1.842,1.815
+Oaxaca,San Bartolo Soyaltepec,Beans,2022,t+1,2021,test,0.45,0.479,0.024,0.51,
+Oaxaca,San Bartolo Soyaltepec,Beans,2023,t+1,2022,test,0.48,0.597,0.056,0.45,
+Oaxaca,San Bartolo Soyaltepec,Beans,2023,t+2,2021,test,0.48,0.491,0.021,0.51,
+Oaxaca,San Bartolo Soyaltepec,Beans,2024,t+2,2022,test,0.62,0.577,0.041,0.45,
+Oaxaca,San Bartolo Soyaltepec,Beans,2025,t+1,2024,forecast,,0.593,0.059,0.62,0.617
+Oaxaca,San Bartolo Soyaltepec,Beans,2026,t+2,2024,forecast,,0.57,0.06,0.62,0.615
+Oaxaca,San Bartolo Soyaltepec,Maize (grain),2022,t+1,2021,test,0.52,0.582,0.084,0.53,
+Oaxaca,San Bartolo Soyaltepec,Maize (grain),2023,t+1,2022,test,0.49,0.601,0.068,0.52,
+Oaxaca,San Bartolo Soyaltepec,Maize (grain),2023,t+2,2021,test,0.49,0.551,0.069,0.53,
+Oaxaca,San Bartolo Soyaltepec,Maize (grain),2024,t+2,2022,test,0.66,0.561,0.06,0.52,
+Oaxaca,San Bartolo Soyaltepec,Maize (grain),2025,t+1,2024,forecast,,0.663,0.051,0.66,0.66
+Oaxaca,San Bartolo Soyaltepec,Maize (grain),2026,t+2,2024,forecast,,0.633,0.046,0.66,0.657
+Oaxaca,San Bartolo Soyaltepec,Wheat (grain),2022,t+1,2021,test,0.668,0.871,0.154,0.658,
+Oaxaca,San Bartolo Soyaltepec,Wheat (grain),2023,t+1,2022,test,0.626,0.992,0.159,0.668,
+Oaxaca,San Bartolo Soyaltepec,Wheat (grain),2023,t+2,2021,test,0.626,0.813,0.137,0.658,
+Oaxaca,San Bartolo Soyaltepec,Wheat (grain),2024,t+2,2022,test,1.272,0.918,0.14,0.668,
+Oaxaca,San Bartolo Soyaltepec,Wheat (grain),2025,t+1,2024,forecast,,0.989,0.216,1.272,1.244
+Oaxaca,San Bartolo Soyaltepec,Wheat (grain),2026,t+2,2024,forecast,,0.934,0.219,1.272,1.238
+Oaxaca,San Carlos Yautepec,Beans,2022,t+1,2021,test,0.673,0.658,0.054,0.624,
+Oaxaca,San Carlos Yautepec,Beans,2023,t+1,2022,test,0.663,0.689,0.048,0.673,
+Oaxaca,San Carlos Yautepec,Beans,2023,t+2,2021,test,0.663,0.623,0.035,0.624,
+Oaxaca,San Carlos Yautepec,Beans,2024,t+2,2022,test,0.636,0.644,0.031,0.673,
+Oaxaca,San Carlos Yautepec,Beans,2025,t+1,2024,forecast,,0.689,0.041,0.636,0.641
+Oaxaca,San Carlos Yautepec,Beans,2026,t+2,2024,forecast,,0.656,0.031,0.636,0.638
+Oaxaca,San Carlos Yautepec,Coffee (cherry),2022,t+1,2021,test,0.61,1.045,0.102,0.59,
+Oaxaca,San Carlos Yautepec,Coffee (cherry),2023,t+1,2022,test,0.61,1.083,0.037,0.61,
+Oaxaca,San Carlos Yautepec,Coffee (cherry),2023,t+2,2021,test,0.61,0.871,0.073,0.59,
+Oaxaca,San Carlos Yautepec,Coffee (cherry),2024,t+2,2022,test,0.6,1.009,0.044,0.61,
+Oaxaca,San Carlos Yautepec,Coffee (cherry),2025,t+1,2024,forecast,,1.086,0.031,0.6,0.649
+Oaxaca,San Carlos Yautepec,Coffee (cherry),2026,t+2,2024,forecast,,0.975,0.016,0.6,0.638
+Oaxaca,San Carlos Yautepec,Maize (grain),2022,t+1,2021,test,0.958,0.89,0.069,0.937,
+Oaxaca,San Carlos Yautepec,Maize (grain),2023,t+1,2022,test,0.951,0.84,0.082,0.958,
+Oaxaca,San Carlos Yautepec,Maize (grain),2023,t+2,2021,test,0.951,0.866,0.071,0.937,
+Oaxaca,San Carlos Yautepec,Maize (grain),2024,t+2,2022,test,0.939,0.808,0.084,0.958,
+Oaxaca,San Carlos Yautepec,Maize (grain),2025,t+1,2024,forecast,,0.95,0.03,0.939,0.94
+Oaxaca,San Carlos Yautepec,Maize (grain),2026,t+2,2024,forecast,,0.95,0.029,0.939,0.94
+Oaxaca,San Felipe Usila,Beans,2022,t+1,2021,test,1.0,0.768,0.073,0.98,
+Oaxaca,San Felipe Usila,Beans,2023,t+1,2022,test,0.97,0.709,0.033,1.0,
+Oaxaca,San Felipe Usila,Beans,2023,t+2,2021,test,0.97,0.805,0.075,0.98,
+Oaxaca,San Felipe Usila,Beans,2024,t+2,2022,test,0.93,0.779,0.054,1.0,
+Oaxaca,San Felipe Usila,Beans,2025,t+1,2024,forecast,,0.952,0.016,0.93,0.932
+Oaxaca,San Felipe Usila,Beans,2026,t+2,2024,forecast,,0.911,0.017,0.93,0.928
+Oaxaca,San Felipe Usila,Coffee (cherry),2022,t+1,2021,test,0.86,1.436,0.383,0.82,
+Oaxaca,San Felipe Usila,Coffee (cherry),2023,t+1,2022,test,0.89,0.627,0.09,0.86,
+Oaxaca,San Felipe Usila,Coffee (cherry),2023,t+2,2021,test,0.89,1.13,0.483,0.82,
+Oaxaca,San Felipe Usila,Coffee (cherry),2024,t+2,2022,test,1.05,0.684,0.121,0.86,
+Oaxaca,San Felipe Usila,Coffee (cherry),2025,t+1,2024,forecast,,1.06,0.106,1.05,1.051
+Oaxaca,San Felipe Usila,Coffee (cherry),2026,t+2,2024,forecast,,1.155,0.121,1.05,1.06
+Oaxaca,San Felipe Usila,Maize (grain),2022,t+1,2021,test,1.323,1.277,0.083,1.188,
+Oaxaca,San Felipe Usila,Maize (grain),2023,t+1,2022,test,1.319,1.276,0.082,1.323,
+Oaxaca,San Felipe Usila,Maize (grain),2023,t+2,2021,test,1.319,1.258,0.087,1.188,
+Oaxaca,San Felipe Usila,Maize (grain),2024,t+2,2022,test,1.384,1.258,0.087,1.323,
+Oaxaca,San Felipe Usila,Maize (grain),2025,t+1,2024,forecast,,1.298,0.054,1.384,1.376
+Oaxaca,San Felipe Usila,Maize (grain),2026,t+2,2024,forecast,,1.292,0.06,1.384,1.375
+Oaxaca,San Francisco Ozolotepec,Beans,2022,t+1,2021,test,0.65,0.621,0.156,0.71,
+Oaxaca,San Francisco Ozolotepec,Beans,2023,t+1,2022,test,0.62,0.636,0.14,0.65,
+Oaxaca,San Francisco Ozolotepec,Beans,2023,t+2,2021,test,0.62,0.638,0.127,0.71,
+Oaxaca,San Francisco Ozolotepec,Beans,2024,t+2,2022,test,0.73,0.647,0.119,0.65,
+Oaxaca,San Francisco Ozolotepec,Beans,2025,t+1,2024,forecast,,0.628,0.154,0.73,0.72
+Oaxaca,San Francisco Ozolotepec,Beans,2026,t+2,2024,forecast,,0.645,0.119,0.73,0.721
+Oaxaca,San Francisco Ozolotepec,Coffee (cherry),2022,t+1,2021,test,1.26,1.228,0.406,1.22,
+Oaxaca,San Francisco Ozolotepec,Coffee (cherry),2023,t+1,2022,test,1.33,1.239,0.399,1.26,
+Oaxaca,San Francisco Ozolotepec,Coffee (cherry),2023,t+2,2021,test,1.33,1.226,0.396,1.22,
+Oaxaca,San Francisco Ozolotepec,Coffee (cherry),2024,t+2,2022,test,1.31,1.233,0.391,1.26,
+Oaxaca,San Francisco Ozolotepec,Coffee (cherry),2025,t+1,2024,forecast,,1.22,0.337,1.31,1.301
+Oaxaca,San Francisco Ozolotepec,Coffee (cherry),2026,t+2,2024,forecast,,1.215,0.332,1.31,1.3
+Oaxaca,San Francisco Ozolotepec,Maize (grain),2022,t+1,2021,test,0.98,0.918,0.055,1.12,
+Oaxaca,San Francisco Ozolotepec,Maize (grain),2023,t+1,2022,test,0.93,0.952,0.036,0.98,
+Oaxaca,San Francisco Ozolotepec,Maize (grain),2023,t+2,2021,test,0.93,0.999,0.016,1.12,
+Oaxaca,San Francisco Ozolotepec,Maize (grain),2024,t+2,2022,test,1.19,1.089,0.017,0.98,
+Oaxaca,San Francisco Ozolotepec,Maize (grain),2025,t+1,2024,forecast,,0.752,0.13,1.19,1.146
+Oaxaca,San Francisco Ozolotepec,Maize (grain),2026,t+2,2024,forecast,,1.006,0.015,1.19,1.172
+Oaxaca,San Juan Ozolotepec,Coffee (cherry),2022,t+1,2021,test,1.276,0.946,0.382,1.239,
+Oaxaca,San Juan Ozolotepec,Coffee (cherry),2023,t+1,2022,test,1.282,1.261,0.195,1.276,
+Oaxaca,San Juan Ozolotepec,Coffee (cherry),2023,t+2,2021,test,1.282,0.938,0.381,1.239,
+Oaxaca,San Juan Ozolotepec,Coffee (cherry),2024,t+2,2022,test,1.251,1.244,0.199,1.276,
+Oaxaca,San Juan Ozolotepec,Coffee (cherry),2025,t+1,2024,forecast,,1.228,0.08,1.251,1.249
+Oaxaca,San Juan Ozolotepec,Coffee (cherry),2026,t+2,2024,forecast,,1.255,0.077,1.251,1.252
+Oaxaca,San Juan Ozolotepec,Maize (grain),2022,t+1,2021,test,1.15,0.985,0.079,1.1,
+Oaxaca,San Juan Ozolotepec,Maize (grain),2023,t+1,2022,test,1.09,0.991,0.067,1.15,
+Oaxaca,San Juan Ozolotepec,Maize (grain),2023,t+2,2021,test,1.09,1.037,0.06,1.1,
+Oaxaca,San Juan Ozolotepec,Maize (grain),2024,t+2,2022,test,1.2,1.028,0.047,1.15,
+Oaxaca,San Juan Ozolotepec,Maize (grain),2025,t+1,2024,forecast,,1.115,0.035,1.2,1.191
+Oaxaca,San Juan Ozolotepec,Maize (grain),2026,t+2,2024,forecast,,1.153,0.043,1.2,1.195
+Oaxaca,San Mateo Etlatongo,Beans,2022,t+1,2021,test,0.965,0.968,0.135,1.03,
+Oaxaca,San Mateo Etlatongo,Beans,2023,t+1,2022,test,0.915,1.014,0.125,0.965,
+Oaxaca,San Mateo Etlatongo,Beans,2023,t+2,2021,test,0.915,0.969,0.106,1.03,
+Oaxaca,San Mateo Etlatongo,Beans,2024,t+2,2022,test,1.118,1.005,0.101,0.965,
+Oaxaca,San Mateo Etlatongo,Beans,2025,t+1,2024,forecast,,0.891,0.141,1.118,1.096
+Oaxaca,San Mateo Etlatongo,Beans,2026,t+2,2024,forecast,,0.914,0.124,1.118,1.098
+Oaxaca,San Mateo Etlatongo,Maize (grain),2022,t+1,2021,test,1.391,1.596,0.258,1.488,
+Oaxaca,San Mateo Etlatongo,Maize (grain),2023,t+1,2022,test,1.336,1.633,0.25,1.391,
+Oaxaca,San Mateo Etlatongo,Maize (grain),2023,t+2,2021,test,1.336,1.507,0.286,1.488,
+Oaxaca,San Mateo Etlatongo,Maize (grain),2024,t+2,2022,test,1.798,1.563,0.264,1.391,
+Oaxaca,San Mateo Etlatongo,Maize (grain),2025,t+1,2024,forecast,,1.403,0.085,1.798,1.758
+Oaxaca,San Mateo Etlatongo,Maize (grain),2026,t+2,2024,forecast,,1.909,0.073,1.798,1.809
+Oaxaca,San Mateo Etlatongo,Wheat (grain),2022,t+1,2021,test,2.042,2.379,0.768,2.068,
+Oaxaca,San Mateo Etlatongo,Wheat (grain),2023,t+1,2022,test,1.92,2.493,1.081,2.042,
+Oaxaca,San Mateo Etlatongo,Wheat (grain),2023,t+2,2021,test,1.92,1.285,0.04,2.068,
+Oaxaca,San Mateo Etlatongo,Wheat (grain),2024,t+2,2022,test,2.187,1.254,0.037,2.042,
+Oaxaca,San Mateo Etlatongo,Wheat (grain),2025,t+1,2024,forecast,,2.014,0.522,2.187,2.17
+Oaxaca,San Mateo Etlatongo,Wheat (grain),2026,t+2,2024,forecast,,1.736,0.042,2.187,2.142
+Oaxaca,San Miguel del Puerto,Beans,2022,t+1,2021,test,0.884,0.816,0.038,0.823,
+Oaxaca,San Miguel del Puerto,Beans,2023,t+1,2022,test,0.849,0.819,0.037,0.884,
+Oaxaca,San Miguel del Puerto,Beans,2023,t+2,2021,test,0.849,0.814,0.034,0.823,
+Oaxaca,San Miguel del Puerto,Beans,2024,t+2,2022,test,0.886,0.815,0.034,0.884,
+Oaxaca,San Miguel del Puerto,Beans,2025,t+1,2024,forecast,,0.877,0.023,0.886,0.885
+Oaxaca,San Miguel del Puerto,Beans,2026,t+2,2024,forecast,,0.878,0.023,0.886,0.885
+Oaxaca,San Miguel del Puerto,Coffee (cherry),2022,t+1,2021,test,0.42,0.33,0.102,0.4,
+Oaxaca,San Miguel del Puerto,Coffee (cherry),2023,t+1,2022,test,0.44,0.4,0.06,0.42,
+Oaxaca,San Miguel del Puerto,Coffee (cherry),2023,t+2,2021,test,0.44,0.41,0.038,0.4,
+Oaxaca,San Miguel del Puerto,Coffee (cherry),2024,t+2,2022,test,0.47,0.346,0.008,0.42,
+Oaxaca,San Miguel del Puerto,Coffee (cherry),2025,t+1,2024,forecast,,0.441,0.002,0.47,0.467
+Oaxaca,San Miguel del Puerto,Coffee (cherry),2026,t+2,2024,forecast,,0.449,0.001,0.47,0.468
+Oaxaca,San Miguel del Puerto,Maize (grain),2022,t+1,2021,test,1.259,1.001,0.176,1.173,
+Oaxaca,San Miguel del Puerto,Maize (grain),2023,t+1,2022,test,1.277,0.967,0.207,1.259,
+Oaxaca,San Miguel del Puerto,Maize (grain),2023,t+2,2021,test,1.277,0.95,0.119,1.173,
+Oaxaca,San Miguel del Puerto,Maize (grain),2024,t+2,2022,test,1.282,0.907,0.109,1.259,
+Oaxaca,San Miguel del Puerto,Maize (grain),2025,t+1,2024,forecast,,1.268,0.022,1.282,1.281
+Oaxaca,San Miguel del Puerto,Maize (grain),2026,t+2,2024,forecast,,1.286,0.022,1.282,1.283
+Oaxaca,San Pedro Coxcaltepec Cántaros,Beans,2022,t+1,2021,test,0.75,0.695,0.13,0.79,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Beans,2023,t+1,2022,test,0.71,0.434,0.185,0.75,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Beans,2023,t+2,2021,test,0.71,0.686,0.129,0.79,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Beans,2024,t+2,2022,test,0.86,0.451,0.181,0.75,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Beans,2025,t+1,2024,forecast,,0.758,0.042,0.86,0.85
+Oaxaca,San Pedro Coxcaltepec Cántaros,Beans,2026,t+2,2024,forecast,,0.77,0.041,0.86,0.851
+Oaxaca,San Pedro Coxcaltepec Cántaros,Maize (grain),2022,t+1,2021,test,1.05,1.201,0.459,1.0,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Maize (grain),2023,t+1,2022,test,1.01,1.23,0.493,1.05,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Maize (grain),2023,t+2,2021,test,1.01,1.144,0.402,1.0,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Maize (grain),2024,t+2,2022,test,1.24,1.17,0.429,1.05,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Maize (grain),2025,t+1,2024,forecast,,1.066,0.315,1.24,1.223
+Oaxaca,San Pedro Coxcaltepec Cántaros,Maize (grain),2026,t+2,2024,forecast,,1.031,0.272,1.24,1.219
+Oaxaca,San Pedro Coxcaltepec Cántaros,Wheat (grain),2022,t+1,2021,test,1.15,1.257,0.045,1.36,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Wheat (grain),2023,t+1,2022,test,1.06,1.257,0.047,1.15,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Wheat (grain),2023,t+2,2021,test,1.06,1.348,0.039,1.36,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Wheat (grain),2024,t+2,2022,test,1.65,1.348,0.038,1.15,
+Oaxaca,San Pedro Coxcaltepec Cántaros,Wheat (grain),2025,t+1,2024,forecast,,0.655,0.32,1.65,1.551
+Oaxaca,San Pedro Coxcaltepec Cántaros,Wheat (grain),2026,t+2,2024,forecast,,0.687,0.327,1.65,1.554
+Oaxaca,Santa María Alotepec,Beans,2022,t+1,2021,test,0.489,0.5,0.075,0.469,
+Oaxaca,Santa María Alotepec,Beans,2023,t+1,2022,test,0.63,0.485,0.063,0.489,
+Oaxaca,Santa María Alotepec,Beans,2023,t+2,2021,test,0.63,0.433,0.03,0.469,
+Oaxaca,Santa María Alotepec,Beans,2024,t+2,2022,test,0.577,0.426,0.03,0.489,
+Oaxaca,Santa María Alotepec,Beans,2025,t+1,2024,forecast,,0.571,0.096,0.577,0.576
+Oaxaca,Santa María Alotepec,Beans,2026,t+2,2024,forecast,,0.588,0.062,0.577,0.578
+Oaxaca,Santa María Alotepec,Coffee (cherry),2022,t+1,2021,test,0.97,0.945,0.045,0.96,
+Oaxaca,Santa María Alotepec,Coffee (cherry),2023,t+1,2022,test,0.9,1.087,0.058,0.97,
+Oaxaca,Santa María Alotepec,Coffee (cherry),2023,t+2,2021,test,0.9,0.963,0.041,0.96,
+Oaxaca,Santa María Alotepec,Coffee (cherry),2024,t+2,2022,test,0.93,1.053,0.053,0.97,
+Oaxaca,Santa María Alotepec,Coffee (cherry),2025,t+1,2024,forecast,,0.904,0.039,0.93,0.927
+Oaxaca,Santa María Alotepec,Coffee (cherry),2026,t+2,2024,forecast,,0.94,0.039,0.93,0.931
+Oaxaca,Santa María Alotepec,Maize (grain),2022,t+1,2021,test,1.654,1.269,0.062,1.246,
+Oaxaca,Santa María Alotepec,Maize (grain),2023,t+1,2022,test,1.595,1.223,0.06,1.654,
+Oaxaca,Santa María Alotepec,Maize (grain),2023,t+2,2021,test,1.595,1.185,0.057,1.246,
+Oaxaca,Santa María Alotepec,Maize (grain),2024,t+2,2022,test,1.28,1.148,0.055,1.654,
+Oaxaca,Santa María Alotepec,Maize (grain),2025,t+1,2024,forecast,,1.497,0.164,1.28,1.301
+Oaxaca,Santa María Alotepec,Maize (grain),2026,t+2,2024,forecast,,1.481,0.152,1.28,1.3
+Oaxaca,Santa María Ozolotepec,Beans,2022,t+1,2021,test,0.681,0.595,0.197,0.73,
+Oaxaca,Santa María Ozolotepec,Beans,2023,t+1,2022,test,0.65,0.596,0.195,0.681,
+Oaxaca,Santa María Ozolotepec,Beans,2023,t+2,2021,test,0.65,0.627,0.15,0.73,
+Oaxaca,Santa María Ozolotepec,Beans,2024,t+2,2022,test,0.74,0.627,0.15,0.681,
+Oaxaca,Santa María Ozolotepec,Beans,2025,t+1,2024,forecast,,0.647,0.155,0.74,0.731
+Oaxaca,Santa María Ozolotepec,Beans,2026,t+2,2024,forecast,,0.661,0.122,0.74,0.732
+Oaxaca,Santa María Ozolotepec,Coffee (cherry),2022,t+1,2021,test,1.2,1.213,0.426,1.19,
+Oaxaca,Santa María Ozolotepec,Coffee (cherry),2023,t+1,2022,test,1.22,1.224,0.419,1.2,
+Oaxaca,Santa María Ozolotepec,Coffee (cherry),2023,t+2,2021,test,1.22,1.213,0.414,1.19,
+Oaxaca,Santa María Ozolotepec,Coffee (cherry),2024,t+2,2022,test,1.23,1.22,0.409,1.2,
+Oaxaca,Santa María Ozolotepec,Coffee (cherry),2025,t+1,2024,forecast,,1.188,0.346,1.23,1.226
+Oaxaca,Santa María Ozolotepec,Coffee (cherry),2026,t+2,2024,forecast,,1.182,0.342,1.23,1.225
+Oaxaca,Santa María Ozolotepec,Maize (grain),2022,t+1,2021,test,1.0,0.937,0.115,1.12,
+Oaxaca,Santa María Ozolotepec,Maize (grain),2023,t+1,2022,test,0.95,0.969,0.105,1.0,
+Oaxaca,Santa María Ozolotepec,Maize (grain),2023,t+2,2021,test,0.95,0.93,0.124,1.12,
+Oaxaca,Santa María Ozolotepec,Maize (grain),2024,t+2,2022,test,1.18,0.977,0.116,1.0,
+Oaxaca,Santa María Ozolotepec,Maize (grain),2025,t+1,2024,forecast,,0.983,0.107,1.18,1.16
+Oaxaca,Santa María Ozolotepec,Maize (grain),2026,t+2,2024,forecast,,1.023,0.038,1.18,1.164
+Oaxaca,Santa María Tlahuitoltepec,Beans,2022,t+1,2021,test,0.46,0.474,0.014,0.46,
+Oaxaca,Santa María Tlahuitoltepec,Beans,2023,t+1,2022,test,0.56,0.437,0.004,0.46,
+Oaxaca,Santa María Tlahuitoltepec,Beans,2023,t+2,2021,test,0.56,0.456,0.007,0.46,
+Oaxaca,Santa María Tlahuitoltepec,Beans,2024,t+2,2022,test,0.5,0.439,0.005,0.46,
+Oaxaca,Santa María Tlahuitoltepec,Beans,2025,t+1,2024,forecast,,0.503,0.002,0.5,0.5
+Oaxaca,Santa María Tlahuitoltepec,Beans,2026,t+2,2024,forecast,,0.48,0.001,0.5,0.498
+Oaxaca,Santa María Tlahuitoltepec,Maize (grain),2022,t+1,2021,test,1.48,1.406,0.057,1.48,
+Oaxaca,Santa María Tlahuitoltepec,Maize (grain),2023,t+1,2022,test,1.41,1.404,0.057,1.48,
+Oaxaca,Santa María Tlahuitoltepec,Maize (grain),2023,t+2,2021,test,1.41,1.426,0.058,1.48,
+Oaxaca,Santa María Tlahuitoltepec,Maize (grain),2024,t+2,2022,test,1.3,1.424,0.059,1.48,
+Oaxaca,Santa María Tlahuitoltepec,Maize (grain),2025,t+1,2024,forecast,,1.16,0.047,1.3,1.286
+Oaxaca,Santa María Tlahuitoltepec,Maize (grain),2026,t+2,2024,forecast,,1.188,0.049,1.3,1.289
+Oaxaca,Santiago Xanica,Beans,2022,t+1,2021,test,0.67,0.64,0.148,0.71,
+Oaxaca,Santiago Xanica,Beans,2023,t+1,2022,test,0.64,0.633,0.155,0.67,
+Oaxaca,Santiago Xanica,Beans,2023,t+2,2021,test,0.64,0.68,0.07,0.71,
+Oaxaca,Santiago Xanica,Beans,2024,t+2,2022,test,0.81,0.675,0.074,0.67,
+Oaxaca,Santiago Xanica,Beans,2025,t+1,2024,forecast,,0.663,0.067,0.81,0.796
+Oaxaca,Santiago Xanica,Beans,2026,t+2,2024,forecast,,0.666,0.055,0.81,0.796
+Oaxaca,Santiago Xanica,Coffee (cherry),2022,t+1,2021,test,1.275,1.321,0.445,1.176,
+Oaxaca,Santiago Xanica,Coffee (cherry),2023,t+1,2022,test,1.303,1.331,0.44,1.275,
+Oaxaca,Santiago Xanica,Coffee (cherry),2023,t+2,2021,test,1.303,1.32,0.433,1.176,
+Oaxaca,Santiago Xanica,Coffee (cherry),2024,t+2,2022,test,1.228,1.326,0.429,1.275,
+Oaxaca,Santiago Xanica,Coffee (cherry),2025,t+1,2024,forecast,,1.274,0.377,1.228,1.232
+Oaxaca,Santiago Xanica,Coffee (cherry),2026,t+2,2024,forecast,,1.271,0.374,1.228,1.232
+Oaxaca,Santiago Xanica,Maize (grain),2022,t+1,2021,test,1.1,1.093,0.085,1.15,
+Oaxaca,Santiago Xanica,Maize (grain),2023,t+1,2022,test,1.05,1.095,0.111,1.1,
+Oaxaca,Santiago Xanica,Maize (grain),2023,t+2,2021,test,1.05,1.081,0.041,1.15,
+Oaxaca,Santiago Xanica,Maize (grain),2024,t+2,2022,test,1.2,1.151,0.037,1.1,
+Oaxaca,Santiago Xanica,Maize (grain),2025,t+1,2024,forecast,,1.079,0.044,1.2,1.188
+Oaxaca,Santiago Xanica,Maize (grain),2026,t+2,2024,forecast,,1.052,0.038,1.2,1.185
+Oaxaca,Santo Domingo Tonaltepec,Beans,2022,t+1,2021,test,0.42,0.474,0.07,0.43,
+Oaxaca,Santo Domingo Tonaltepec,Beans,2023,t+1,2022,test,0.451,0.518,0.273,0.42,
+Oaxaca,Santo Domingo Tonaltepec,Beans,2023,t+2,2021,test,0.451,0.447,0.063,0.43,
+Oaxaca,Santo Domingo Tonaltepec,Beans,2024,t+2,2022,test,0.58,0.514,0.201,0.42,
+Oaxaca,Santo Domingo Tonaltepec,Beans,2025,t+1,2024,forecast,,0.475,0.287,0.58,0.569
+Oaxaca,Santo Domingo Tonaltepec,Beans,2026,t+2,2024,forecast,,0.453,0.171,0.58,0.567
+Oaxaca,Santo Domingo Tonaltepec,Maize (grain),2022,t+1,2021,test,0.53,0.839,0.248,0.61,
+Oaxaca,Santo Domingo Tonaltepec,Maize (grain),2023,t+1,2022,test,0.52,0.963,0.379,0.53,
+Oaxaca,Santo Domingo Tonaltepec,Maize (grain),2023,t+2,2021,test,0.52,0.758,0.184,0.61,
+Oaxaca,Santo Domingo Tonaltepec,Maize (grain),2024,t+2,2022,test,0.7,0.925,0.33,0.53,
+Oaxaca,Santo Domingo Tonaltepec,Maize (grain),2025,t+1,2024,forecast,,0.77,0.378,0.7,0.707
+Oaxaca,Santo Domingo Tonaltepec,Maize (grain),2026,t+2,2024,forecast,,0.775,0.1,0.7,0.707
+Oaxaca,Santo Domingo Tonaltepec,Wheat (grain),2022,t+1,2021,test,0.7,0.688,0.066,0.68,
+Oaxaca,Santo Domingo Tonaltepec,Wheat (grain),2023,t+1,2022,test,0.63,0.754,0.041,0.7,
+Oaxaca,Santo Domingo Tonaltepec,Wheat (grain),2023,t+2,2021,test,0.63,0.624,0.081,0.68,
+Oaxaca,Santo Domingo Tonaltepec,Wheat (grain),2024,t+2,2022,test,1.73,0.916,0.036,0.7,
+Oaxaca,Santo Domingo Tonaltepec,Wheat (grain),2025,t+1,2024,forecast,,0.781,0.125,1.73,1.635
+Oaxaca,Santo Domingo Tonaltepec,Wheat (grain),2026,t+2,2024,forecast,,1.228,0.472,1.73,1.68
+Puebla,Atexcal,Beans,2022,t+1,2021,test,0.4,0.548,0.08,0.63,
+Puebla,Atexcal,Beans,2023,t+1,2022,test,0.66,0.509,0.009,0.4,
+Puebla,Atexcal,Beans,2023,t+2,2021,test,0.66,0.584,0.093,0.63,
+Puebla,Atexcal,Beans,2024,t+2,2022,test,0.57,0.566,0.01,0.4,
+Puebla,Atexcal,Beans,2025,t+1,2024,forecast,,0.622,0.007,0.57,0.575
+Puebla,Atexcal,Beans,2026,t+2,2024,forecast,,0.661,0.009,0.57,0.579
+Puebla,Atexcal,Maize (grain),2022,t+1,2021,test,0.88,0.859,0.148,0.841,
+Puebla,Atexcal,Maize (grain),2023,t+1,2022,test,0.841,0.85,0.136,0.88,
+Puebla,Atexcal,Maize (grain),2023,t+2,2021,test,0.841,0.825,0.106,0.841,
+Puebla,Atexcal,Maize (grain),2024,t+2,2022,test,0.83,0.819,0.102,0.88,
+Puebla,Atexcal,Maize (grain),2025,t+1,2024,forecast,,0.828,0.127,0.83,0.83
+Puebla,Atexcal,Maize (grain),2026,t+2,2024,forecast,,0.802,0.107,0.83,0.827
+Puebla,Atexcal,Wheat (grain),2022,t+1,2021,test,1.667,1.497,0.265,1.8,
+Puebla,Atexcal,Wheat (grain),2023,t+1,2022,test,1.945,1.574,0.269,1.667,
+Puebla,Atexcal,Wheat (grain),2023,t+2,2021,test,1.945,1.706,0.21,1.8,
+Puebla,Atexcal,Wheat (grain),2024,t+2,2022,test,1.82,1.717,0.213,1.667,
+Puebla,Atexcal,Wheat (grain),2025,t+1,2024,forecast,,1.486,0.028,1.82,1.787
+Puebla,Atexcal,Wheat (grain),2026,t+2,2024,forecast,,1.422,0.019,1.82,1.78
+Puebla,Atexcal,Zucchini,2022,t+1,2021,test,19.015,15.546,0.696,14.435,
+Puebla,Atexcal,Zucchini,2023,t+1,2022,test,14.214,15.518,0.66,19.015,
+Puebla,Atexcal,Zucchini,2023,t+2,2021,test,14.214,15.201,0.761,14.435,
+Puebla,Atexcal,Zucchini,2024,t+2,2022,test,14.57,14.725,0.863,19.015,
+Puebla,Atexcal,Zucchini,2025,t+1,2024,forecast,,15.023,1.138,14.57,14.615
+Puebla,Atexcal,Zucchini,2026,t+2,2024,forecast,,15.186,1.142,14.57,14.631
+Puebla,Caltepec,Beans,2022,t+1,2021,test,0.51,0.28,0.08,0.49,
+Puebla,Caltepec,Beans,2023,t+1,2022,test,0.718,0.177,0.038,0.51,
+Puebla,Caltepec,Beans,2023,t+2,2021,test,0.718,0.279,0.072,0.49,
+Puebla,Caltepec,Beans,2024,t+2,2022,test,0.627,0.185,0.036,0.51,
+Puebla,Caltepec,Beans,2025,t+1,2024,forecast,,0.641,0.12,0.627,0.629
+Puebla,Caltepec,Beans,2026,t+2,2024,forecast,,0.664,0.105,0.627,0.631
+Puebla,Caltepec,Maize (grain),2022,t+1,2021,test,0.646,0.448,0.249,0.779,
+Puebla,Caltepec,Maize (grain),2023,t+1,2022,test,0.679,0.452,0.245,0.646,
+Puebla,Caltepec,Maize (grain),2023,t+2,2021,test,0.679,0.437,0.185,0.779,
+Puebla,Caltepec,Maize (grain),2024,t+2,2022,test,1.6,0.439,0.185,0.646,
+Puebla,Caltepec,Maize (grain),2025,t+1,2024,forecast,,0.588,0.414,1.6,1.499
+Puebla,Caltepec,Maize (grain),2026,t+2,2024,forecast,,0.559,0.349,1.6,1.496
+Puebla,Caltepec,Wheat (grain),2022,t+1,2021,test,1.219,0.396,0.189,1.288,
+Puebla,Caltepec,Wheat (grain),2023,t+1,2022,test,1.148,0.398,0.187,1.219,
+Puebla,Caltepec,Wheat (grain),2023,t+2,2021,test,1.148,0.399,0.183,1.288,
+Puebla,Caltepec,Wheat (grain),2024,t+2,2022,test,1.037,0.4,0.182,1.219,
+Puebla,Caltepec,Wheat (grain),2025,t+1,2024,forecast,,0.627,0.375,1.037,0.996
+Puebla,Caltepec,Wheat (grain),2026,t+2,2024,forecast,,0.63,0.364,1.037,0.996
+Puebla,Tehuacán,Beans,2022,t+1,2021,test,0.876,0.638,0.142,0.872,
+Puebla,Tehuacán,Beans,2023,t+1,2022,test,0.835,0.623,0.12,0.876,
+Puebla,Tehuacán,Beans,2023,t+2,2021,test,0.835,0.624,0.085,0.872,
+Puebla,Tehuacán,Beans,2024,t+2,2022,test,0.844,0.611,0.065,0.876,
+Puebla,Tehuacán,Beans,2025,t+1,2024,forecast,,0.812,0.031,0.844,0.841
+Puebla,Tehuacán,Beans,2026,t+2,2024,forecast,,0.825,0.013,0.844,0.842
+Puebla,Tehuacán,Maize (grain),2022,t+1,2021,test,2.47,1.624,0.325,2.626,
+Puebla,Tehuacán,Maize (grain),2023,t+1,2022,test,2.389,1.629,0.337,2.47,
+Puebla,Tehuacán,Maize (grain),2023,t+2,2021,test,2.389,1.778,0.358,2.626,
+Puebla,Tehuacán,Maize (grain),2024,t+2,2022,test,2.223,1.778,0.36,2.47,
+Puebla,Tehuacán,Maize (grain),2025,t+1,2024,forecast,,1.775,0.059,2.223,2.178
+Puebla,Tehuacán,Maize (grain),2026,t+2,2024,forecast,,1.656,0.064,2.223,2.166
+Puebla,Tehuacán,Wheat (grain),2022,t+1,2021,test,2.161,2.682,0.717,2.469,
+Puebla,Tehuacán,Wheat (grain),2023,t+1,2022,test,2.135,2.675,0.712,2.161,
+Puebla,Tehuacán,Wheat (grain),2023,t+2,2021,test,2.135,2.671,0.725,2.469,
+Puebla,Tehuacán,Wheat (grain),2024,t+2,2022,test,2.042,2.667,0.722,2.161,
+Puebla,Tehuacán,Wheat (grain),2025,t+1,2024,forecast,,2.556,0.763,2.042,2.093
+Puebla,Tehuacán,Wheat (grain),2026,t+2,2024,forecast,,2.553,0.744,2.042,2.093
+Puebla,Tehuacán,Zucchini,2022,t+1,2021,test,16.446,13.064,2.26,13.256,
+Puebla,Tehuacán,Zucchini,2023,t+1,2022,test,14.769,11.931,2.31,16.446,
+Puebla,Tehuacán,Zucchini,2023,t+2,2021,test,14.769,13.348,2.124,13.256,
+Puebla,Tehuacán,Zucchini,2024,t+2,2022,test,15.405,12.644,2.132,16.446,
+Puebla,Tehuacán,Zucchini,2025,t+1,2024,forecast,,13.971,2.531,15.405,15.261
+Puebla,Tehuacán,Zucchini,2026,t+2,2024,forecast,,14.04,2.316,15.405,15.268
+Puebla,Zacatlán,Beans,2022,t+1,2021,test,0.634,0.872,0.116,0.779,
+Puebla,Zacatlán,Beans,2023,t+1,2022,test,0.709,0.886,0.11,0.634,
+Puebla,Zacatlán,Beans,2023,t+2,2021,test,0.709,0.869,0.105,0.779,
+Puebla,Zacatlán,Beans,2024,t+2,2022,test,0.686,0.876,0.102,0.634,
+Puebla,Zacatlán,Beans,2025,t+1,2024,forecast,,0.796,0.124,0.686,0.697
+Puebla,Zacatlán,Beans,2026,t+2,2024,forecast,,0.805,0.107,0.686,0.698
+Puebla,Zacatlán,Coffee (cherry),2022,t+1,2021,test,2.848,1.819,0.586,2.27,
+Puebla,Zacatlán,Coffee (cherry),2023,t+1,2022,test,3.1,1.277,0.253,2.848,
+Puebla,Zacatlán,Coffee (cherry),2023,t+2,2021,test,3.1,2.73,0.323,2.27,
+Puebla,Zacatlán,Coffee (cherry),2024,t+2,2022,test,3.88,2.142,0.319,2.848,
+Puebla,Zacatlán,Coffee (cherry),2025,t+1,2024,forecast,,2.983,0.012,3.88,3.79
+Puebla,Zacatlán,Coffee (cherry),2026,t+2,2024,forecast,,2.122,0.009,3.88,3.704
+Puebla,Zacatlán,Maize (grain),2022,t+1,2021,test,1.166,1.172,0.246,1.359,
+Puebla,Zacatlán,Maize (grain),2023,t+1,2022,test,1.31,1.149,0.237,1.166,
+Puebla,Zacatlán,Maize (grain),2023,t+2,2021,test,1.31,1.177,0.226,1.359,
+Puebla,Zacatlán,Maize (grain),2024,t+2,2022,test,1.372,1.162,0.221,1.166,
+Puebla,Zacatlán,Maize (grain),2025,t+1,2024,forecast,,1.233,0.187,1.372,1.359
+Puebla,Zacatlán,Maize (grain),2026,t+2,2024,forecast,,1.223,0.18,1.372,1.358
+Puebla,Zacatlán,Wheat (grain),2022,t+1,2021,test,2.28,2.912,0.327,2.8,
+Puebla,Zacatlán,Wheat (grain),2023,t+1,2022,test,2.73,1.703,0.241,2.28,
+Puebla,Zacatlán,Wheat (grain),2023,t+2,2021,test,2.73,2.907,0.387,2.8,
+Puebla,Zacatlán,Wheat (grain),2024,t+2,2022,test,2.25,1.077,0.034,2.28,
+Puebla,Zacatlán,Wheat (grain),2025,t+1,2024,forecast,,2.74,0.019,2.25,2.299
+Puebla,Zacatlán,Wheat (grain),2026,t+2,2024,forecast,,2.25,0.03,2.25,2.25
+Puebla,Zapotitlán,Beans,2022,t+1,2021,test,0.49,0.188,0.074,0.53,
+Puebla,Zapotitlán,Beans,2023,t+1,2022,test,0.485,0.19,0.073,0.49,
+Puebla,Zapotitlán,Beans,2023,t+2,2021,test,0.485,0.188,0.07,0.53,
+Puebla,Zapotitlán,Beans,2024,t+2,2022,test,0.715,0.189,0.07,0.49,
+Puebla,Zapotitlán,Beans,2025,t+1,2024,forecast,,0.284,0.161,0.715,0.672
+Puebla,Zapotitlán,Beans,2026,t+2,2024,forecast,,0.286,0.157,0.715,0.672
+Puebla,Zapotitlán,Maize (grain),2022,t+1,2021,test,0.683,0.44,0.226,0.868,
+Puebla,Zapotitlán,Maize (grain),2023,t+1,2022,test,0.722,0.428,0.217,0.683,
+Puebla,Zapotitlán,Maize (grain),2023,t+2,2021,test,0.722,0.439,0.172,0.868,
+Puebla,Zapotitlán,Maize (grain),2024,t+2,2022,test,1.33,0.431,0.172,0.683,
+Puebla,Zapotitlán,Maize (grain),2025,t+1,2024,forecast,,0.658,0.3,1.33,1.262
+Puebla,Zapotitlán,Maize (grain),2026,t+2,2024,forecast,,0.623,0.247,1.33,1.259
+Puebla,Zapotitlán,Wheat (grain),2022,t+1,2021,test,0.75,0.472,0.144,0.82,
+Puebla,Zapotitlán,Wheat (grain),2023,t+1,2022,test,0.71,0.418,0.131,0.75,
+Puebla,Zapotitlán,Wheat (grain),2023,t+2,2021,test,0.71,0.434,0.144,0.82,
+Puebla,Zapotitlán,Wheat (grain),2024,t+2,2022,test,1.2,0.398,0.134,0.75,
+Puebla,Zapotitlán,Wheat (grain),2025,t+1,2024,forecast,,0.756,0.246,1.2,1.156
+Puebla,Zapotitlán,Wheat (grain),2026,t+2,2024,forecast,,0.771,0.278,1.2,1.157
+Tabasco,Balancán,Beans,2022,t+1,2021,test,0.582,0.45,0.065,0.564,
+Tabasco,Balancán,Beans,2023,t+1,2022,test,0.578,0.49,0.05,0.582,
+Tabasco,Balancán,Beans,2023,t+2,2021,test,0.578,0.481,0.047,0.564,
+Tabasco,Balancán,Beans,2024,t+2,2022,test,0.587,0.508,0.04,0.582,
+Tabasco,Balancán,Beans,2025,t+1,2024,forecast,,0.573,0.035,0.587,0.585
+Tabasco,Balancán,Beans,2026,t+2,2024,forecast,,0.562,0.032,0.587,0.584
+Tabasco,Balancán,Maize (grain),2022,t+1,2021,test,2.345,2.161,0.06,2.328,
+Tabasco,Balancán,Maize (grain),2023,t+1,2022,test,2.464,2.193,0.053,2.345,
+Tabasco,Balancán,Maize (grain),2023,t+2,2021,test,2.464,2.227,0.062,2.328,
+Tabasco,Balancán,Maize (grain),2024,t+2,2022,test,2.441,2.304,0.053,2.345,
+Tabasco,Balancán,Maize (grain),2025,t+1,2024,forecast,,2.423,0.007,2.441,2.439
+Tabasco,Balancán,Maize (grain),2026,t+2,2024,forecast,,2.453,0.007,2.441,2.442
+Tabasco,Centro,Beans,2022,t+1,2021,test,0.77,0.808,0.016,0.8,
+Tabasco,Centro,Beans,2023,t+1,2022,test,0.79,0.512,0.01,0.77,
+Tabasco,Centro,Beans,2023,t+2,2021,test,0.79,0.824,0.016,0.8,
+Tabasco,Centro,Beans,2024,t+2,2022,test,0.76,0.562,0.016,0.77,
+Tabasco,Centro,Beans,2025,t+1,2024,forecast,,0.789,0.001,0.76,0.763
+Tabasco,Centro,Beans,2026,t+2,2024,forecast,,0.758,0.001,0.76,0.76
+Tabasco,Centro,Maize (grain),2022,t+1,2021,test,2.03,1.976,0.034,2.055,
+Tabasco,Centro,Maize (grain),2023,t+1,2022,test,2.031,1.947,0.035,2.03,
+Tabasco,Centro,Maize (grain),2023,t+2,2021,test,2.031,2.0,0.041,2.055,
+Tabasco,Centro,Maize (grain),2024,t+2,2022,test,2.042,1.939,0.048,2.03,
+Tabasco,Centro,Maize (grain),2025,t+1,2024,forecast,,2.032,0.006,2.042,2.041
+Tabasco,Centro,Maize (grain),2026,t+2,2024,forecast,,2.046,0.006,2.042,2.042
+Tabasco,Comalcalco,Beans,2022,t+1,2021,test,0.57,0.525,0.105,0.59,
+Tabasco,Comalcalco,Beans,2023,t+1,2022,test,0.55,0.518,0.111,0.57,
+Tabasco,Comalcalco,Beans,2023,t+2,2021,test,0.55,0.526,0.089,0.59,
+Tabasco,Comalcalco,Beans,2024,t+2,2022,test,0.54,0.522,0.095,0.57,
+Tabasco,Comalcalco,Beans,2025,t+1,2024,forecast,,0.539,0.089,0.54,0.54
+Tabasco,Comalcalco,Beans,2026,t+2,2024,forecast,,0.537,0.07,0.54,0.54
+Tabasco,Comalcalco,Maize (grain),2022,t+1,2021,test,1.636,1.509,0.068,1.626,
+Tabasco,Comalcalco,Maize (grain),2023,t+1,2022,test,1.65,1.508,0.069,1.636,
+Tabasco,Comalcalco,Maize (grain),2023,t+2,2021,test,1.65,1.517,0.06,1.626,
+Tabasco,Comalcalco,Maize (grain),2024,t+2,2022,test,1.658,1.516,0.06,1.636,
+Tabasco,Comalcalco,Maize (grain),2025,t+1,2024,forecast,,1.574,0.07,1.658,1.649
+Tabasco,Comalcalco,Maize (grain),2026,t+2,2024,forecast,,1.576,0.063,1.658,1.65
+Tabasco,Cunduacán,Beans,2022,t+1,2021,test,0.58,0.589,0.059,0.55,
+Tabasco,Cunduacán,Beans,2023,t+1,2022,test,0.57,0.578,0.055,0.58,
+Tabasco,Cunduacán,Beans,2023,t+2,2021,test,0.57,0.586,0.047,0.55,
+Tabasco,Cunduacán,Beans,2024,t+2,2022,test,0.54,0.576,0.044,0.58,
+Tabasco,Cunduacán,Beans,2025,t+1,2024,forecast,,0.554,0.014,0.54,0.541
+Tabasco,Cunduacán,Beans,2026,t+2,2024,forecast,,0.547,0.015,0.54,0.541
+Tabasco,Cunduacán,Maize (grain),2022,t+1,2021,test,1.686,1.637,0.031,1.666,
+Tabasco,Cunduacán,Maize (grain),2023,t+1,2022,test,1.688,1.65,0.023,1.686,
+Tabasco,Cunduacán,Maize (grain),2023,t+2,2021,test,1.688,1.575,0.048,1.666,
+Tabasco,Cunduacán,Maize (grain),2024,t+2,2022,test,1.689,1.583,0.038,1.686,
+Tabasco,Cunduacán,Maize (grain),2025,t+1,2024,forecast,,1.692,0.004,1.689,1.689
+Tabasco,Cunduacán,Maize (grain),2026,t+2,2024,forecast,,1.695,0.004,1.689,1.69
+Tabasco,Cárdenas,Beans,2022,t+1,2021,test,0.54,0.651,0.094,0.53,
+Tabasco,Cárdenas,Beans,2023,t+1,2022,test,0.55,0.542,0.03,0.54,
+Tabasco,Cárdenas,Beans,2023,t+2,2021,test,0.55,0.656,0.081,0.53,
+Tabasco,Cárdenas,Beans,2024,t+2,2022,test,0.52,0.509,0.017,0.54,
+Tabasco,Cárdenas,Beans,2025,t+1,2024,forecast,,0.495,0.023,0.52,0.517
+Tabasco,Cárdenas,Beans,2026,t+2,2024,forecast,,0.527,0.02,0.52,0.521
+Tabasco,Cárdenas,Maize (grain),2022,t+1,2021,test,1.664,1.503,0.069,1.662,
+Tabasco,Cárdenas,Maize (grain),2023,t+1,2022,test,1.676,1.507,0.058,1.664,
+Tabasco,Cárdenas,Maize (grain),2023,t+2,2021,test,1.676,1.494,0.014,1.662,
+Tabasco,Cárdenas,Maize (grain),2024,t+2,2022,test,1.666,1.501,0.013,1.664,
+Tabasco,Cárdenas,Maize (grain),2025,t+1,2024,forecast,,1.675,0.001,1.666,1.667
+Tabasco,Cárdenas,Maize (grain),2026,t+2,2024,forecast,,1.67,0.001,1.666,1.667
+Tabasco,Emiliano Zapata,Beans,2022,t+1,2021,test,0.75,0.476,0.573,0.74,
+Tabasco,Emiliano Zapata,Beans,2023,t+1,2022,test,0.73,0.519,0.278,0.75,
+Tabasco,Emiliano Zapata,Beans,2023,t+2,2021,test,0.73,0.596,0.083,0.74,
+Tabasco,Emiliano Zapata,Beans,2024,t+2,2022,test,0.76,0.688,0.054,0.75,
+Tabasco,Emiliano Zapata,Beans,2025,t+1,2024,forecast,,0.718,0.026,0.76,0.756
+Tabasco,Emiliano Zapata,Beans,2026,t+2,2024,forecast,,0.744,0.022,0.76,0.758
+Tabasco,Emiliano Zapata,Maize (grain),2022,t+1,2021,test,2.312,2.561,0.373,2.208,
+Tabasco,Emiliano Zapata,Maize (grain),2023,t+1,2022,test,2.392,2.573,0.41,2.312,
+Tabasco,Emiliano Zapata,Maize (grain),2023,t+2,2021,test,2.392,2.323,0.252,2.208,
+Tabasco,Emiliano Zapata,Maize (grain),2024,t+2,2022,test,2.369,2.343,0.27,2.312,
+Tabasco,Emiliano Zapata,Maize (grain),2025,t+1,2024,forecast,,2.349,0.223,2.369,2.367
+Tabasco,Emiliano Zapata,Maize (grain),2026,t+2,2024,forecast,,2.281,0.206,2.369,2.36
+Tabasco,Huimanguillo,Beans,2022,t+1,2021,test,0.637,0.514,0.008,0.606,
+Tabasco,Huimanguillo,Beans,2023,t+1,2022,test,0.621,0.503,0.007,0.637,
+Tabasco,Huimanguillo,Beans,2023,t+2,2021,test,0.621,0.47,0.008,0.606,
+Tabasco,Huimanguillo,Beans,2024,t+2,2022,test,0.61,0.465,0.007,0.637,
+Tabasco,Huimanguillo,Beans,2025,t+1,2024,forecast,,0.62,0.008,0.61,0.611
+Tabasco,Huimanguillo,Beans,2026,t+2,2024,forecast,,0.614,0.01,0.61,0.61
+Tabasco,Huimanguillo,Coffee (cherry),2022,t+1,2021,test,1.91,1.983,0.012,1.9,
+Tabasco,Huimanguillo,Coffee (cherry),2023,t+1,2022,test,1.92,1.992,0.02,1.91,
+Tabasco,Huimanguillo,Coffee (cherry),2023,t+2,2021,test,1.92,1.883,0.009,1.9,
+Tabasco,Huimanguillo,Coffee (cherry),2024,t+2,2022,test,1.93,1.966,0.012,1.91,
+Tabasco,Huimanguillo,Coffee (cherry),2025,t+1,2024,forecast,,1.956,0.007,1.93,1.933
+Tabasco,Huimanguillo,Coffee (cherry),2026,t+2,2024,forecast,,1.984,0.009,1.93,1.935
+Tabasco,Huimanguillo,Maize (grain),2022,t+1,2021,test,1.949,1.613,0.047,1.954,
+Tabasco,Huimanguillo,Maize (grain),2023,t+1,2022,test,1.972,1.61,0.045,1.949,
+Tabasco,Huimanguillo,Maize (grain),2023,t+2,2021,test,1.972,1.601,0.048,1.954,
+Tabasco,Huimanguillo,Maize (grain),2024,t+2,2022,test,1.962,1.59,0.046,1.949,
+Tabasco,Huimanguillo,Maize (grain),2025,t+1,2024,forecast,,1.957,0.012,1.962,1.961
+Tabasco,Huimanguillo,Maize (grain),2026,t+2,2024,forecast,,1.97,0.009,1.962,1.963
+Tabasco,Jalpa de Méndez,Beans,2022,t+1,2021,test,0.56,0.532,0.081,0.57,
+Tabasco,Jalpa de Méndez,Beans,2023,t+1,2022,test,0.55,0.531,0.089,0.56,
+Tabasco,Jalpa de Méndez,Beans,2023,t+2,2021,test,0.55,0.532,0.064,0.57,
+Tabasco,Jalpa de Méndez,Beans,2024,t+2,2022,test,0.53,0.532,0.068,0.56,
+Tabasco,Jalpa de Méndez,Beans,2025,t+1,2024,forecast,,0.567,0.014,0.53,0.534
+Tabasco,Jalpa de Méndez,Beans,2026,t+2,2024,forecast,,0.569,0.015,0.53,0.534
+Tabasco,Jalpa de Méndez,Maize (grain),2022,t+1,2021,test,1.239,1.321,0.121,1.205,
+Tabasco,Jalpa de Méndez,Maize (grain),2023,t+1,2022,test,1.24,1.337,0.121,1.239,
+Tabasco,Jalpa de Méndez,Maize (grain),2023,t+2,2021,test,1.24,1.303,0.087,1.205,
+Tabasco,Jalpa de Méndez,Maize (grain),2024,t+2,2022,test,1.219,1.314,0.088,1.239,
+Tabasco,Jalpa de Méndez,Maize (grain),2025,t+1,2024,forecast,,1.248,0.039,1.219,1.222
+Tabasco,Jalpa de Méndez,Maize (grain),2026,t+2,2024,forecast,,1.246,0.038,1.219,1.221
+Tabasco,Macuspana,Beans,2022,t+1,2021,test,0.71,0.684,0.046,0.72,
+Tabasco,Macuspana,Beans,2023,t+1,2022,test,0.73,0.624,0.072,0.71,
+Tabasco,Macuspana,Beans,2023,t+2,2021,test,0.73,0.694,0.039,0.72,
+Tabasco,Macuspana,Beans,2024,t+2,2022,test,0.74,0.647,0.055,0.71,
+Tabasco,Macuspana,Beans,2025,t+1,2024,forecast,,0.707,0.044,0.74,0.737
+Tabasco,Macuspana,Beans,2026,t+2,2024,forecast,,0.699,0.043,0.74,0.736
+Tabasco,Macuspana,Maize (grain),2022,t+1,2021,test,1.868,1.656,0.066,1.844,
+Tabasco,Macuspana,Maize (grain),2023,t+1,2022,test,1.876,1.465,0.132,1.868,
+Tabasco,Macuspana,Maize (grain),2023,t+2,2021,test,1.876,1.779,0.044,1.844,
+Tabasco,Macuspana,Maize (grain),2024,t+2,2022,test,1.866,1.662,0.065,1.868,
+Tabasco,Macuspana,Maize (grain),2025,t+1,2024,forecast,,1.892,0.056,1.866,1.868
+Tabasco,Macuspana,Maize (grain),2026,t+2,2024,forecast,,1.934,0.04,1.866,1.872
+Tabasco,Nacajuca,Beans,2022,t+1,2021,test,0.57,0.471,0.078,0.55,
+Tabasco,Nacajuca,Beans,2023,t+1,2022,test,0.54,0.462,0.085,0.57,
+Tabasco,Nacajuca,Beans,2023,t+2,2021,test,0.54,0.583,0.036,0.55,
+Tabasco,Nacajuca,Beans,2024,t+2,2022,test,0.53,0.577,0.036,0.57,
+Tabasco,Nacajuca,Beans,2025,t+1,2024,forecast,,0.565,0.004,0.53,0.534
+Tabasco,Nacajuca,Beans,2026,t+2,2024,forecast,,0.542,0.005,0.53,0.532
+Tabasco,Nacajuca,Maize (grain),2022,t+1,2021,test,1.073,1.011,0.076,1.053,
+Tabasco,Nacajuca,Maize (grain),2023,t+1,2022,test,1.047,1.02,0.063,1.073,
+Tabasco,Nacajuca,Maize (grain),2023,t+2,2021,test,1.047,1.048,0.047,1.053,
+Tabasco,Nacajuca,Maize (grain),2024,t+2,2022,test,1.043,1.048,0.041,1.073,
+Tabasco,Nacajuca,Maize (grain),2025,t+1,2024,forecast,,1.06,0.03,1.043,1.044
+Tabasco,Nacajuca,Maize (grain),2026,t+2,2024,forecast,,1.03,0.03,1.043,1.041
+Tabasco,Paraíso,Beans,2022,t+1,2021,test,0.6,0.586,0.031,0.61,
+Tabasco,Paraíso,Beans,2023,t+1,2022,test,0.59,0.603,0.025,0.6,
+Tabasco,Paraíso,Beans,2023,t+2,2021,test,0.59,0.584,0.027,0.61,
+Tabasco,Paraíso,Beans,2024,t+2,2022,test,0.58,0.598,0.024,0.6,
+Tabasco,Paraíso,Beans,2025,t+1,2024,forecast,,0.596,0.017,0.58,0.582
+Tabasco,Paraíso,Beans,2026,t+2,2024,forecast,,0.591,0.017,0.58,0.581
+Tabasco,Paraíso,Maize (grain),2022,t+1,2021,test,1.155,0.921,0.063,1.146,
+Tabasco,Paraíso,Maize (grain),2023,t+1,2022,test,1.207,0.903,0.079,1.155,
+Tabasco,Paraíso,Maize (grain),2023,t+2,2021,test,1.207,0.949,0.06,1.146,
+Tabasco,Paraíso,Maize (grain),2024,t+2,2022,test,1.206,0.935,0.073,1.155,
+Tabasco,Paraíso,Maize (grain),2025,t+1,2024,forecast,,1.19,0.03,1.206,1.204
+Tabasco,Paraíso,Maize (grain),2026,t+2,2024,forecast,,1.167,0.033,1.206,1.202
+Tabasco,Tacotalpa,Beans,2022,t+1,2021,test,0.75,0.612,0.033,0.74,
+Tabasco,Tacotalpa,Beans,2023,t+1,2022,test,0.73,0.658,0.101,0.75,
+Tabasco,Tacotalpa,Beans,2023,t+2,2021,test,0.73,0.671,0.013,0.74,
+Tabasco,Tacotalpa,Beans,2024,t+2,2022,test,0.72,0.717,0.035,0.75,
+Tabasco,Tacotalpa,Beans,2025,t+1,2024,forecast,,0.728,0.014,0.72,0.721
+Tabasco,Tacotalpa,Beans,2026,t+2,2024,forecast,,0.731,0.014,0.72,0.721
+Tabasco,Tacotalpa,Coffee (cherry),2022,t+1,2021,test,0.65,0.643,0.022,0.64,
+Tabasco,Tacotalpa,Coffee (cherry),2023,t+1,2022,test,0.67,0.653,0.023,0.65,
+Tabasco,Tacotalpa,Coffee (cherry),2023,t+2,2021,test,0.67,0.388,0.016,0.64,
+Tabasco,Tacotalpa,Coffee (cherry),2024,t+2,2022,test,0.66,0.439,0.019,0.65,
+Tabasco,Tacotalpa,Coffee (cherry),2025,t+1,2024,forecast,,0.675,0.002,0.66,0.662
+Tabasco,Tacotalpa,Coffee (cherry),2026,t+2,2024,forecast,,0.659,0.002,0.66,0.66
+Tabasco,Tacotalpa,Maize (grain),2022,t+1,2021,test,1.997,1.908,0.146,1.936,
+Tabasco,Tacotalpa,Maize (grain),2023,t+1,2022,test,1.984,1.908,0.145,1.997,
+Tabasco,Tacotalpa,Maize (grain),2023,t+2,2021,test,1.984,1.901,0.14,1.936,
+Tabasco,Tacotalpa,Maize (grain),2024,t+2,2022,test,1.937,1.899,0.14,1.997,
+Tabasco,Tacotalpa,Maize (grain),2025,t+1,2024,forecast,,1.989,0.068,1.937,1.942
+Tabasco,Tacotalpa,Maize (grain),2026,t+2,2024,forecast,,1.973,0.076,1.937,1.94
+Tabasco,Tenosique,Beans,2022,t+1,2021,test,0.561,0.529,0.013,0.534,
+Tabasco,Tenosique,Beans,2023,t+1,2022,test,0.575,0.525,0.014,0.561,
+Tabasco,Tenosique,Beans,2023,t+2,2021,test,0.575,0.53,0.009,0.534,
+Tabasco,Tenosique,Beans,2024,t+2,2022,test,0.56,0.527,0.009,0.561,
+Tabasco,Tenosique,Beans,2025,t+1,2024,forecast,,0.58,0.012,0.56,0.562
+Tabasco,Tenosique,Beans,2026,t+2,2024,forecast,,0.572,0.011,0.56,0.561
+Tabasco,Tenosique,Maize (grain),2022,t+1,2021,test,1.868,1.42,0.013,1.861,
+Tabasco,Tenosique,Maize (grain),2023,t+1,2022,test,1.96,1.76,0.02,1.868,
+Tabasco,Tenosique,Maize (grain),2023,t+2,2021,test,1.96,1.378,0.011,1.861,
+Tabasco,Tenosique,Maize (grain),2024,t+2,2022,test,1.927,1.833,0.02,1.868,
+Tabasco,Tenosique,Maize (grain),2025,t+1,2024,forecast,,1.95,0.016,1.927,1.929
+Tabasco,Tenosique,Maize (grain),2026,t+2,2024,forecast,,1.926,0.014,1.927,1.927
+Tlaxcala,Españita,Beans,2022,t+1,2021,test,0.9,1.545,0.089,1.0,
+Tlaxcala,Españita,Beans,2023,t+1,2022,test,0.91,1.481,0.096,0.9,
+Tlaxcala,Españita,Beans,2023,t+2,2021,test,0.91,1.228,0.085,1.0,
+Tlaxcala,Españita,Beans,2024,t+2,2022,test,0.88,1.248,0.093,0.9,
+Tlaxcala,Españita,Beans,2025,t+1,2024,forecast,,1.079,0.048,0.88,0.9
+Tlaxcala,Españita,Beans,2026,t+2,2024,forecast,,0.994,0.03,0.88,0.891
+Tlaxcala,Españita,Maize (grain),2022,t+1,2021,test,2.627,2.584,0.138,2.437,
+Tlaxcala,Españita,Maize (grain),2023,t+1,2022,test,2.507,2.643,0.066,2.627,
+Tlaxcala,Españita,Maize (grain),2023,t+2,2021,test,2.507,2.334,0.31,2.437,
+Tlaxcala,Españita,Maize (grain),2024,t+2,2022,test,2.543,2.484,0.129,2.627,
+Tlaxcala,Españita,Maize (grain),2025,t+1,2024,forecast,,2.551,0.061,2.543,2.544
+Tlaxcala,Españita,Maize (grain),2026,t+2,2024,forecast,,2.552,0.072,2.543,2.544
+Tlaxcala,Españita,Wheat (grain),2022,t+1,2021,test,2.7,2.817,0.307,2.4,
+Tlaxcala,Españita,Wheat (grain),2023,t+1,2022,test,2.35,2.555,0.128,2.7,
+Tlaxcala,Españita,Wheat (grain),2023,t+2,2021,test,2.35,2.677,0.26,2.4,
+Tlaxcala,Españita,Wheat (grain),2024,t+2,2022,test,2.42,2.533,0.13,2.7,
+Tlaxcala,Españita,Wheat (grain),2025,t+1,2024,forecast,,2.496,0.141,2.42,2.428
+Tlaxcala,Españita,Wheat (grain),2026,t+2,2024,forecast,,2.523,0.146,2.42,2.43
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Beans,2022,t+1,2021,test,0.9,0.936,0.105,0.98,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Beans,2023,t+1,2022,test,0.88,0.896,0.108,0.9,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Beans,2023,t+2,2021,test,0.88,1.106,0.102,0.98,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Beans,2024,t+2,2022,test,0.89,1.025,0.109,0.9,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Beans,2025,t+1,2024,forecast,,0.657,0.27,0.89,0.867
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Beans,2026,t+2,2024,forecast,,0.708,0.05,0.89,0.872
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Maize (grain),2022,t+1,2021,test,2.757,2.775,0.222,2.658,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Maize (grain),2023,t+1,2022,test,2.693,2.673,0.141,2.757,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Maize (grain),2023,t+2,2021,test,2.693,2.654,0.229,2.658,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Maize (grain),2024,t+2,2022,test,2.599,2.596,0.163,2.757,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Maize (grain),2025,t+1,2024,forecast,,2.803,0.167,2.599,2.62
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Maize (grain),2026,t+2,2024,forecast,,2.727,0.191,2.599,2.612
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Wheat (grain),2022,t+1,2021,test,2.6,2.36,0.319,2.5,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Wheat (grain),2023,t+1,2022,test,2.63,2.37,0.381,2.6,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Wheat (grain),2023,t+2,2021,test,2.63,2.268,0.205,2.5,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Wheat (grain),2024,t+2,2022,test,2.68,2.272,0.248,2.6,
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Wheat (grain),2025,t+1,2024,forecast,,2.677,0.082,2.68,2.68
+Tlaxcala,Sanctórum de Lázaro Cárdenas,Wheat (grain),2026,t+2,2024,forecast,,2.639,0.084,2.68,2.676

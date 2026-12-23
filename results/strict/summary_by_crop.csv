@@ -1,0 +1,6 @@
+﻿Crop,Models,Observed 2024,Forecast 2025,Forecast 2026,LSTM only 2025,LSTM only 2026,Test MAE LSTM t+1,Test MAE LSTM t+2,Test MAE persistence t+1,Test MAE persistence t+2,LSTM beats persistence t+1 (%),LSTM beats persistence t+2 (%)
+Beans,58,1.316,1.309,1.308,1.249,1.234,0.241,0.29,0.128,0.203,20.69,36.207
+Coffee (cherry),27,1.674,1.668,1.668,1.609,1.608,0.284,0.292,0.055,0.115,11.111,14.815
+Maize (grain),67,7.169,7.093,7.103,6.417,6.511,1.121,1.2,0.591,0.791,26.866,28.358
+Wheat (grain),12,2.765,2.726,2.737,2.373,2.49,0.698,0.84,0.19,0.313,8.333,16.667
+Zucchini,4,28.182,28.113,28.108,27.488,27.442,4.281,2.279,4.056,2.442,25.0,25.0
