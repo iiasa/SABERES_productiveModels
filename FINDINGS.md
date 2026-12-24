@@ -479,6 +479,67 @@ and horizon. `results/corrected/rolling_origin/`. MAE t+1 / t+2:
   34% / 25% / 33% / 49% of the standardized yield change (maize / beans / coffee / wheat)
   vs 15% / 17% / 21% / 31% by chance.
 
+### 6.12 State-level coffee check: Chiapas (2026-12-24)
+
+Why: the earlier SABERES coffee study (Orduna-Cabrera et al. 2025, Sustainability 17, 3888) used the
+state-level Chiapas coffee series and reported high accuracy (validation MAE 0.041 t/ha), compared
+with other networks and ARIMA but not with persistence. Test: does the municipal conclusion hold
+for that series? `scripts/state_coffee_check.py` builds it (SIACON state totals, 73-87
+municipalities, yield = production / harvested area; climate of the 13 Chiapas coffee
+municipalities of the dataset weighted by mean harvested area), then `src/model_seq2seq.py
+--protocol strict --test-years 2 --end-year 2017..2024` (new option), origins 2015-2022.
+Results in `results/state_coffee/`.
+
+| Model | MAE t+1 | MAE t+2 | x persistence | coverage 95% |
+|---|---|---|---|---|
+| Persistence | 0.035 | 0.047 | 1 | - |
+| Seq2Seq strict, delta, lr 0.001 | 0.062 | 0.099 | 1.80 / 2.12 | 100% |
+| Seq2Seq strict, level, lr 0.01 | 0.250 | 0.197 | 7.23 / 4.21 | 50% / 63% |
+| Linear trend | 0.204 | 0.281 | 5.91 / 6.01 | - |
+| Seq2Seq strict, delta, monthly ppt + Tmax + Tmin only (2025 inputs, from TerraClimate) | 0.053 | 0.088 | 1.52 / 1.88 | 88% |
+| Seq2Seq strict, delta, annual mean temperature + rainfall | 0.057 | 0.083 | 1.66 / 1.79 | 88% / 100% |
+| Seq2Seq strict, delta, no climate | 0.054 | 0.095 | 1.57 / 2.04 | 88% |
+| (level target, lr 0.01, with these inputs: 0.26-0.37 / 0.24-0.32) | | | 7.5-10.7 / 5.0-6.9 | |
+| Seq2Seq original protocol (leaky) | 0.008 (test, both horizons) | | | 100% |
+
+- The state series is smooth: 2.6 t/ha (2004) -> 1.46 (2017, rust) -> 1.63 (2024), changes of
+  0.00-0.05 t/ha per year after 2018. Persistence is hard to beat; nothing beats it.
+- The 2025 study used monthly precip, tmax, tmin (CONAGUA) + harvested area -> yield. With the same
+  three variables (TerraClimate) the LSTM still loses (1.5x / 1.9x). The input set barely matters
+  (delta: 0.053-0.062 / 0.083-0.099): the gap to persistence does not come from the ten variables.
+- The leaky original protocol looks 4x better than persistence on the same series: the same
+  artefact as in the municipal models.
+- The 2025 study used a different implementation and CONAGUA climate; its evaluation was not
+  repeated. Its validation MAE (0.041) is of the order of persistence (0.035 / 0.047), so a
+  persistence comparison is needed before claiming forecast skill.
+- Paper: no contradiction to hide; cited neutrally in the Introduction, results in 3.5, lesson in 4.3.
+
+### 6.13 State coffee with the data of the 2025 study: CONAGUA station climate (2026-12-24)
+
+Dataset of the 2025 study (research repo `data/chiapas/dataset_chiapas-monthly.csv`, copied to
+`results/state_coffee/inputs/`): monthly precip, tmax, tmin (CONAGUA), harvested area and its own
+`Yield` (1985-2023; differs from production / area, e.g. 2.39 vs 2.63 t/ha in 2004). Strict
+protocol, change target, lr 0.001, origins 2015-2021, 5 seeds (`scripts/state_coffee_check.py`
+build / placebos / summarize / permtest; `--first-year` added to `src/model_seq2seq.py`).
+
+| Inputs (same Yield series) | x persistence t+1 / t+2, mean of 5 seeds [range] |
+|---|---|
+| CONAGUA climate, from 2004 | 0.88 [0.81-0.97] / 0.85 [0.75-0.99] |
+| CONAGUA detrended | 0.86 [0.76-0.99] / 0.86 [0.75-0.97] |
+| CONAGUA, from 1985 | 1.15 [0.93-1.44] / 0.89 [0.76-1.13] |
+| TerraClimate ppt, Tmax, Tmin | 1.24 / 1.34 |
+| No climate | 1.39 / 1.29 |
+
+Permutation test (40 shuffles of the climate years, seed 42): real climate better than 39/40
+over both horizons (p = 0.05) and at t+2 (p = 0.05); t+1 p = 0.24. But 7/40 shuffles also beat
+persistence, the gain vanishes when trained from 1985, it is 0.006 / 0.013 t/ha, and it came after
+several variants. CONAGUA has no more significant trends than TerraClimate (9 vs 11 of 36 columns).
+
+- Reading: a weak signal from station climate that gridded TerraClimate does not carry. Not forecast
+  skill; supports "better data (yields and local climate) are needed", and SABERES/PIAS as a route.
+- Paper: Methods 2.8, Results 3.11 (Table 13, Figure 5), 4.2, 4.3, 4.4, 4.6, Conclusions, abstract.
+- Next (not in this paper): station climate at municipal scale where the network allows it.
+
 ## 8. Municipal outlook: trajectory and yield gap (2026-12-23, branch `municipal-outlook`)
 
 `scripts/municipal_outlook.py` -> `results/municipal_outlook/` (table for the SABERES and
@@ -513,7 +574,7 @@ climate normals), attainable = 90th percentile of recent yields of the group.
 - [x] Table of the original-protocol leakage: `results/corrected/comparison_by_*.csv` (section 6.9).
 - [ ] Diagnostics table (section 5): climate correlations by crop, common-year-effect shares.
 - [x] Oracle table: climate of the origin year vs target year (section 6.10).
-- [ ] State-level aggregation: does climate explain more at state level? (proposed next test)
+- [ ] State-level aggregation: does climate explain more at state level? (forecast skill checked for Chiapas coffee in 6.12: persistence still wins; climate share not tested)
 - [x] Climate rebuilt from TerraClimate v1.1, area and cropland weighted (section 6.7): no change.
 - [ ] Crop-specific weights with MapSPAM 2020 when Harvard Dataverse is reachable (WorldCover misses milpa).
 - [ ] Rerun with zero-yield rows treated as missing; check whether conclusions change.

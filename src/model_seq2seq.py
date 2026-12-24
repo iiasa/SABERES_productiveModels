@@ -351,11 +351,11 @@ def municipal_model(csv_file: Path, town: str, out: dict, num_epochs: int, lr: f
 # --------------------------------------------------------------------------- #
 # Strict protocol: train + evaluate + forecast one municipality x crop
 # --------------------------------------------------------------------------- #
-def load_series(csv_file: Path, end_year=None):
-    """Years 2004 onwards; with end_year, only years <= end_year (rolling-origin evaluation)."""
+def load_series(csv_file: Path, end_year=None, first_year=FIRST_YEAR):
+    """Years first_year (2004) onwards; with end_year, only years <= end_year (rolling-origin evaluation)."""
     df = pd.read_csv(csv_file, encoding="windows-1252")
     # years before FIRST_YEAR (2000-2003) are dropped, as in the original (which dropped the first 4 rows)
-    full_df = df[df["year"] >= FIRST_YEAR].drop(columns=["Estado", "cultivo"])
+    full_df = df[df["year"] >= first_year].drop(columns=["Estado", "cultivo"])
     if end_year is not None:
         full_df = full_df[full_df["year"] <= end_year]
     features = full_df.iloc[:, 1:-5].values  # monthly climate columns
@@ -478,12 +478,13 @@ def plot_test_and_forecast(path, town, years, actual, results_df, future_years, 
 
 
 def municipal_model_strict(csv_file: Path, town: str, out: dict, num_epochs: int, lr: float,
-                           seq_len: int, val_years: int, test_years: int, seed: int, target_mode: str = "level"):
+                           seq_len: int, val_years: int, test_years: int, seed: int, target_mode: str = "level",
+                           end_year=None, first_year=FIRST_YEAR):
     current_time = datetime.now().strftime("%Y%m%d_%H%M%S")
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     to_t = lambda a: torch.tensor(a, dtype=torch.float32).to(device)
 
-    years, features, hectareas, target = load_series(csv_file)
+    years, features, hectareas, target = load_series(csv_file, end_year, first_year)
     n = len(target)
     val_start, test_start = split_strict(n, seq_len, val_years, test_years)
 
@@ -617,6 +618,10 @@ def parse_args():
     p.add_argument("--threads", type=int, default=1,
                    help="torch CPU threads per model (default 1). Results depend on it: keep it fixed to reproduce a run")
     p.add_argument("--test-years", type=int, default=3, help="Strict only: last target years held out for test (default 3)")
+    p.add_argument("--end-year", type=int, default=None,
+                   help="Strict only: use only years <= END_YEAR (rolling-origin evaluation)")
+    p.add_argument("--first-year", type=int, default=FIRST_YEAR,
+                   help=f"Strict only: first year used (default {FIRST_YEAR})")
     return p.parse_args()
 
 
@@ -626,7 +631,7 @@ def run_one(task, args, out):
     set_seed(args.seed)  # same seed per model -> each model is reproducible on its own
     if args.protocol == "strict":
         return municipal_model_strict(csv_file, town, out, args.epochs, args.lr, args.seq_len,
-                                      args.val_years, args.test_years, args.seed, args.target)
+                                      args.val_years, args.test_years, args.seed, args.target, args.end_year, args.first_year)
     return municipal_model(csv_file, town, out, args.epochs, args.lr)
 
 
