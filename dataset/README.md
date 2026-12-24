@@ -1,14 +1,12 @@
 # SABERES municipal crop yield and climate dataset (Mexico, 2000–2024)
 
-> Items marked **TODO** must be completed by the authors before publishing.
-
 ## Summary
 
 Annual crop production statistics for selected municipalities in nine Mexican
 states, joined with monthly climate variables from TerraClimate, 2000–2024.
-The dataset is the input of the Gaussian Seq2Seq LSTM yield models described in
-**TODO: paper citation (Agriculture, MDPI)**. The code is archived at
-**TODO: software DOI**.
+The dataset is the input of the yield forecasting benchmark, climate-sensitivity and
+yield-gap analyses described in a paper in preparation for *Agriculture* (MDPI). The code is
+available at https://github.com/iiasa/SABERES_productiveModels.
 
 | | |
 |---|---|
@@ -60,13 +58,29 @@ prices, which inflated them (maize by a median factor of 2.1); that version was 
 research runs before this release and must not be used.
 
 Notes:
-- Municipal climate values are **TODO: spatial aggregation method** (e.g. mean of
-  TerraClimate ~4 km pixels inside the municipal polygon).
-- SIACON records of the same year, municipality and crop were summed over
-  production cycles and water regimes (**TODO: confirm whether irrigated and
-  rainfed were combined or only rainfed was kept**).
-- Years with no SIACON record for the crop have **0** in all SIACON columns. The
-  model drops the first four rows (2000–2003) of every file.
+- Municipal climate values are the mean of the TerraClimate grid cells (version 1.0, 1/24°,
+  about 4 km) of each municipal polygon, computed with the QGIS *Zonal statistics* tool
+  (statistic: mean) on the yearly 12-band TerraClimate files (one band per month) downloaded
+  from the Climatology Lab in October 2025. Municipal boundaries: INEGI, Marco Geoestadístico, most
+  recent edition available in October 2025 (https://www.inegi.org.mx/temas/mg/). TerraClimate version 1.1 (1/30°, November 2026)
+  gives somewhat different interannual anomalies; the analyses in the paper are robust to the
+  version (rebuilt with `scripts/build_municipal_climate.py`; see `FINDINGS.md` 6.7).
+- SIACON sub-records of the same year, municipality and crop were combined over production
+  cycles (autumn-winter and spring-summer), water regimes (**irrigated and rainfed together**)
+  and varieties. Yields therefore refer to the total harvested area of the crop.
+- Years with no SIACON record for the crop have **0** in all SIACON columns (37 rows in 23
+  series, almost all 2004–2011; most likely missing records rather than crop failures).
+  The models use the years from 2004 on.
+
+## Known issues
+
+- The January column of minimum temperature is named `tmin`, not `tmin_1`.
+- The `evap_*` columns hold vapour pressure (kPa, TerraClimate `vap`), not evaporation.
+- `Campeche/Calabacita_Campeche.csv` has climate rows for 2005 and 2007 that differ from the
+  other crop files of the same municipality (2007 repeats 2006). All other municipalities with
+  several crops have identical climate across their files.
+- Yield is per harvested area: area lost to drought or pests (*superficie siniestrada*) is
+  not in the denominator.
 
 ## Processing
 
@@ -87,16 +101,22 @@ The scripts that produced these files are in the code repository under
   https://doi.org/10.1038/sdata.2017.191 (CC0).
 - **SIACON / SIAP**: Servicio de Información Agroalimentaria y Pesquera (SIAP),
   Secretaría de Agricultura y Desarrollo Rural, México. Sistema de Información
-  Agroalimentaria de Consulta (SIACON). **TODO: version/download date and URL.**
+  Agroalimentaria de Consulta (SIACON), municipal agricultural production closing
+  (*cierre de la producción agrícola municipal*), years 2000–2024, exported on
+  10 November 2025 (fields: sown, harvested and failed area, production, value, yield and
+  rural price by cycle, water regime and variety), using the SIACON-NG desktop application
+  distributed by SIAP: https://www.gob.mx/agricultura/dgsiap/documentos/siacon-ng-161430
 
-This derived dataset is released under **CC BY 4.0**. **TODO: confirm that the
-SIAP terms of use allow redistribution of SIACON data.**
+SIAP production statistics are public open government data under the *Libre Uso MX* terms,
+which allow their use, reuse and redistribution with attribution to the source (SIAP,
+Secretaría de Agricultura y Desarrollo Rural). TerraClimate is CC0. This derived dataset is
+released under **CC BY 4.0**.
 
 ## How to cite
 
-**TODO**: Authors (2026). *SABERES municipal crop yield and climate dataset
-(Mexico, 2000–2024)* (v1.0.0) [Data set]. Zenodo. https://doi.org/TODO
+Orduna Cabrera, F.; Rios Ochoa, A.; Frank, F. (2026). *SABERES municipal crop yield and climate dataset
+(Mexico, 2000–2024)* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25590078
 
 ## Funding
 
-**TODO**: SABERES project, funder and grant number.
+SABERES project, funded by the International Climate Initiative (IKI), project number 22_II_180_MEX_A, “Land-use planning and financial innovation”.

@@ -1,16 +1,18 @@
 {
   "title": "SABERES Productive Models: forecasting municipal agricultural productivity",
   "upload_type": "software",
-  "description": "Code to train probabilistic encoder-decoder LSTM models (one per municipality and crop) for nine Mexican states, using SIACON crop statistics and TerraClimate monthly climate data (2000–2024), and to produce yield forecasts one and two years ahead.",
+  "description": "Code and result tables of SABERES Productive Models for 168 municipality x crop series (maize, beans, coffee, wheat and squash) in nine Mexican states, using SIACON production statistics and TerraClimate monthly climate (2004–2024). It includes Gaussian sequence-to-sequence LSTM models and tabular learners (ridge, random forest, gradient boosting, XGBoost, case-based reasoning) for yield forecasts one and two years ahead, evaluated against persistence with a strict chronological protocol and a rolling-origin evaluation; a panel regression of climate sensitivity by crop; municipal yield trajectories and yield gaps to climate analogs; and an update pipeline that re-runs the methodology when farmers and cooperatives upload new records to the PIAS platform.",
   "creators": [
-    {"name": "TODO, TODO", "affiliation": "TODO", "orcid": "0000-0000-0000-0000"}
+    {"name": "Orduna Cabrera, Fernando", "affiliation": "International Institute for Applied Systems Analysis (IIASA)", "orcid": "0000-0002-8558-0053"},
+    {"name": "Rios Ochoa, Alejandro", "affiliation": "International Institute for Applied Systems Analysis (IIASA)"},
+    {"name": "Frank, Federico", "affiliation": "International Institute for Applied Systems Analysis (IIASA)"}
   ],
   "license": "MIT",
-  "keywords": ["agricultural productivity", "crop yield prediction", "LSTM", "sequence-to-sequence", "probabilistic forecasting", "TerraClimate", "SIACON", "Mexico"],
+  "keywords": ["crop yield forecasting", "forecast evaluation", "persistence benchmark", "machine learning", "LSTM", "climate sensitivity", "yield gap", "climate-change adaptation", "TerraClimate", "SIACON", "Mexico"],
   "related_identifiers": [
-    {"relation": "requires", "identifier": "10.5281/zenodo.TODO", "resource_type": "dataset", "scheme": "doi"},
-    {"relation": "isSupplementTo", "identifier": "TODO-paper-DOI", "resource_type": "publication-article", "scheme": "doi"}
+    {"relation": "requires", "identifier": "10.5281/zenodo.25590078", "resource_type": "dataset", "scheme": "doi"}
   ],
   "grants": [],
-  "notes": "TODO: SABERES project funding statement."
+  "notes": "Developed in the SABERES project (https://saberesmx.org/), funded by the International Climate Initiative (IKI), project number 22_II_180_MEX_A, “Land-use planning and financial innovation”.",
+  "references": ["Orduna-Cabrera, F.; Rios-Ochoa, A.; Frank, F.; Lindner, S.; Sandoval-Gastelum, M.; Obersteiner, M.; Javalera-Rincon, V. Short-term forecasting Arabica coffee cherry yields by Seq2Seq over LSTM for smallholder farmers. Sustainability 2025, 17, 3888. https://doi.org/10.3390/su17093888"]
 }

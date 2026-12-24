@@ -2,27 +2,68 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it and the associated dataset."
 title: "SABERES Productive Models: forecasting municipal agricultural productivity"
 version: 1.0.0
-date-released: 2026-12-22   # TODO: release date
+date-released: 2026-12-24
 license: MIT
 repository-code: "https://github.com/iiasa/SABERES_productiveModels"
-authors:                    # TODO: complete authors and ORCID
-  - family-names: "TODO"
-    given-names: "TODO"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
-    affiliation: "TODO"
+authors:
+  - family-names: "Orduna Cabrera"
+    given-names: "Fernando"
+    orcid: "https://orcid.org/0000-0002-8558-0053"
+    affiliation: "International Institute for Applied Systems Analysis (IIASA)"
+  - family-names: "Rios Ochoa"
+    given-names: "Alejandro"
+    affiliation: "International Institute for Applied Systems Analysis (IIASA)"
+  - family-names: "Frank"
+    given-names: "Federico"
+    affiliation: "International Institute for Applied Systems Analysis (IIASA)"
+abstract: >-
+  Code and result tables of SABERES Productive Models: yield forecasts one and two years
+  ahead for 168 municipality x crop series in nine Mexican states (LSTM and tabular models
+  evaluated against persistence), climate sensitivity by crop, municipal yield trajectories
+  and yield gaps, and an update pipeline for farmer and cooperative data uploaded to PIAS.
 keywords:
-  - agricultural productivity
-  - crop yield prediction
+  - crop yield forecasting
+  - forecast evaluation
+  - persistence benchmark
+  - machine learning
   - LSTM
-  - sequence-to-sequence
-  - probabilistic forecasting
+  - climate sensitivity
+  - yield gap
+  - climate-change adaptation
   - TerraClimate
   - SIACON
   - Mexico
 references:
+  - type: article
+    title: "Short-Term Forecasting Arabica Coffee Cherry Yields by Seq2Seq over LSTM for Smallholder Farmers"
+    doi: "10.3390/su17093888"
+    journal: "Sustainability"
+    year: 2025
+    volume: 17
+    issue: 9
+    start: 3888
+    authors:
+      - family-names: "Orduna-Cabrera"
+        given-names: "Fernando"
+      - family-names: "Rios-Ochoa"
+        given-names: "Alejandro"
+      - family-names: "Frank"
+        given-names: "Federico"
+      - family-names: "Lindner"
+        given-names: "Soeren"
+      - family-names: "Sandoval-Gastelum"
+        given-names: "Marcial"
+      - family-names: "Obersteiner"
+        given-names: "Michael"
+      - family-names: "Javalera-Rincon"
+        given-names: "Valeria"
   - type: dataset
     title: "SABERES municipal crop yield and climate dataset (Mexico, 2000–2024)"
-    doi: "10.5281/zenodo.TODO"
+    doi: "10.5281/zenodo.25590078"
     authors:
-      - family-names: "TODO"
-        given-names: "TODO"
+      - family-names: "Orduna Cabrera"
+        given-names: "Fernando"
+      - family-names: "Rios Ochoa"
+        given-names: "Alejandro"
+      - family-names: "Frank"
+        given-names: "Federico"

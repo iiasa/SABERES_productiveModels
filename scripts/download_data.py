@@ -2,7 +2,7 @@
 Download the SABERES dataset from Zenodo and unpack it into data/.
 
     python scripts/download_data.py                  # uses ZENODO_RECORD below
-    python scripts/download_data.py --record 1234567
+    python scripts/download_data.py --record 1234567  # another record or version
     python scripts/download_data.py --sandbox --record 1234567   # sandbox.zenodo.org test record
 
 After it finishes, data/municipalities_joinWeather/<State>/*.csv exists and
@@ -16,7 +16,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-ZENODO_RECORD = "TODO"  # fill in after the dataset is published on Zenodo
+ZENODO_RECORD = "25590078"  # https://doi.org/10.5281/zenodo.25590078
 ROOT = Path(__file__).resolve().parent.parent
 
 

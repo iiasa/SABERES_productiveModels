@@ -5,9 +5,9 @@ for nine Mexican states, and produces test-set predictions and 1- and 2-year-ahe
 yield forecasts. The inputs are annual SIACON crop statistics and monthly
 TerraClimate variables.
 
-- Paper: **TODO** (Agriculture, MDPI)
-- Dataset (Zenodo): **TODO DOI**
-- This code (Zenodo): **TODO DOI**
+- Paper: in preparation for *Agriculture* (MDPI)
+- Dataset (Zenodo): [10.5281/zenodo.25590078](https://doi.org/10.5281/zenodo.25590078)
+- This code: https://github.com/iiasa/SABERES_productiveModels (archived on Zenodo with each release)
 
 ## Contents
 
@@ -54,10 +54,11 @@ Running the models only needs the Zenodo dataset.
 ## Data
 
 ```bash
-python scripts/download_data.py --record <zenodo_record_id>
+python scripts/download_data.py
 ```
 
-This creates `data/municipalities_joinWeather/<State>/<Crop>_<Municipality>.csv`.
+This downloads the dataset (https://doi.org/10.5281/zenodo.25590078), checks it and creates
+`data/municipalities_joinWeather/<State>/<Crop>_<Municipality>.csv`.
 You can also download the zip by hand from Zenodo and unpack it into `data/`.
 
 ## Running the models

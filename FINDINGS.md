@@ -314,8 +314,10 @@ What we learned about the original climate:
   (the municipality join is right), but not exactly: monthly r ~0.92-0.94 with the v1.1
   polygon mean. Year-to-year anomalies agree only moderately (annual r, 4 municipalities
   checked: Precip 0.53-0.85, Tmax 0.22-0.64, PDSI 0.71-0.75, srad 0.81-0.86). The original
-  was probably extracted from the previous TerraClimate version (1/24 deg, Google Earth
-  Engine); the two versions differ substantially in interannual variability.
+  was extracted from TerraClimate v1.0 (1/24 deg) yearly files downloaded from the Climatology
+  Lab in October 2025, with QGIS Zonal statistics (mean; column names `Tma0_b1_me` = year 0,
+  band 1, mean, in the research repo `data/TerraClimate_Mex`); v1.1 (1/30 deg) was published in
+  November 2026. The two versions differ substantially in interannual variability.
 - WorldCover maps very little cropland in these municipalities (median 0.5% of the area,
   0% in 6 Oaxaca municipalities, where the area mean is used): smallholder maize (milpa)
   on slopes is mostly not detected, and shade coffee is tree cover. The cropland weighting
