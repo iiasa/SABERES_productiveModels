@@ -7,7 +7,7 @@ TerraClimate variables.
 
 - Paper: in preparation for *Agriculture* (MDPI)
 - Dataset (Zenodo): [10.5281/zenodo.25590078](https://doi.org/10.5281/zenodo.25590078)
-- This code: https://github.com/iiasa/SABERES_productiveModels (archived on Zenodo with each release)
+- This code: release v1.0.0, the version used in the paper: https://github.com/iiasa/SABERES_productiveModels/releases/tag/v1.0.0
 
 ## Contents
 
